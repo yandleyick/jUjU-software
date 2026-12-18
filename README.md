@@ -1,10 +1,40 @@
-# jUjU software
+# ^jUjU software
 
-I'm Julian 'candlestick' McLendon (yandleyick), founder of jUjU software. I make tools for the work I do for myself, such as AI agents that automatically edit music visuals and gaming montages or comb through hundreds of hours of footage to find highlights.
+I'm Julian 'candlestick' McLendon (yandleyick), founder of ^jUjU software. I make tools for the work I do for myself, such as AI agents that automatically edit music visuals and gaming montages or comb through hundreds of hours of footage to find highlights.
+
+| Featured work | What I make |
+| :--- | :--- |
+| **[AimGod](projects/aimgod/README.md)** | A 1v1 aim trainer I’m building in Unreal Engine with 43 playable fighters and a hitbox viewer. |
+| **[OwSynthNet](projects/owsynthnet/README.md)** | A neural network I built to clean up compressed Overwatch footage while keeping player outlines and kill-feed text sharp. |
+| **[Automatic Editing Agents](projects/automatic-editing-agents/README.md)** | I sync gameplay to the beat of a song and cut freestyle recordings into captioned videos. |
+| **[Automatic Clipping Agents](projects/automatic-clipping-agents/README.md)** | My agents scan hours of footage for highlights and take me straight to the start of each play. |
+| **[Automatic Grading Agents](projects/automatic-grading-agents/README.md)** | I rank gameplay clips and compare freestyle verses. Each pick comes with a reason and a moment I can replay. |
+| **[Plugin Creation](projects/plugin-creation/README.md)** | I build plugins like Rate Freestyle, which brings my scoring rubric and verse comparisons into Codex. |
+| **[Website / App Design](projects/website-app-design/README.md)** | I design interactive websites and desktop apps, from the Aim Theory tour to movie players for Windows and Mac. |
+
+**[Browse the full project directory](projects/README.md)** · [Creator Toolkit](#candlestick-creator-toolkit) · [Archive history](#archive-provenance-and-ownership)
+
+## Candlestick Creator Toolkit
+
+I’ve built many tools and workflows. Seven of them are published in the Candlestick Creator Toolkit. I also curated a catalog of 88 third-party tools and resources, with links to the people and projects behind them. [Toolkit on GitHub](https://github.com/yandleyick/candlestick-creator-toolkit) · [Creator guide](https://yandleyick.com/guides/toolkit)
+
+| What I made | How I use it |
+| --- | --- |
+| [Konr Wings](https://github.com/yandleyick/candlestick-creator-toolkit/tree/main/tools/konr-wings) | I built a wing-shaped Windows crosshair for Overwatch. It stays centered when I move the game between monitors, and I can switch between Rainbow and Deep Black with a hotkey. |
+| [ILYFFMPEG](https://ilyffmpeg.yandleyick.com/) | I turn a YouTube link into a video file for my timeline, or save just the audio when a song was uploaded with a still image. |
+| [ILYMFFMPEG](https://ilymffmpeg.yandleyick.com/) | When a clip is embedded in a webpage, I paste the page link into this tool. It finds the main video player and saves the source video for editing. |
+| [Freestyle editor](https://github.com/yandleyick/candlestick-creator-toolkit/blob/main/docs/FREESTYLE.md) | I use a timestamped transcript to find a passage, watch it back, and set the cut from the setup through the payoff. I can then export the clip with editable captions. |
+| [Rate Freestyle](https://github.com/yandleyick/candlestick-creator-toolkit/blob/main/docs/RATE-FREESTYLE.md) | I built a Codex plugin to find standout writing in long practice transcripts and compare verses head to head. It gives me timestamps and explains where a rhyme, callback, or later bar develops an earlier idea. |
+| [Overwatch scanner](https://github.com/yandleyick/candlestick-creator-toolkit/blob/main/docs/OVERWATCH.md) | I built a kill-feed scanner to flag stretches where Tracer may have landed several final blows in one life. I jump to those timestamps, watch the whole fight, and pick the montage clips. |
+| [Restoration workflow](https://github.com/yandleyick/candlestick-creator-toolkit/blob/main/docs/RESTORATION.md) | I wrote the frame-recovery step for my Natural v3 workflow. I use it to bring back fine brightness detail, compare the result with the original footage, and decide which older Overwatch clips to denoise or upscale for a montage. |
+
+## Game in development
+
+I’m developing a [story-driven, single-player first-person shooter](projects/story-fps/README.md) that doubles as an aim trainer. Aim practice is part of playing through the story.
 
 ## Archive provenance and ownership
 
-My digital archive goes back to my first PC, which I got at age 10, and to the creation of my Google account. I consider that history part of jUjU software. The company treats the archive, its indexes, the intellectual property I own or create going forward, and all data I collect going forward as proprietary company assets. That includes the records I keep of where files came from and how I used them. When I save someone else’s video or screenshot, the original creator’s rights and any license terms still apply.
+My digital archive goes back to my first PC, which I got at age 10, and to the creation of my Google account. I consider that history part of ^jUjU software. The company treats the archive, its indexes, the intellectual property I own or create going forward, and all data I collect going forward as proprietary company assets. That includes the records I keep of where files came from and how I used them. When I save someone else’s video or screenshot, the original creator’s rights and any license terms still apply.
 
 ### Archive size
 
@@ -36,29 +66,14 @@ As of November 23, 2026, I can also trace my work through the following records.
 - **9 tre bloods.** In the Discord server I created, server-wide search found **2,301 messages** containing an image, video, or sound. Images appeared in **1,931** messages, video in **365**, and sound in **7**. Two messages matched both image and video. Including other files brought the total to **2,307 messages**. A message can contain multiple attachments or an embedded link, and the same media can appear more than once.
 
 I estimate that my wider Discord index covers roughly twice as many media items as my Drive and SSD archive. The measured count above covers 9 tre bloods alone. Overlap across my collections is still unknown.
+
 ## Musical & Prose Provenance
+
 Recorded and written output under `candlestick` / `yandleyick`:
+
 - **Freestyle Provenance.** **~12,000** estimated lifetime hours freestyling off the dome, with **177 curated cuts** (125 min / ~2.08 hrs across 36 sessions) and **182 extended cuts** (174 min / ~2.91 hrs across 10.4+ hrs of indexed VODs) recorded and preserved in the Freestyle Vault ([antiantipsychotics.com](https://antiantipsychotics.com) / [yandleyick.com](https://yandleyick.com))—representing under **0.03%** of total lifetime hours captured on tape.
 - **Songwriting Archive.** **17** songs & verse drafts (9 beat-linked + 8 untitled + 1 `EXTRA CREDIT` block) in the 2022–2026 master songs file totaling **4,584 total words** (4,283 lyric words across 435 lines)—representing ~1.3 hrs pure typing, ~12–15 hrs active songwriting, and ~20–38+ hrs beat-looping sessions—plus **5** earlier 2017–2019 lyric notebooks.
 - **Written Communication & Prose.** Unique, innovative cadence-driven written communication across a wide network of people, exemplified by the October 10, 2026 Best Man speech *"[Slowly then all at once; congratulations to JSM and WSM 10/10/26](https://docs.google.com/document/d/19AIkVD9Wr8d7Fxna0IIFksfW2MOna-AEpvcD3OpQ9MU/edit?usp=drivesdk&ouid=114981278100370352414)"* (10/10/2026), featuring the opening line: *"Slowly, then all at once. Such an unfortunate side effect of our misshapen perception of time is how hard we push towards tomorrow, only to become more fond of yesterday once its events compress all the way down to still images that occasionally come in color."*
-  
-## Candlestick Creator Toolkit
-
-I’ve built many tools and workflows. Seven of them are published in the Candlestick Creator Toolkit. I also curated a catalog of 88 third-party tools and resources, with links to the people and projects behind them. [Toolkit on GitHub](https://github.com/yandleyick/candlestick-creator-toolkit) · [Creator guide](https://yandleyick.com/guides/toolkit)
-
-| What I made | How I use it |
-| --- | --- |
-| [Konr Wings](https://github.com/yandleyick/candlestick-creator-toolkit/tree/main/tools/konr-wings) | I built a wing-shaped Windows crosshair for Overwatch. It stays centered when I move the game between monitors, and I can switch between Rainbow and Deep Black with a hotkey. |
-| [ILYFFMPEG](https://ilyffmpeg.yandleyick.com/) | I turn a YouTube link into a video file for my timeline, or save just the audio when a song was uploaded with a still image. |
-| [ILYMFFMPEG](https://ilymffmpeg.yandleyick.com/) | When a clip is embedded in a webpage, I paste the page link into this tool. It finds the main video player and saves the source video for editing. |
-| [Freestyle editor](https://github.com/yandleyick/candlestick-creator-toolkit/blob/main/docs/FREESTYLE.md) | I use a timestamped transcript to find a passage, watch it back, and set the cut from the setup through the payoff. I can then export the clip with editable captions. |
-| [Rate Freestyle](https://github.com/yandleyick/candlestick-creator-toolkit/blob/main/docs/RATE-FREESTYLE.md) | I built a Codex plugin to find standout writing in long practice transcripts and compare verses head to head. It gives me timestamps and explains where a rhyme, callback, or later bar develops an earlier idea. |
-| [Overwatch scanner](https://github.com/yandleyick/candlestick-creator-toolkit/blob/main/docs/OVERWATCH.md) | I built a kill-feed scanner to flag stretches where Tracer may have landed several final blows in one life. I jump to those timestamps, watch the whole fight, and pick the montage clips. |
-| [Restoration workflow](https://github.com/yandleyick/candlestick-creator-toolkit/blob/main/docs/RESTORATION.md) | I wrote the frame-recovery step for my Natural v3 workflow. I use it to bring back fine brightness detail, compare the result with the original footage, and decide which older Overwatch clips to denoise or upscale for a montage. |
-
-## Game in development
-
-I’m developing a story-driven, single-player first-person shooter that doubles as an aim trainer. Aim practice is part of playing through the story.
 
 ## Project notes
 
