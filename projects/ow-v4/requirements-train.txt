@@ -1,0 +1,6 @@
+-r requirements.txt
+opencv-python-headless>=4.9
+Pillow>=10
+onnx>=1.16
+onnxruntime>=1.18
+lpips>=0.1.4

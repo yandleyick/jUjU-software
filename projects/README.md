@@ -35,7 +35,7 @@ Follow a project link for its development notes. Public projects include links t
 | --- | --- | --- |
 | [Candlestick Creator Toolkit](toolkit/README.md) | Public source | Seven original tools and workflows alongside a catalog of 88 third-party resources. |
 | [Natural v3 restoration](natural/README.md) | Public source | Frame recovery for bringing back small changes in brightness in older footage. |
-| [OW-Synth V4 Ultra 25M](ow-v4/README.md) | Research | An experiment in replacing several restoration passes with one model. |
+| [OW-Synth V4 Ultra 25M](ow-v4/README.md) | MIT code · noncommercial weights | Restore gameplay at 2× resolution with a five-frame model. Includes PyTorch, ONNX and Colab. |
 | [GameUp and RIFE render pipeline](gameup/README.md) | Private build | Split a long render into jobs, check the frames and put the original audio back in sync. |
 | [Montage grading and shot review](montage-grades/README.md) | Private build | A ranked watchlist and a frame-by-frame player for comparing alternate cuts. |
 | [Skyfall effects library](sky-effects/README.md) | Private build | A browser player for comparing 52 looks on the same edit. |

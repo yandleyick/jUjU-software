@@ -1,0 +1,4 @@
+weights/*/part-* binary
+*.py text eol=lf
+*.ipynb text eol=lf
+*.md text eol=lf
