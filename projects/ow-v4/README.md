@@ -1,11 +1,82 @@
 # OW-Synth V4 Ultra 25M
 
-[^jUjU software](../../README.md) · [Project directory](../README.md) · **Research**
+[Open in Colab](https://colab.research.google.com/github/yandleyick/jUjU-software/blob/main/projects/ow-v4/Restore.ipynb) · [Run locally](#run-locally) · [Train from scratch](TRAINING.md) · [Model files](weights/LICENSE.md) · [Project directory](../README.md)
 
-Can one model clean up and upscale a gameplay recording in a single pass? This is a separate experiment from the [OwSynthNet v3-HD workflow](../owsynthnet/README.md), which blends multiple versions of each frame.
+**Restore compressed gameplay at twice the resolution, frame for frame.** OW-Synth V4 looks at two frames on either side of each picture to clean up compression artifacts while keeping small details like crosshairs, player outlines and kill-feed text readable. A 1920 × 1080 recording at 60 fps comes out at 3840 × 2160 at 60 fps.
 
-The December 18, 2026 checkpoint reached **106,000 of 120,000 training steps**. I keep the research code, training data and model weights private.
+The [code is MIT licensed](LICENSE). The [pretrained weights are CC BY-NC-SA 4.0](weights/LICENSE.md) for noncommercial use. Both the PyTorch checkpoint and ONNX export are included in Git. No account, external model host, V3 installation or Drive mount is needed for local inference.
 
-## Next step
+## Try it on Colab
 
-Compare V4 with v3-HD on the same held-out clips, especially thin outlines, camera turns and small text.
+Open [Restore.ipynb](https://colab.research.google.com/github/yandleyick/jUjU-software/blob/main/projects/ow-v4/Restore.ipynb), select a GPU and run the cells in order. The default demo generates a short test pattern. Uncheck **demo** to upload your own clip. The notebook checks the connected GPU, verifies both model files and offers the finished MP4 for download. Save it before the temporary runtime expires.
+
+## Run locally
+
+Use Python 3.11 or 3.12, a CUDA build of PyTorch, and FFmpeg 6 or newer with `ffprobe`, `setts` and either HEVC NVENC or 10-bit libx265. A GPU with enough memory for the full input frame is recommended. Install [PyTorch for your GPU](https://pytorch.org/get-started/locally/) in a virtual environment first.
+
+```sh
+git clone --depth 1 https://github.com/yandleyick/jUjU-software.git
+cd jUjU-software/projects/ow-v4
+python -m pip install -r requirements.txt
+python restore.py input.mp4 restored.mp4
+```
+
+The first run assembles the PyTorch model in `models/` and checks its SHA-256. To get both standalone model files, run `python weights.py`. The [weight manifest](weights/LICENSE.md) lists their sizes, checksums and attribution.
+
+| Option | Use |
+| --- | --- |
+| `--encoder auto` | Probe NVENC first, then try libx265. Inference stays on the selected device. |
+| `--segment 300` | Verify and save progress every 300 frames. Use a smaller number for shorter recovery intervals. |
+| `--compile` | Try PyTorch graph compilation on CUDA. Keep the graph only if it is faster and close to the eager result on the first input. |
+| `--weights path/to/ema.pth` | Run a compatible V4 checkpoint from your own training run. |
+| `--device cpu --encoder x265` | Run small checks without CUDA. Full-resolution CPU inference is slow. |
+
+**Recovery.** Repeat the same command after an interruption. Verified segments live in a folder such as `restored.mp4.owv4/`. The renderer checks the source and model hashes, resumes at the first incomplete segment and reads the two preceding frames for context. Keep that folder until you've checked the final video. Allow room for both the segments and the joined output. Existing output files are protected.
+
+**Input.** Use progressive, constant-rate video starting at zero, square pixels, even dimensions of at least 64 × 64 and 8-bit YUV 4:2:0. The renderer assumes SDR BT.709 limited range and left-sited chroma when tags are missing. Convert HDR, rotated, interlaced or variable-rate material before use. The first audio stream must be MP4-compatible, such as AAC. Additional audio, chapters and subtitles are omitted.
+
+**Output.** HEVC Main 10, 4:2:0, limited-range BT.709 with the first audio track copied. Output fps describes playback speed. Processing is offline. Look closely at fast cuts, thin text and particles, especially on footage with heavy compression. Predicted detail can differ from the original scene.
+
+## What the model sees
+
+```text
+     t−2        t−1         t         t+1        t+2
+      │          │          │          │          │
+      └──────────┴──────────┼──────────┴──────────┘
+                shared Haar feature encoder
+                            │
+                 center-guided temporal fusion
+                            │
+                multiscale restoration network
+                            │
+           2× residual + color and edge constraints
+                            │
+                  restored center frame
+```
+
+The [25,567,136-parameter model](research/v4_student_model.py) processes five RGB frames in chronological order. The [renderer](restore.py) repeats the nearest picture at the start and end. It preserves the original timeline without frame interpolation.
+
+For ONNX, use opset 17 with float32 input `input` shaped `[1, 15, H, W]` in the range [0, 1]. Concatenate RGB channels in time order. Reflect-pad the right and bottom to multiples of 64. The model uses FP16 internally and returns float32 `output` of shape `[1, 3, 2H, 2W]`. Crop back to twice the original dimensions. A 1080-line frame is padded to 1088 lines and cropped to 2160 after inference.
+
+## Validation and render history
+
+The training run finished at **120,000 steps**. The released exponential moving average (EMA) weights come from **step 70,000**, which had the highest recorded validation PSNR.
+
+| Checkpoint | Bicubic RGB PSNR | V4 RGB PSNR | Gain |
+| --- | ---: | ---: | ---: |
+| Selected · 70,000 | 31.8071 dB | 33.0430 dB | +1.2358 dB |
+| Final · 120,000 | 31.6749 dB | 32.7955 dB | +1.1206 dB |
+
+Each row compares predictions with bicubic upsampling on that validation pass. The trainer averages batch PSNR against paired targets. Sampled patches vary between passes. These are internal measurements from the private training run.
+
+The selected model processed **11,546 frames** of a 1080p60 gameplay edit on Colab L4 hardware. The 4K60 master passed a full decode, matched the source video and audio timestamps and preserved the AAC payload byte for byte. That run used the original production renderer. This portable CLI uses the same network and weights, with configurable dimensions, frame rate and recovery.
+
+## Test and extend
+
+```sh
+python -m unittest -v test_release
+```
+
+The tests cover short clips, temporal boundaries, damaged-segment recovery, fractional frame rates, audio integrity and model hashes. The video test uses libx264 and libx265. Install `onnxruntime` to include the PyTorch/ONNX comparison. See the [training guide](TRAINING.md) for the CPU training check, dataset layout, teacher-free training and ONNX export.
+
+This distribution covers the V4 source and model files in this directory. Recordings, music, private training data and the [V3 workflow](../owsynthnet/README.md) are separate. Third-party software remains under its own terms. This is an independent project, unaffiliated with Blizzard Entertainment.
