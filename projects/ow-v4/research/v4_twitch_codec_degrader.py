@@ -1188,7 +1188,7 @@ def run_self_test() -> Dict[str, Any]:
 
 def main(argv: Optional[Sequence[str]] = None) -> int:
     p = argparse.ArgumentParser(description="OWVSR-v4 Real Twitch/OBS Codec Degrader & Colab NVMe GOP Pre-Stager")
-    p.add_argument("--self-test", action="store_true", help="Run 100% CPU libzimg/x264/x265 self-test suite")
+    p.add_argument("--self-test", action="store_true", help="Test zscale and H.264/HEVC processing on CPU.")
     p.add_argument("--prestage-clips", type=Path, default=None, help="Directory of clean HD clips to pre-stage onto NVMe")
     p.add_argument("--out-dir", type=Path, default=None, help="Output NVMe directory for pre-staged GT/LR GOP `.npy` pairs")
     p.add_argument("--gops-per-clip", type=int, default=8)

@@ -2,6 +2,7 @@
 from pathlib import Path
 import shutil
 import subprocess as sp
+import sys
 import tempfile
 import unittest
 
@@ -23,6 +24,21 @@ class Release(unittest.TestCase):
     @classmethod
     def setUpClass(cls):
         torch.set_num_threads(4)
+
+    def test_command_help(self):
+        root = Path(__file__).resolve().parent
+        scripts = [root / "restore.py", root / "weights.py", root / "research/v4_student_model.py"]
+        try:
+            import cv2  # Training dependency
+        except ImportError:
+            pass
+        else:
+            scripts += [root / "research" / f"v4_{name}.py"
+                        for name in ("distill_train", "aux_gt_gpu", "twitch_codec_degrader")]
+        for script in scripts:
+            with self.subTest(script=script.name):
+                text = sp.check_output([sys.executable, str(script), "--help"], text=True)
+                self.assertIn("--help", text)
 
     def test_window_edges_and_resume(self):
         for count in range(1, 12):

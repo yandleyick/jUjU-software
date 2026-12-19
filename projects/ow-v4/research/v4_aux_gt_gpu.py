@@ -1035,7 +1035,7 @@ def run_cpu_self_test() -> Dict[str, Any]:
 
 def main() -> None:
     p = argparse.ArgumentParser(description="OWVSR-v4 batched GPU aux_gt perception supervisor.")
-    p.add_argument("--self-test", action="store_true", help="Run 100% CPU self-test (zero CUDA).")
+    p.add_argument("--self-test", action="store_true", help="Test auxiliary training targets on CPU.")
     args = p.parse_args()
     if args.self_test:
         res = run_cpu_self_test()
