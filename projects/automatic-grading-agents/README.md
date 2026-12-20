@@ -4,7 +4,7 @@
 
 ## Freestyle writing
 
-I built [Rate Freestyle](https://github.com/yandleyick/candlestick-creator-toolkit/blob/main/docs/RATE-FREESTYLE.md) to compare passages from long sessions. By default, it scores the writing on three criteria.
+I built [Rate Freestyle](../rate-freestyle/README.md) to compare passages from long sessions. By default, it scores the writing on three criteria.
 
 | Criterion | Weight | What I listen for |
 | --- | ---: | --- |
@@ -12,7 +12,7 @@ I built [Rate Freestyle](https://github.com/yandleyick/candlestick-creator-toolk
 | Depth | 30% | What does the line say beyond its first reading? |
 | Connected development | 40% | Does a later bar change the meaning of an earlier one or pay off a setup? |
 
-The timestamps let me hear both parts of a callback. I use the recording to judge delivery and timing.
+The timestamps let me hear both parts of a callback. In the [Freestyle Vault scorebook](../scorebook/README.md), the writing score accounts for half the grade. The other half comes from listening to timing, phrasing and delivery.
 
 ## Gameplay and montage clips
 

@@ -1,13 +1,9 @@
 # Aim Theory
 
-[^jUjU software](../../README.md) · [Project directory](../README.md) · **Live site**
+[^jUjU software](../../README.md) · [Project directory](../README.md) · **Maintenance**
 
-I use an interactive tour with camera moves and graphics to explain how I think about aiming.
+I use an interactive tour with camera moves and graphics to explain how I think about aiming. The tour has its own scene code and camera timing inside the [website project](../site/README.md).
 
-The tour has its own scene code and camera timing inside the website project.
+The public tour is offline for maintenance. I keep the scene files with the site so I can compare the desktop, mobile and reduced-motion versions.
 
-[Take the tour](https://yandleyick.com/aim-theory)
-
-## Next step
-
-Compare the tour on a phone and a desktop, including the reduced-motion path.
+[AimGod](../aimgod/README.md) · [Website / App Design](../website-app-design/README.md)

@@ -1,13 +1,9 @@
 # Creator wiki and gallery
 
-[^jUjU software](../../README.md) · [Project directory](../README.md) · **Live site**
+[^jUjU software](../../README.md) · [Project directory](../README.md) · **Maintenance**
 
-I built a searchable home for articles, clips and related media, with a gallery for browsing the archive.
+I built a searchable home for articles, clips and related media. A gallery lets me browse the archive, while the article pages connect individual claims to sources and recordings.
 
-The gallery and article routes are part of the website. The source archive stays private.
+The public wiki is offline for maintenance. I keep the gallery and article code with the [website](../site/README.md) and the source archive private.
 
-[Visit the wiki](https://yandleyick.com/wiki/Main_Page)
-
-## Next step
-
-Check that public examples work without author access or a signed-in browser.
+[Website / App Design](../website-app-design/README.md)

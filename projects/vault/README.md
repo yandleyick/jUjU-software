@@ -1,13 +1,15 @@
 # Freestyle Vault and listening pages
 
-[^jUjU software](../../README.md) · [Project directory](../README.md) · **Live site**
+[^jUjU software](../../README.md) · [Project directory](../README.md) · **Offline build**
 
-I made a listening room where I can go from a selected freestyle to the recording it came from. Separate pages let me compare short picks and longer cuts.
+I built the Vault so I could hear what came before a line. A short excerpt can point into a longer recording, right where the passage starts.
 
-The player reads a catalog of selected passages. Full sessions and working transcripts remain private.
+## The offline edition
 
-[Open the Freestyle Vault](https://yandleyick.com/freestyle-vault-200)
+- **275 entries** include 274 graded selections and a silent title card. I can filter by year or tone and open the [scorebook](../scorebook/README.md) to compare reviews.
+- **Full beats** connects 68 highlights to 49 longer recordings. I can hear the handoff, restart or beat change around a pick.
+- **The 29** collects 29 full performances from 15 sessions. The listening notes mark moments within a take.
 
-## Next step
+The original web page is offline for maintenance. I keep the expanded player, recordings and transcripts private.
 
-Verify playback and timestamp links against a small set of cleared recordings.
+[Freestyle editor](../freestyle-editor/README.md) · [Rate Freestyle](../rate-freestyle/README.md) · [50 v 50 comparison player](../fifty/README.md)

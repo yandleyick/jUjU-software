@@ -4,7 +4,7 @@
 
 I kept asking the same question when I went back through a practice session. Where did I set up an idea, and how many bars later did it pay off?
 
-**Rate Freestyle** puts that question, the scoring criteria and the comparison format in one Codex plugin. I can use it on one transcript or compare two performances side by side.
+**[Rate Freestyle](../rate-freestyle/README.md)** puts that question, the scoring criteria and the comparison format in one Codex plugin. I can use it on one transcript or compare two performances side by side.
 
 ## Inside the plugin
 

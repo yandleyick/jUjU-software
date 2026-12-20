@@ -1,6 +1,6 @@
 # OwSynthNet
 
-[^jUjU software](../../README.md) · [Project directory](../README.md) · **In development**
+[^jUjU software](../../README.md) · [Project directory](../README.md) · **Private V3 model**
 
 A fast turn can turn a thin red outline into a smear. Sharpening the whole frame can put a bright edge around every letter in the kill feed. I want to clean up the first problem without introducing the second.
 
@@ -14,6 +14,12 @@ I limit how far the result can move from local brightness and color values. The 
 2. Does an enemy outline stay the same width as the player crosses the frame?
 3. Does texture stay in place when I play the shot at full speed?
 
-## Development
+## Published restoration tools
 
-The network and weights are private. [Natural v3](../natural/README.md) covers the published frame-recovery code. [V4 research](../ow-v4/README.md) explores whether one model can take over more of the restoration process.
+I keep the V3 network and its weights private. [Natural v3](../natural/README.md) covers the frame recovery code I published in the Creator Toolkit.
+
+I released [OW-Synth V4 Ultra 25M](../ow-v4/README.md) as a standalone model. It takes five consecutive frames and restores the middle one at twice the width and height. A 1080p60 recording comes out at 4K60.
+
+The V4 code uses the MIT license. The [PyTorch and ONNX weights](../ow-v4/weights/LICENSE.md) use CC BY-NC-SA 4.0.
+
+[Run V4 locally](../ow-v4/README.md#run-locally) · [Open in Colab](https://colab.research.google.com/github/yandleyick/jUjU-software/blob/main/projects/ow-v4/Restore.ipynb) · [Validation results](../ow-v4/README.md#validation-and-render-history)

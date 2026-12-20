@@ -4,19 +4,19 @@ I'm Julian 'candlestick' McLendon (yandleyick), founder of ^jUjU software. I mak
 
 | Featured work | What I make |
 | :--- | :--- |
-| **[AimGod](projects/aimgod/README.md)** | A 1v1 aim trainer I’m building in Unreal Engine with 43 playable fighters and a hitbox viewer. |
-| **[OwSynthNet](projects/owsynthnet/README.md)** | A neural network I built to clean up compressed Overwatch footage while keeping player outlines and kill-feed text sharp. |
-| **[Automatic Editing Agents](projects/automatic-editing-agents/README.md)** | I sync gameplay to the beat of a song and cut freestyle recordings into captioned videos. |
+| **[AimGod](projects/aimgod/README.md)** | My 1v1 aim trainer in Unreal Engine has a 43-fighter roster, a hitbox viewer and a separate online playtest. |
+| **[OwSynthNet](projects/owsynthnet/README.md)** | I built this neural network to restore compressed Overwatch footage while keeping player outlines and kill-feed text sharp. |
+| **[Automatic Editing Agents](projects/automatic-editing-agents/README.md)** | I time gameplay cuts to the beat, loop transitions and turn freestyle recordings into captioned videos. |
 | **[Automatic Clipping Agents](projects/automatic-clipping-agents/README.md)** | My agents scan hours of footage for highlights and take me straight to the start of each play. |
 | **[Automatic Grading Agents](projects/automatic-grading-agents/README.md)** | I rank gameplay clips and compare freestyle verses. Each pick comes with a reason and a moment I can replay. |
 | **[Plugin Creation](projects/plugin-creation/README.md)** | I build plugins like Rate Freestyle, which brings my scoring rubric and verse comparisons into Codex. |
-| **[Website / App Design](projects/website-app-design/README.md)** | I design interactive websites and desktop apps, from the Aim Theory tour to movie players for Windows and Mac. |
+| **[Website / App Design](projects/website-app-design/README.md)** | I build interactive 3D pieces like Mahasamadhi, listening rooms and movie players for Windows and Mac. |
 
-**[Browse the full project directory](projects/README.md)** · [Creator Toolkit](#candlestick-creator-toolkit) · [Archive history](#archive-provenance-and-ownership)
+**[Browse all 44 project pages](projects/README.md)** · [OW-Synth V4](projects/ow-v4/README.md) · [Mahasamadhi](projects/mahasamadhi/README.md) · [Creator Toolkit](#candlestick-creator-toolkit) · [Archive history](#archive-provenance-and-ownership)
 
 ## Candlestick Creator Toolkit
 
-I’ve built many tools and workflows. Seven of them are published in the Candlestick Creator Toolkit. I also curated a catalog of 88 third-party tools and resources, with links to the people and projects behind them. [Toolkit on GitHub](https://github.com/yandleyick/candlestick-creator-toolkit) · [Creator guide](https://yandleyick.com/guides/toolkit)
+I’ve built many tools and workflows. Seven of them are published in the Candlestick Creator Toolkit. I also curated a catalog of 88 third-party tools and resources, with links to the people and projects behind them. [Toolkit on GitHub](https://github.com/yandleyick/candlestick-creator-toolkit) · [Windows setup](https://github.com/yandleyick/candlestick-creator-toolkit/blob/main/docs/SETUP.md)
 
 | What I made | How I use it |
 | --- | --- |

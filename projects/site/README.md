@@ -2,14 +2,12 @@
 
 [^jUjU software](../../README.md) · [Project directory](../README.md) · **Live site**
 
-My site brings the wiki, videos, guides and experiments under one navigation system. I’ve worked on both static pages and a server-backed edition.
+The [homepage](https://yandleyick.com/) opens with a still from [Mahasamadhi](../mahasamadhi/README.md). Visitors can preview all four scenes, watch the film or choose to load the interactive version.
 
-I maintain the site code separately from the media library and publishing configuration.
+The 3D scene uses enough graphics memory that I keep it behind a separate start screen. The [video player](https://yandleyick.com/mahasamadhi/watch/) works without WebGL.
 
-[Visit Yandleyick](https://yandleyick.com/)
+## Other projects on the site
 
-[Website and app projects](../website-app-design/README.md)
+The [Aim Theory tour](../aim/README.md), [wiki](../wiki/README.md), original [Freestyle Vault](../vault/README.md) page and web guide are offline for maintenance. The [toolkit setup guide](https://github.com/yandleyick/candlestick-creator-toolkit/blob/main/docs/SETUP.md) is available on GitHub.
 
-## Next step
-
-Check the production routes and mobile navigation before merging changes from older copies.
+[Website / App Design](../website-app-design/README.md)
