@@ -1,0 +1,7 @@
+# Preserve original release bytes and detached signatures on all platforms.
+release/** -text
+source/** -text
+source/**/*.ico binary
+source/**/*.icns binary
+release/*.sig binary
+release/*.tsr binary

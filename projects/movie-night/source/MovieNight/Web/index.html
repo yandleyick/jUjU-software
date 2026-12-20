@@ -1,0 +1,84 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+  <meta name="color-scheme" content="light">
+  <meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'self' file:; style-src 'self' file:; img-src https: data:; connect-src 'none'; object-src 'none'; base-uri 'none'; form-action 'none'">
+  <title>movie night</title>
+  <link rel="stylesheet" href="styles.css">
+  <script src="app.js" defer></script>
+</head>
+<body>
+  <svg class="symbols" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
+    <symbol id="i-browse" viewBox="0 0 24 24"><rect x="3" y="3" width="7.2" height="7.2" rx="1.6"/><rect x="13.8" y="3" width="7.2" height="7.2" rx="1.6"/><rect x="3" y="13.8" width="7.2" height="7.2" rx="1.6"/><rect x="13.8" y="13.8" width="7.2" height="7.2" rx="1.6"/></symbol>
+    <symbol id="i-library" viewBox="0 0 24 24"><rect x="3" y="4" width="3.5" height="16" rx="1"/><rect x="9" y="4" width="3.5" height="16" rx="1"/><path d="m15.2 5.2 3.5-1 3.8 15.1-3.5.9z"/></symbol>
+    <symbol id="i-transfer" viewBox="0 0 24 24"><path d="M12 3v12m-4.5-4.5L12 15l4.5-4.5M4 15v4a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2v-4"/></symbol>
+    <symbol id="i-search" viewBox="0 0 24 24"><circle cx="10.4" cy="10.4" r="6.3"/><path d="m15 15 5 5"/></symbol>
+    <symbol id="i-folder" viewBox="0 0 24 24"><path d="M3 7a2 2 0 0 1 2-2h5l2.1 2.3H19a2 2 0 0 1 2 2V18a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2Z"/></symbol>
+    <symbol id="i-user" viewBox="0 0 24 24"><circle cx="12" cy="12" r="9"/><circle cx="12" cy="9.3" r="3"/><path d="M5.6 18.3c.9-2.9 3.1-4.2 6.4-4.2s5.5 1.3 6.4 4.2"/></symbol>
+    <symbol id="i-friends" viewBox="0 0 24 24"><circle cx="9" cy="8" r="3.2"/><path d="M2.5 19.5c.1-3.3 2.7-5.2 6.5-5.2s6.4 1.9 6.5 5.2M15 5.2a3 3 0 0 1 0 5.8m2.2 3.4c2.6.7 4.1 2.3 4.3 5.1"/></symbol>
+    <symbol id="i-youtube" viewBox="0 0 24 24"><rect x="2.1" y="5" width="19.8" height="14" rx="4"/><path d="m10.1 9 5 3-5 3z" stroke-width="1.1" fill="currentColor"/></symbol>
+    <symbol id="i-room" viewBox="0 0 24 24"><rect x="2.5" y="4" width="19" height="13" rx="2"/><path d="M9 20h6M12 17v3m-2-13 5.2 3.5L10 14z"/></symbol>
+    <symbol id="i-film" viewBox="0 0 24 24"><rect x="2.5" y="4" width="19" height="16" rx="2"/><path d="M7 4v16M17 4v16M2.5 9H7m-4.5 6H7m10-6h4.5M17 15h4.5"/></symbol>
+    <symbol id="i-close" viewBox="0 0 24 24"><path d="m6 6 12 12M18 6 6 18"/></symbol>
+    <symbol id="i-play" viewBox="0 0 24 24"><path d="M7.5 4.5v15l12-7.5z"/></symbol>
+  </svg>
+  <aside class="sidebar" aria-label="Sidebar">
+    <div class="brand" aria-label="movie night">
+      <span class="brand-mark" aria-hidden="true"><i></i><i></i></span><span class="brand-name">movie night</span>
+    </div>
+    <nav aria-label="Main navigation">
+      <button class="nav-item" data-view="browse" aria-current="page" title="Browse"><svg class="icon"><use href="#i-browse"/></svg><span>Browse</span></button>
+      <button class="nav-item" data-view="library" title="Library"><svg class="icon"><use href="#i-library"/></svg><span>Library</span></button>
+      <button class="nav-item" data-view="jobs" title="Transfers"><svg class="icon"><use href="#i-transfer"/></svg><span>Transfers</span><span id="job-count" class="count" hidden></span></button>
+      <div class="sidebar-rule"></div>
+      <button id="friends" class="nav-item" data-section="friends" title="Friends and invitations (⌘K)" aria-label="Friends and invitations"><svg class="icon"><use href="#i-friends"/></svg><span>Friends</span><span id="invite-count" class="count" hidden></span></button>
+      <button id="room" class="nav-item" data-section="room" title="Watch together (⌘R)" aria-label="Watch together"><svg class="icon"><use href="#i-room"/></svg><span id="room-name">Watch together</span></button>
+      <button id="youtube" class="nav-item" data-section="youtube" title="Import from YouTube (⌘U)" aria-label="Import from YouTube"><svg class="icon"><use href="#i-youtube"/></svg><span>YouTube</span></button>
+    </nav>
+    <div class="sidebar-foot">
+      <button id="open-file" class="nav-item" title="Open movie file"><svg class="icon"><use href="#i-folder"/></svg><span>Open file…</span></button>
+      <div class="sidebar-rule"></div>
+      <button id="account" class="nav-item account" title="Account"><svg class="icon"><use href="#i-user"/></svg><span id="account-name">Account</span></button>
+    </div>
+  </aside>
+  <main>
+    <header class="header">
+      <div class="heading-row">
+        <h1 id="heading">Browse</h1>
+        <form id="search-form" role="search">
+          <svg class="icon"><use href="#i-search"/></svg>
+          <input type="search" id="search-box" maxlength="180" aria-label="Search movies" placeholder="Search movies" autocomplete="off" spellcheck="false">
+        </form>
+      </div>
+      <nav id="filters" class="filters" aria-label="Movie filters">
+        <button data-filter="newest" aria-pressed="true">New releases</button>
+        <button data-filter="popular" aria-pressed="false">Popular</button>
+        <span class="filter-rule" aria-hidden="true"></span>
+        <button data-filter="action" aria-pressed="false">Action</button>
+        <button data-filter="comedy" aria-pressed="false">Comedy</button>
+        <button data-filter="thriller" aria-pressed="false">Thrillers</button>
+        <button data-filter="sci-fi" aria-pressed="false">Sci-fi</button>
+      </nav>
+    </header>
+    <div id="viewport" class="viewport" tabindex="-1" aria-label="Movies">
+      <div id="grid" class="movie-grid"></div>
+      <div id="transfer-list" class="transfer-list" hidden></div>
+      <div id="state" class="state" role="status" aria-live="polite" hidden></div>
+      <div id="sentinel" aria-hidden="true"></div>
+    </div>
+  </main>
+  <dialog id="detail" aria-labelledby="detail-title">
+    <button class="icon-button close" id="detail-close" aria-label="Close movie details" title="Close"><svg class="icon"><use href="#i-close"/></svg></button>
+    <div class="detail-layout">
+      <div id="detail-art" class="art detail-art"></div>
+      <div class="detail-copy"><h2 id="detail-title"></h2><p id="detail-meta" class="detail-meta"></p><p id="detail-description"></p>
+        <p id="detail-error" class="error" role="status" hidden></p>
+        <button id="detail-action" class="primary"></button>
+      </div>
+    </div>
+  </dialog>
+  <div id="toast" class="toast" role="status" aria-live="polite" hidden></div>
+</body>
+</html>

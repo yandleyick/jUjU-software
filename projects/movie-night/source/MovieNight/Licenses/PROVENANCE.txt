@@ -1,0 +1,28 @@
+Movie Night macOS playback runtime
+
+Runtime                VideoLAN VLCKit 3.7.3 for macOS
+Original archive       VLCKit-3.7.3-319ed2c0-79128878.tar.xz
+Archive length         88,186,488 bytes
+Archive SHA-256        019afdae4e2e2d0f3ac325fac8f7ba0af25dca70b9d157df7d60db88e0be8e5d
+Framework executable   VLCKit.framework/Versions/A/VLCKit
+Executable SHA-256     920dac24fa9fa31d03c3aae4b49bf605d2eec4fa6f35187c46b67242bca2f43a
+Staging ZIP SHA-256    36a96030e3e4300d0245eeac7051f2264e8f22a577dabb13cf512895b523bfe5
+
+Official distribution
+https://download.videolan.org/pub/cocoapods/prod/VLCKit-3.7.3-319ed2c0-79128878.tar.xz
+
+Project and corresponding source
+https://www.videolan.org/projects/vlckit.html
+https://code.videolan.org/videolan/VLCKit/-/tree/319ed2c0
+https://code.videolan.org/videolan/vlc/-/tree/79128878
+
+The original macOS universal framework and its six symbolic links are
+preserved. The main framework binary contains arm64 and x86_64 Mach-O
+slices. The VLC codec and demuxer modules are statically linked inside
+the framework. Its dynamic load commands reference Apple system libraries
+and frameworks. The original distribution's COPYING.txt accompanies this
+framework as COPYING-VLCKit.txt. See the upstream source and contribution
+trees for component copyright and license notices.
+
+Install VLCKit.framework in the app's Contents/Frameworks folder.
+Preserve UNIX symlinks and executable permissions when assembling the app.

@@ -1,0 +1,43 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'self' file:; style-src 'self' file: 'unsafe-inline'; img-src data:; connect-src 'none'; object-src 'none'; base-uri 'none'; form-action 'none'">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <title>Watch together</title>
+  <link rel="stylesheet" href="together.css">
+  <script defer src="together.js"></script>
+</head>
+<body>
+  <svg class="defs" aria-hidden="true" xmlns="http://www.w3.org/2000/svg">
+    <symbol viewBox="0 0 24 24" id="friends"><circle cx="9" cy="8" r="3.5"/><path d="M2 20v-1a6 5 0 0 1 6-5h2a6 5 0 0 1 6 5v1M16 5a3 3 0 0 1 0 6m2 4q4 0 4 5"/></symbol>
+    <symbol viewBox="0 0 24 24" id="room"><rect x="2" y="4" width="20" height="14" rx="2.5"/><path d="m10 8 5 3-5 3zM8 21h8"/></symbol>
+    <symbol viewBox="0 0 24 24" id="youtube"><rect x="2" y="5" width="20" height="14" rx="4"/><path d="m10 9 5 3-5 3z"/></symbol>
+    <symbol viewBox="0 0 24 24" id="plus"><path d="M12 5v14M5 12h14"/></symbol>
+    <symbol viewBox="0 0 24 24" id="check"><path d="m5 12 4.8 4.8L19 7"/></symbol>
+    <symbol viewBox="0 0 24 24" id="close"><path d="M6 6l12 12M6 18 18 6"/></symbol>
+    <symbol viewBox="0 0 24 24" id="copy"><rect x="8" y="8" width="12" height="13" rx="2"/><path d="M5 16H4a1 1 0 0 1-1-1V5a2 2 0 0 1 2-2h9a2 2 0 0 1 2 2"/></symbol>
+    <symbol viewBox="0 0 24 24" id="discord"><path fill="currentColor" stroke="none" fill-rule="evenodd" d="M5 4.8Q7 3.7 9 3.5l.7 1.4q2.3-.4 4.6 0l.7-1.4q2 .2 4 1.3c3 4.2 3.8 8.3 3.6 12.4-1.6 1.5-3.5 2.3-5.6 3L15.8 18l1.8-.9-.5-.4q-5.1 2.4-10.2 0l-.5.4 1.8.9L7 20.2c-2.1-.7-4-1.5-5.6-3C1.2 13.1 2 9 5 4.8ZM6.5 12a1.9 2.2 0 1 0 3.8 0 1.9 2.2 0 1 0-3.8 0Zm7.2 0a1.9 2.2 0 1 0 3.8 0 1.9 2.2 0 1 0-3.8 0Z"/></symbol>
+    <symbol viewBox="0 0 24 24" id="sync"><path d="M3 11a9 9 0 0 1 15.2-5.2L21 9m0-6v6h-6m6 4a9 9 0 0 1-15.2 5.2L3 15m0 6v-6h6"/></symbol>
+    <symbol viewBox="0 0 24 24" id="file"><path d="M21 9 10.7 19.3a5.6 5.6 0 0 1-8-8L12 2a4 4 0 0 1 5.6 5.6l-8.4 8.5a2 2 0 0 1-2.8-2.8L14 5.8"/></symbol>
+    <symbol viewBox="0 0 24 24" id="screen"><rect x="2" y="4" width="20" height="13.5" rx="2"/><path d="M12 18v3m-5 0h10"/></symbol>
+    <symbol viewBox="0 0 24 24" id="lock"><rect x="5" y="10" width="14" height="11" rx="2.4"/><path d="M8 10V7a4 4 0 0 1 8 0v3m-4 4v3"/></symbol>
+    <symbol viewBox="0 0 24 24" id="more"><path stroke-width="3.4" d="M5 12h.1M12 12h.1M19 12h.1"/></symbol>
+    <symbol viewBox="0 0 24 24" id="library"><path d="M4 4v16M9 4v16m4-15 4-1 4 15-4 1z"/></symbol>
+    <symbol viewBox="0 0 24 24" id="folder"><path d="M3 7a2 2 0 0 1 2-2h5l2.4 2.5H19a2 2 0 0 1 2 2V18a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2z"/></symbol>
+    <symbol viewBox="0 0 24 24" id="save"><path d="M12 3v12m-5-5 5 5 5-5M4 16v3a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2v-3"/></symbol>
+  </svg>
+  <header>
+    <nav aria-label="Watch together">
+      <button data-act="friends"><svg><use href="#friends"/></svg>Friends<span id="count" hidden></span></button>
+      <button data-act="room"><svg><use href="#room"/></svg><span>Room</span><i id="live" hidden></i></button>
+      <button data-act="youtube"><svg><use href="#youtube"/></svg>YouTube</button>
+    </nav>
+    <button id="profile" data-act="profile" title="Profile and devices" aria-label="Profile and devices" hidden></button>
+  </header>
+  <div id="alerts" role="status"></div>
+  <main id="surface"><div class="loading" role="status">Opening Movie Night…</div></main>
+  <dialog id="modal" aria-labelledby="modal-title"></dialog>
+  <div id="toast" role="status" aria-live="polite" hidden></div>
+</body>
+</html>

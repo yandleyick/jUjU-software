@@ -1,0 +1,40 @@
+<Window x:Class="Frame.App.TogetherWindow"
+        xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+        xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+        xmlns:shell="clr-namespace:System.Windows.Shell;assembly=PresentationFramework"
+        Width="880" Height="770" MinWidth="440" MinHeight="440"
+        ShowInTaskbar="False" WindowStyle="None" ResizeMode="CanResize" UseLayoutRounding="True"
+        Background="#11151C" Foreground="{StaticResource Text}" FontFamily="Segoe UI"
+        Title="Frame · Watch together" Closing="Window_Closing" PreviewKeyDown="Window_KeyDown">
+    <shell:WindowChrome.WindowChrome>
+        <shell:WindowChrome CaptionHeight="40" ResizeBorderThickness="6" CornerRadius="10" GlassFrameThickness="0"/>
+    </shell:WindowChrome.WindowChrome>
+    <Border BorderBrush="#3B414B" BorderThickness="1">
+        <Grid>
+            <Grid.RowDefinitions>
+                <RowDefinition Height="44"/>
+                <RowDefinition/>
+            </Grid.RowDefinitions>
+            <Border Background="#151921" BorderBrush="#2D323D" BorderThickness="0,0,0,1">
+                <Grid Margin="16,0,7,0">
+                    <StackPanel Orientation="Horizontal" VerticalAlignment="Center">
+                        <Border Background="{StaticResource Accent}" Width="21" Height="21" CornerRadius="5">
+                            <TextBlock Text="F" FontSize="15" FontWeight="Bold" Foreground="#211B14" HorizontalAlignment="Center" VerticalAlignment="Center"/>
+                        </Border>
+                        <TextBlock Text="Watch together" Margin="9,0,0,1" FontSize="14" FontWeight="SemiBold" VerticalAlignment="Center"/>
+                    </StackPanel>
+                    <StackPanel Orientation="Horizontal" HorizontalAlignment="Right" shell:WindowChrome.IsHitTestVisibleInChrome="True">
+                        <Button Content="□" Width="36" Height="30" Padding="0" Style="{StaticResource Quiet}" Click="Maximize_Click" ToolTip="Maximize or restore" AutomationProperties.Name="Maximize or restore"/>
+                        <Button Content="×" Width="36" Height="30" Padding="0" FontSize="19" Style="{StaticResource Quiet}" Click="Close_Click" ToolTip="Close panel" AutomationProperties.Name="Close panel"/>
+                    </StackPanel>
+                </Grid>
+            </Border>
+            <Grid x:Name="PanelHost" Grid.Row="1">
+                <StackPanel x:Name="Notice" Margin="30" VerticalAlignment="Center" HorizontalAlignment="Center">
+                    <TextBlock x:Name="Message" Text="Opening Watch together…" TextWrapping="Wrap" TextAlignment="Center" Foreground="{StaticResource Muted}" FontSize="15" MaxWidth="470" AutomationProperties.LiveSetting="Polite"/>
+                    <Button x:Name="Retry" Content="Try again" Style="{StaticResource Primary}" HorizontalAlignment="Center" Margin="0,16,0,0" Visibility="Collapsed" Click="Retry_Click"/>
+                </StackPanel>
+            </Grid>
+        </Grid>
+    </Border>
+</Window>

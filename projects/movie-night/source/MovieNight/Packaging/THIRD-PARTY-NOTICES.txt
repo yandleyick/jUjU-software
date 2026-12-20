@@ -1,0 +1,34 @@
+movie night for macOS
+
+The application's original source is available under GPL-3.0-or-later. See LICENSE.
+The companion archive "movie night - source.zip" contains source, build scripts,
+dependency checksums, the qBittorrent packager's source bundle and the matching
+VLCKit and VLC source snapshots. Keep it available alongside the application.
+
+qBittorrent-nox 5.2.4 is distributed under the upstream qBittorrent license.
+The Apple silicon helper includes libtorrent, Qt, OpenSSL and Boost. The binary
+is the packager's original signed executable. See SOURCE.txt and qBittorrent/
+in the app's Licenses directory for authors, license texts and build provenance.
+In the source archive these files are under Licenses/.
+
+VideoLAN's VLCKit 3.7.3 framework is distributed under its LGPL license. See
+COPYING-VLCKit.txt and PROVENANCE.txt. It embeds VLC and upstream contributed
+codec, container and media-processing libraries. The source archive includes
+VLCKit revision 319ed2c0 and VLC revision 79128878, including VLC's contrib/
+directory with build recipes, library source locations, patches and checksums.
+The framework, including both original CPU slices, is a separately replaceable
+bundle under Contents/Frameworks. Rebuild and ad-hoc sign your modified app
+with the included scripts when replacing the framework.
+
+The self-contained Microsoft .NET 10 runtime and Microsoft.Data.Sqlite carry
+their respective MIT notices. Additional notices for runtime components are in
+DotNet-ThirdPartyNotices.txt. HtmlAgilityPack is copyright ZZZ Projects Inc.
+and licensed under MIT. SQLitePCLRaw 2.1.13 is copyright SourceGear, LLC and
+licensed under Apache-2.0. SQLite itself is in the public domain.
+
+macOS provides AppKit, WebKit, QuartzCore and other system frameworks.
+The linked sites and catalogs are independent external services.
+
+YouTube import uses separate, optional tools. These executables are not
+bundled in the app. See YouTubeTools.md for provenance and licensing or
+Shared/YouTubeTools/README.md in the corresponding source archive.

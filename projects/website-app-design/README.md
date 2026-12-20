@@ -19,8 +19,8 @@ The [Aim Theory tour](../aim/README.md) and [creator wiki](../wiki/README.md) ar
 
 ## On the desktop
 
-- **[Frame](../frame/README.md)** puts a poster wall, queue and video player in one Windows app.
+- **[FRAME](../frame/README.md)** puts a poster wall, queue and video player in one Windows app.
 - **[movie night](../movie-night/README.md)** takes a Mac user from a poster to native playback in the same window.
 - **[GAMEDAY](../gameday/README.md)** pairs a sports viewer with a recording timeline on Windows and Mac.
 
-I keep the desktop builds and service configuration separate from this repository.
+[Try the sync demo and download both players](https://yandleyick.com/movie-night/) or [read the source](../movie-night/source/README.md). The players share a friends list and room clock. I keep live service configuration and private keys out of this repository.

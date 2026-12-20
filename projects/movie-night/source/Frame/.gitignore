@@ -1,0 +1,11 @@
+**/bin/
+**/obj/
+**/*_wpftmp.*
+**/TestResults/
+.build-cache/
+dist/
+*.user
+*.suo
+*.pdb
+src/Frame.App/native/mpv/libmpv-2.dll
+src/Frame.App/native/qbittorrent/qbittorrent.exe

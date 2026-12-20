@@ -1,0 +1,26 @@
+<Project Sdk="Microsoft.NET.Sdk">
+  <PropertyGroup>
+    <OutputType>WinExe</OutputType><TargetFramework>net10.0-windows</TargetFramework>
+    <UseWPF>true</UseWPF><UseWindowsForms>true</UseWindowsForms>
+    <ImplicitUsings>enable</ImplicitUsings><Nullable>enable</Nullable>
+    <AssemblyName>Frame</AssemblyName><RootNamespace>Frame.App</RootNamespace>
+    <Version>0.5.0</Version><ApplicationManifest>app.manifest</ApplicationManifest>
+    <!-- Release snapshots carry Shared/ inside Frame-source. In a checkout it is a sibling. -->
+    <FrameSharedRoot Condition="Exists('$(MSBuildThisFileDirectory)../../Shared/Watch/WatchHub.cs')">$(MSBuildThisFileDirectory)../../Shared</FrameSharedRoot>
+    <FrameSharedRoot Condition="'$(FrameSharedRoot)' == ''">$(MSBuildThisFileDirectory)../../../Shared</FrameSharedRoot>
+    <ApplicationIcon>Assets/Frame.ico</ApplicationIcon>
+    <PlatformTarget>x64</PlatformTarget><RuntimeIdentifier>win-x64</RuntimeIdentifier>
+    <!-- WPF owns startup; WinForms is used only for the tray. DPI is intentionally declared in the WPF manifest. -->
+    <NoWarn>$(NoWarn);WFO0003</NoWarn>
+  </PropertyGroup>
+  <ItemGroup>
+    <ProjectReference Include="../Frame.Core/Frame.Core.csproj" />
+    <InternalsVisibleTo Include="Frame.WindowsChecks" />
+    <PackageReference Include="Microsoft.Web.WebView2" Version="1.0.4314.35" />
+    <PackageReference Include="Microsoft.Data.Sqlite" Version="10.0.15" />
+    <Content Include="native/**/*" CopyToOutputDirectory="PreserveNewest" CopyToPublishDirectory="PreserveNewest" />
+    <Compile Include="$(FrameSharedRoot)/Watch/*.cs" Link="Together/%(Filename)%(Extension)" />
+    <EmbeddedResource Include="$(FrameSharedRoot)/Web/together.html;$(FrameSharedRoot)/Web/together.css;$(FrameSharedRoot)/Web/together.js" LogicalName="Frame.Together.Web.%(Filename)%(Extension)" Link="Together/Web/%(Filename)%(Extension)" />
+  </ItemGroup>
+  <ItemGroup><Using Remove="System.Windows.Forms" /><Using Remove="System.Drawing" /></ItemGroup>
+</Project>
