@@ -1,6 +1,6 @@
 # Project directory
 
-[^jUjU software](../README.md) · 44 project pages · Updated December 20, 2026
+[^jUjU software](../README.md) · 48 project pages · Updated December 20, 2026
 
 [Games and aim training](#games-and-aim-training) · [Interactive art](#interactive-art) · [Editing and restoration](#editing-and-restoration) · [Websites and apps](#websites-and-apps) · [Audio and recording](#audio-and-recording)
 
@@ -10,13 +10,13 @@ Each page explains what I built and where to try it. For private projects, I sha
 
 | Project | Availability | What it does |
 | --- | --- | --- |
-| **[AimGod](aimgod/README.md)** | In development | Practice 1v1 aim and compare standing and crouched hitboxes in Unreal Engine. |
-| **[OwSynthNet](owsynthnet/README.md)** | Private V3 model | Restore compressed gameplay while preserving player outlines and small text. |
+| **[AimGod](aimgod/README.md)** | In development | Practice 1v1 aim with 43 fighters and compare movement, sightlines and hitboxes. |
+| **[OwSynthNet](owsynthnet/README.md)** | Private V3 · public V4 | See how I restore compressed gameplay and compare the original footage with the 4K60 result. |
 | **[Automatic Editing Agents](automatic-editing-agents/README.md)** | Public tools and private edits | Time shots to the music and cut captioned performances from transcripts. |
 | **[Automatic Clipping Agents](automatic-clipping-agents/README.md)** | Public tools and private builds | Find fights in long recordings using kill-feed events and bursts of chat. |
 | **[Automatic Grading Agents](automatic-grading-agents/README.md)** | Public tools and private reviews | Rank gameplay clips and compare verses with timestamps for each pick. |
-| **[Plugin Creation](plugin-creation/README.md)** | Public example | Package the Rate Freestyle rubric and review process as a Codex plugin. |
-| **[Website / App Design](website-app-design/README.md)** | Live sites and desktop builds | Explore interactive 3D scenes, listening rooms and movie players. |
+| **[Plugin Creation](plugin-creation/README.md)** | Public and private plugins | Compare verses with Rate Freestyle or inspect the reasoning behind a simulated court’s vote. |
+| **[Website / App Design](website-app-design/README.md)** | Live sites and desktop builds | Explore interactive 3D scenes, voice rooms and synchronized movie players. |
 
 ## Games and aim training
 
@@ -59,12 +59,16 @@ Each page explains what I built and where to try it. For private projects, I sha
 
 | Project | Availability | What it does |
 | --- | --- | --- |
-| [Yandleyick.com](site/README.md) | Live site | The current home of Mahasamadhi, with stills, a video player and a WebGL experience. |
+| [Yandleyick.com](site/README.md) | Live site | Find the live demos, interactive reports and downloads in one place. |
+| [Harmony](harmony/README.md) | Public demo · invite-only service | Try a sample chat, join a simulated voice room and explore the call benchmarks. |
+| [Minority Report](minority-report/README.md) | Interactive demo | Remove one piece of evidence and see how nine simulated judges change their votes. |
+| [OG Mercy MetaAnalysis](og-mercy/README.md) | Interactive report | Filter historical Overwatch complaints and trace a ranking back to the source records. |
 | [ILYFFMPEG](ily/README.md) | Live site | Save video or audio from a YouTube link for editing. |
 | [ILYMFFMPEG](ilym/README.md) | Live site | Find the main video embedded in a webpage and save the source for editing. |
 | [FRAME 0.5.0](frame/README.md) | Open source · GPL-3.0-or-later | Watch movies or imported YouTube videos on Windows 11 and host invite-only rooms. |
-| [movie night 1.1.0](movie-night/README.md) | Open source · GPL-3.0-or-later | Watch on an Apple silicon Mac, with the same friends and playback timeline as FRAME. |
+| [movie night 1.1.0](movie-night/README.md) | Open source · GPL-3.0-or-later | Apple silicon companion to FRAME. Native playback on macOS still needs testing. |
 | [GAMEDAY](gameday/README.md) | Private build | A sports viewer with a recording timeline for Windows and Mac. |
+| [DIDsluts](didsluts/README.md) | 18+ demo | Read four fictional stories and try a dating demo with branching conversations. |
 | [Aim Theory](aim/README.md) | Maintenance | A guided camera tour of how I think about aiming. |
 | [Creator wiki and gallery](wiki/README.md) | Maintenance | Search articles, clips and source references, then browse related media in a gallery. |
 

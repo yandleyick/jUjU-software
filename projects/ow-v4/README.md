@@ -4,6 +4,8 @@
 
 **Restore compressed gameplay at twice the resolution, frame for frame.** OW-Synth V4 looks at two frames on either side of each picture to clean up compression artifacts while keeping small details like crosshairs, player outlines and kill-feed text readable. A 1920 × 1080 recording at 60 fps comes out at 3840 × 2160 at 60 fps.
 
+**[Compare the original and the 4K60 render in your browser](https://yandleyick.com/OWSynthNetv4)**. Press **A** for the original or **B** for V4. Use the comma and period keys to step through individual frames. The footage includes flashing lights and fast camera movement.
+
 The [code is MIT licensed](LICENSE). The [pretrained weights are CC BY-NC-SA 4.0](weights/LICENSE.md) for noncommercial use. Both the PyTorch checkpoint and ONNX export are included in Git. No account, external model host, V3 installation or Drive mount is needed for local inference.
 
 ## Try it on Colab

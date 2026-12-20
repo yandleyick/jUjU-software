@@ -9,7 +9,13 @@ I design these interfaces around the moment someone wants to get back to. That m
 | Project | What I built |
 | --- | --- |
 | [Mahasamadhi](../mahasamadhi/README.md) | Four 3D scenes you can explore in a browser, [watch as a film](https://yandleyick.com/mahasamadhi/watch/) or browse as stills. |
+| [Harmony](../harmony/README.md) | A messenger with a lobby, private chats and five voice rooms. The public demo lets you try the controls with sample accounts. |
+| [OW-Synth V4](../owsynthnet/README.md) | A comparison player that keeps the audio running while you switch between two versions of a shot. |
+| [Minority Report](../minority-report/README.md) | A simulated court where you can change the evidence and read each judge’s reasoning. |
+| [OG Mercy MetaAnalysis](../og-mercy/README.md) | A filterable ranking linked to an evidence ledger and a searchable player index. |
 | [ILYFFMPEG](../ily/README.md) and [ILYMFFMPEG](../ilym/README.md) | Two interfaces for bringing video and audio into a timeline. |
+
+[Open the live demos and reports](../site/README.md#live-demos-and-reports)
 
 ## Interactive readers and players
 

@@ -1,10 +1,16 @@
 # OwSynthNet
 
-[^jUjU software](../../README.md) · [Project directory](../README.md) · **Private V3 model**
+[^jUjU software](../../README.md) · [Project directory](../README.md) · **Private V3 · public V4**
 
 A fast turn can turn a thin red outline into a smear. Sharpening the whole frame can put a bright edge around every letter in the kill feed. I want to clean up the first problem without introducing the second.
 
-## How it works
+## Compare the footage
+
+[Open the 4K60 player](https://yandleyick.com/OWSynthNetv4) and press **A** for the original *PHEROMONES* edit or **B** for the V4 restoration in *LOCAL ATLANTA RESIDENT*. The track keeps playing as you switch. For a still comparison, drag the divider across the crosshair at 1:32.
+
+I also compared V4, GameUp8 and bicubic interpolation on [60 crops from one clip](../ow-v4/GAMEUP8.md). V4 matched the source pixels more closely than GameUp8 on 50 crops. Bicubic had the highest average score across all three methods. The player lets you check motion and detail for yourself.
+
+## How V3 works
 
 OwSynthNet is the neural network in my **OW-Synth v3-HD** restoration workflow for 720p and 1080p gameplay. It compares an enlarged source frame with versions processed by GameUp and Real-ESRGAN. It learns how much detail and color to take from each version in different parts of the picture.
 

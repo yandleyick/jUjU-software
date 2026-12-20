@@ -1,12 +1,12 @@
 # Plugin Creation
 
-[^jUjU software](../../README.md) · [Project directory](../README.md) · **Public example**
+[^jUjU software](../../README.md) · [Project directory](../README.md) · **Public and private plugins**
 
 I kept asking the same question when I went back through a practice session. Where did I set up an idea, and how many bars later did it pay off?
 
 **[Rate Freestyle](../rate-freestyle/README.md)** puts that question, the scoring criteria and the comparison format in one Codex plugin. I can use it on one transcript or compare two performances side by side.
 
-## Inside the plugin
+## Inside Rate Freestyle
 
 | Component | What it does |
 | --- | --- |
@@ -15,3 +15,9 @@ I kept asking the same question when I went back through a practice session. Whe
 | [Rubric](https://github.com/yandleyick/candlestick-creator-toolkit/blob/main/plugins/rate-freestyle-plugin/skills/rate-freestyle/references/rubric.md) | Defines what counts as complexity, depth and development across bars. |
 
 [Install Rate Freestyle](https://github.com/yandleyick/candlestick-creator-toolkit/blob/main/docs/RATE-FREESTYLE.md) · [Browse the source](https://github.com/yandleyick/candlestick-creator-toolkit/tree/main/plugins/rate-freestyle-plugin) · [See the grading process](../automatic-grading-agents/README.md)
+
+## Minority Report
+
+My private [Minority Report plugin](../minority-report/README.md) organizes claims and supporting records for nine simulated judges. Each judge follows a different set of rules. I can trace a vote back to the evidence, read the dissent and see what changes when one record drops out.
+
+The [public case editor](https://yandleyick.com/minority-report/) uses the same rules. Start with the fictional hearing to try it without installing the plugin.
