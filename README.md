@@ -11,6 +11,7 @@ I'm Julian 'candlestick' McLendon (yandleyick), founder of ^jUjU software. I mak
 | **[Automatic Grading Agents](projects/automatic-grading-agents/README.md)** | I rank gameplay clips and compare freestyle verses. Each pick comes with a reason and a moment I can replay. |
 | **[Plugin Creation](projects/plugin-creation/README.md)** | I build plugins like Rate Freestyle, which brings my scoring rubric and verse comparisons into Codex. |
 | **[Website / App Design](projects/website-app-design/README.md)** | I build interactive 3D pieces like Mahasamadhi, listening rooms and movie players for Windows and Mac. |
+| **[FRAME & movie night](projects/movie-night/README.md)** | I made two open-source players so friends on Windows and Mac can watch the same scene together. [Downloads and demo](https://yandleyick.com/movie-night/) |
 
 **[Browse all 44 project pages](projects/README.md)** · [OW-Synth V4](projects/ow-v4/README.md) · [Mahasamadhi](projects/mahasamadhi/README.md) · [Creator Toolkit](#candlestick-creator-toolkit) · [Archive history](#archive-provenance-and-ownership)
 

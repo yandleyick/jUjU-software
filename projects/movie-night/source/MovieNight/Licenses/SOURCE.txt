@@ -1,0 +1,21 @@
+qBittorrent-nox 5.2.4 for Apple Silicon
+
+Movie Night includes the unmodified headless arm64 executable built by Nikolai Nagornyi for Lizard. It contains qBittorrent, libtorrent-rasterbar, Qt, OpenSSL and Boost. The licenses directory contains the notices supplied with this exact release.
+
+Binary archive:
+https://nagornyi.su/lizard/qbt/qbittorrent-nox-5.2.4-arm64.tar.gz
+Archive SHA-256: fc65a68518cf3e4493f6d2d9c2524e98c77fe424fef6b31875eefea8a574de84
+Executable SHA-256: 81170f084ebd2b9cbcd1aa0b5b30a836e528bd925ef9f766b1747254634fae39
+Mach-O minimum macOS version: 13.0
+Embedded Developer ID Application certificate: Nikolai Nagornyi (Z5VGQPRJ25)
+
+Complete corresponding source archives and the build script for this executable:
+https://nagornyi.su/lizard/qbt/qbittorrent-nox-5.2.4-source.tar
+Source bundle SHA-256: 85a6bdfa6c6c286a65b73b62a2a0ab4453591c2c95469aaac1b40a7f28953461
+
+Upstream qBittorrent source:
+https://github.com/qbittorrent/qBittorrent/tree/a1e4649cb8ae581925acc161dbab5cbc6584c542
+
+Builder's documentation:
+https://nagornyi.su/lizard/qbittorrent-nox-mac/
+https://github.com/NikcN22/qbittorrent-nox-macos

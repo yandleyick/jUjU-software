@@ -62,8 +62,8 @@ Each page explains what I built and where to try it. For private projects, I sha
 | [Yandleyick.com](site/README.md) | Live site | The current home of Mahasamadhi, with stills, a video player and a WebGL experience. |
 | [ILYFFMPEG](ily/README.md) | Live site | Save video or audio from a YouTube link for editing. |
 | [ILYMFFMPEG](ilym/README.md) | Live site | Find the main video embedded in a webpage and save the source for editing. |
-| [Frame 0.4.0](frame/README.md) | Private build | A Windows movie browser with a poster wall, a queue and an embedded player. |
-| [movie night](movie-night/README.md) | Private build | A native movie browser and player for Apple silicon Macs. |
+| [FRAME 0.5.0](frame/README.md) | Open source · GPL-3.0-or-later | Watch movies or imported YouTube videos on Windows 11 and host invite-only rooms. |
+| [movie night 1.1.0](movie-night/README.md) | Open source · GPL-3.0-or-later | Watch on an Apple silicon Mac, with the same friends and playback timeline as FRAME. |
 | [GAMEDAY](gameday/README.md) | Private build | A sports viewer with a recording timeline for Windows and Mac. |
 | [Aim Theory](aim/README.md) | Maintenance | A guided camera tour of how I think about aiming. |
 | [Creator wiki and gallery](wiki/README.md) | Maintenance | Search articles, clips and source references, then browse related media in a gallery. |

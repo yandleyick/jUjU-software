@@ -1,0 +1,137 @@
+FRAME 0.5.0 for Windows   |   movie night 1.1.0 for Mac
+Release verification record, 20 December 2026
+^jUjU software
+
+Outcome
+
+ClamAV returned zero detections in each completed scan below. All five
+release files matched the signed list and their individual signatures.
+This publisher-prepared record documents checks on specific files. Scans
+can miss threats. Windows and Apple have not verified this publisher.
+
+Check the original download at https://frame-movie-night.jpodjuju.chatgpt.site/
+The browser compares file size, SHA-256 and signatures locally. A mismatch
+is a reason to stop. Never add a trusted root or disable OS protections
+to run either app.
+
+Release files, SHA-256
+
+5a5c9ad62f2da47fee77439e497aa6fe7cc3f276cf1c6e7de0d291936ff76cc1  Frame-Setup-0.5.0.exe
+5447af1df6446a069babb8ff1adcadaf057e602a1ba4f0a873c0323dcfc24aff  Frame-win-x64-0.5.0.zip
+f171d026136a71cef170a6b13948beb3a88ee3fc15107daec9bb91aa8621c9f8  movie night - Apple silicon.zip
+380e9e3553a8c294ba0ea6902ee75509dd7fb8b43464326c087dfa1b5700b501  Frame-source-0.5.0.zip
+ed57707c958b1526e98d14e0f28e673a88f0778fa2ba631b8b255b7d43161b7c  movie night - source.zip
+
+Antivirus checks
+
+ClamAV 1.5.5 on Windows, 3,628,218 known signatures reported by clamscan.
+sigtool verified main 63, daily 28217 (20 Dec 2026) and bytecode 339.
+These are separate scan jobs with some overlapping coverage. Counts refer
+to inputs to each scan, including archives that ClamAV inspects recursively.
+
+Job                            Files   Data scanned     Seconds    Flagged
+Applications and Windows code    520    921.10 MiB     121.719         0
+Mac app, regular files           290    423.58 MiB      27.161         0
+Installation components            6      1.29 GiB     100.399         0
+Optional YouTube tools             9      1.50 GiB     244.621         0
+Mac source, split inputs          90      4.49 GiB    1094.953         0
+Mac source, original ZIP           1      5.11 GiB    1165.229         0
+
+The applications scan covers the three installable downloads, Windows
+source ZIP and 516 files extracted from the Windows portable ZIP. The
+extra Mac app pass covers all 290 regular files. The six symbolic links
+were checked against the package inventory without following them.
+
+The initial combined scan reported one alert on movie night - source.zip.
+ClamAV labeled it Heuristics.Limits.Exceeded.MaxScanSize. The job stopped
+inspecting that nested archive at its configured size limit. The initial
+result was incomplete. No malware family was named.
+
+The source ZIP passed the integrity and CRC checks. Its 83 files include a
+TAR containing eight files. Scanning the 82 other entries and eight TAR
+members separately covered 90 inputs. Every input matched the original
+archive or its TAR member byte for byte. The original ZIP was also scanned
+again as one file. Both follow-up scans completed with zero detections
+and no scan-limit alerts. Archive-limit alerts stayed enabled. The scan
+size limits were 3900M per split input and 5800M for the intact ZIP. Both
+used a 1900M file limit, 350000 files, recursion depth 48 and a one-hour
+per-input time limit.
+
+Build verification
+
+Windows 11 x64
+  The self-signed Authenticode signatures and Windows executable digests
+  matched Frame.exe, Frame.dll, Frame.Core.dll and the installer. Each
+  carried a valid DigiCert RFC 3161 timestamp. Windows reported an
+  untrusted certificate chain. No root or publisher trust was installed.
+  The certificate SHA-256 is
+  e1b2310b78ba69f1d557e58c57caab9a545f71e361c504e9f332a69bf8a2945c
+
+  A fresh build from the 99-file source ZIP accounted for all 496 compiled
+  outputs. 493 were byte-identical. The three signed files matched the
+  unsigned rebuild by Windows Authenticode image digest. Extraction mode
+  returned success and all 516 files matched the portable ZIP. This test
+  did not simulate a normal user's SmartScreen or installation experience.
+
+Apple silicon, macOS 14 or later
+  The ad hoc package checks covered 296 ZIP entries, 19 native binaries,
+  231 sealed resources and six framework link targets. The two Mac ZIPs
+  matched independent rebuilds using the same cross-build toolchain.
+  The source ZIP contains 83 entries including three pinned upstream
+  archives. No Developer ID signing, Apple notarization, native macOS
+  launch or Gatekeeper test was performed.
+
+Verification checks
+  The live browser checker matched all five originals and rejected an
+  unrelated file. Offline tests recognized a renamed release and rejected
+  a same-length alteration, changed signature, edited manifest and wrong key.
+  A separate folder inventory rejected an extra file, a missing DLL and
+  changed DLL content. Mac link tests used ZIP fixtures on Windows.
+  The signed Windows build passed 83 integration checks. The live relay
+  passed 34 assertions with temporary profiles.
+
+Installation and optional component inputs, SHA-256
+
+The first six entries are packaging or installation inputs. The last nine
+are the optional YouTube tools for supported targets. All except WebView2
+matched hashes in the corresponding signed source ZIPs. The WebView2
+bootstrapper passed Microsoft signature validation. These results apply
+only to these inputs. Future downloads and files already installed on a
+viewer's device need their own checks.
+
+9b697f65ecc2d9b0152f5ee96d72dde522a7827690349d9307935dacf40f42ec  7z2606-x64.exe
+fc2972da71d43e0c57b8d85a5cb9b200ed221f723cf43052d08ca722eb0bb22e  MicrosoftEdgeWebview2Setup.exe
+273c079b11ea5575822f972756f4c9a71149a5c10130353abeb8586738938452  mpv-dev-x86_64-20261111-git-bcde6b93cc.7z
+aff5b3bdc00d6e5773d6099ba30f9696dd3dfd1669ab0f64ce5c4e7168486436  qbittorrent_5.3.0_x64_setup.exe
+36a96030e3e4300d0245eeac7051f2264e8f22a577dabb13cf512895b523bfe5  VLCKit.framework.zip
+81170f084ebd2b9cbcd1aa0b5b30a836e528bd925ef9f766b1747254634fae39  qbittorrent-nox
+09a92f9c78ae8f6215631156dd5585f038aa81f9e20d185d6f8a7dcfe925e17f  deno-aarch64-apple-darwin.zip
+a9b39ef1fb1839eb3a5c37573f3967ce43be4ea0cc0592cacec7a924b2f9e6cb  deno-x86_64-apple-darwin.zip
+efdeb5d780faba02b4af2dddaaae6b360c188f97f0e43774df56e0240b7aeade  deno-x86_64-pc-windows-msvc.zip
+e22de2bf6a30b68fbb919f8764a6d3f6648d46be942417f07da9b70d9a7ecadc  ffmpeg-osx-arm64.zip
+6dc585a673aec570fc190d8dd024aa20f206ac0e043527078ce8ee1c7723948e  ffmpeg-osx-x64.zip
+e86f2793c73ae6ab4256428a7b5a75a3d323fcd743a7272a948e77f916a87da0  ffmpeg-win-x64.exe
+ec5099f30ff7b151ef6db4b2d4e7fcc97660c8b82a184567daa4c8eb6ed2eb5a  ffprobe-win-x64.exe
+1f5896e8d8f6a29c97ce1b9831923284cbe852d086a52b9d7286065e5bbed619  yt-dlp_macos
+4ecf269cf8d492df9a1e5c8b52658a2b531bb18cb7739045229707fa3d8c76b6  yt-dlp.exe
+
+Verification materials, SHA-256
+
+3dea51aa23bddde0909c209cb003aecfbcd7f2b997daf9d5ef065e4dcf4d58ce  release.json
+817a212144856aa6ecc9b9a9cc204886cafd72003075a15841c8788e5bcd2ff4  SHA256SUMS.txt
+62a2981bc4b5290c93eb1552c7433436a1ad3880889f9bbe1ab3b7919393d8b0  application-scan.txt
+c15c7a0d86d2eb1b601069d306979d8b61cea693b9770d6f3d560b5dc5458e3f  installed-files.txt
+062a4870fbb294e2c6a88696a1b7e3e5c83109928a5f46bcc0136946428d83c2  verify.mjs
+dfb9e0deef42b4b142403f8c202a868e1ebd4d45ced083f5bfe9a63a264d78f9  README.txt
+d8dfa2bc0531b0b64538aef8600445dcc258208ae01d8d76eb2605e4fe93646d  ../START HERE.txt
+
+Signature details
+
+The public release key uses ECDSA P-256. Confirm the fingerprint using a
+trusted channel before relying on it. Its SHA-256 over DER-encoded SPKI is
+c829a113f1ce01434eb9f04a24f19e752292f76b47c5dc75934a0188c61bd58f
+
+Each detached DER signature covers the original bytes with SHA-256. Each
+.sig.tsr is an RFC 3161 receipt for the matching .sig. The timestamp service
+receives a digest. It does not assess the software, the scan findings or
+the publisher's identity. See README.txt for verification commands.

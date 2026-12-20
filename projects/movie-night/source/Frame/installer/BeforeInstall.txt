@@ -1,0 +1,9 @@
+Frame for Windows 11
+
+Setup installs Frame for your Windows account and adds it to the Start menu. Quit any running copy of Frame from the notification area before updating.
+
+Keep your internet connection on during setup. Frame downloads about 84 MB of components and checks each file against its expected SHA-256 digest. Computers that need Microsoft Edge WebView2 will download it as well.
+
+Open local movies without a catalog login. Watch together and YouTube are optional. Each viewer needs their own copy of a video. The app asks before downloading any missing YouTube tools.
+
+Closing Frame pauses playback, leaves your room and keeps downloads running in the tray. Choose Quit from the tray menu to exit. Uninstalling Frame preserves your movies and library data.

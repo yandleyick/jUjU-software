@@ -1,0 +1,60 @@
+Frame 0.5.0
+
+Frame application code, installer recipe and original project assets
+Copyright 2026 Frame contributors. GPL-3.0-or-later. See LICENSE.
+
+Microsoft .NET 10.0.15 and Windows Desktop Runtime 10.0.15
+Copyright Microsoft Corporation and .NET contributors.
+The Windows self-contained app includes the Microsoft .NET runtime distribution.
+See docs/licenses/DotNet-LICENSE.txt, DotNet-ThirdPartyNotices.txt and the
+runtime notices distributed in docs/licenses.
+
+Microsoft.Data.Sqlite and Microsoft.Data.Sqlite.Core 10.0.15
+Copyright Microsoft Corporation. MIT. See docs/licenses/Microsoft.Data.Sqlite-LICENSE.txt.
+
+SQLitePCLRaw bundle, core, provider and native package 2.1.13
+Copyright 2014-2024 SourceGear, LLC. Apache-2.0. See docs/licenses/Apache-2.0.txt.
+The SQLite library is in the public domain. https://sqlite.org/copyright.html
+
+HtmlAgilityPack 1.11.72
+Copyright ZZZ Projects Inc. MIT. See docs/licenses/HtmlAgilityPack-LICENSE.txt.
+
+Microsoft.Web.WebView2 SDK 1.0.4314.35
+Copyright Microsoft Corporation. See docs/licenses/WebView2-SDK-LICENSE.txt
+and docs/licenses/WebView2-SDK-NOTICE.txt. The separately maintained Microsoft
+Edge WebView2 Evergreen Runtime uses Microsoft's runtime terms. Setup carries
+Microsoft's signed Evergreen bootstrapper under Microsoft's redistribution terms.
+https://developer.microsoft.com/en-us/microsoft-edge/webview2/
+
+Inno Setup 6.7.4
+Copyright 1997-2026 Jordan Russell. Portions copyright 2000-2026 Martijn Laan.
+The Windows installer is generated with Inno Setup. See docs/licenses/InnoSetup-LICENSE.txt.
+https://jrsoftware.org/isinfo.php
+
+Native components retrieved from their original distributors by Setup or
+the portable build script
+
+qBittorrent 5.3.0, copyright the qBittorrent contributors. The Windows binary
+is GPL-3.0-or-later with the authors' OpenSSL linking exception. Credits and
+license texts are in native/qbittorrent/AUTHORS and the accompanying COPYING files.
+
+mpv and libmpv, copyright their contributors. This GPL-enabled Windows build
+includes FFmpeg and other libraries. See native/mpv/Copyright, LICENSE.GPL,
+LICENSE.LGPL and PROVENANCE.txt. The Windows packager is shinchiro.
+
+7-Zip 26.06, copyright Igor Pavlov and contributors. The release
+manifest pins its official Windows archive. Setup extracts the command-line
+decoder temporarily to read vendor archives. Its components use LGPL, BSD
+and other terms as described at https://www.7-zip.org/license.txt .
+
+The native component URLs, build recipe and matching application source
+releases are listed in docs/DEPENDENCIES.md. Frame displays external catalog
+metadata from Cinemeta, Google and Google Play. RuTracker sign-in opens in
+the embedded browser. These services are provided by their respective operators.
+
+Optional YouTube imports use yt-dlp, Deno, FFmpeg and ffprobe as separate
+programs. Their binaries are downloaded only on request when needed. The
+version pins, source links and upstream terms are in docs/YouTube.md or
+Shared/YouTubeTools/README.md in the source ZIP. Discord authorization uses
+the system browser. YouTube and Discord are services of their respective
+operators. No third-party video, account or browser session is distributed.

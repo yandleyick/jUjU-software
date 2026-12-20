@@ -1,0 +1,97 @@
+FRAME 0.5.0 for Windows  |  movie night 1.1.0 for Mac
+Application scan report  /  20 December 2026
+^jUjU software
+
+ClamAV 1.5.5 recorded zero detections in the three scans listed below.
+This is a local publisher report. It is not an independent safety certification.
+The scan used database versions main 63, daily 28217 and bytecode 339.
+
+WHAT TO CHECK
+
+Compare the exact installer or ZIP you received. Do not open a file that
+fails verification. The file checker runs in your browser at
+https://frame-movie-night.jpodjuju.chatgpt.site/
+
+Frame-Setup-0.5.0.exe
+69,512,384 bytes
+SHA-256  5a5c9ad62f2da47fee77439e497aa6fe7cc3f276cf1c6e7de0d291936ff76cc1
+
+Frame-win-x64-0.5.0.zip
+151,928,043 bytes
+SHA-256  5447af1df6446a069babb8ff1adcadaf057e602a1ba4f0a873c0323dcfc24aff
+
+movie night - Apple silicon.zip
+85,999,502 bytes
+SHA-256  f171d026136a71cef170a6b13948beb3a88ee3fc15107daec9bb91aa8621c9f8
+
+1. FINISHED APPLICATIONS
+
+The three files above, the Windows source ZIP and the 516 files extracted
+from the Windows portable ZIP were scanned together. The Mac source ZIP
+has a separate audit and is outside the scope of this application report.
+The installer ran in extraction mode. Its 516 files matched the portable
+build byte for byte.
+
+Known viruses: 3628218
+Engine version: 1.5.5
+Scanned directories: 24
+Scanned files: 520
+Infected files: 0
+Data scanned: 921.10 MiB
+Data read: 630.96 MiB (ratio 1.46:1)
+Time: 121.719 sec (2 m 1 s)
+
+2. INSTALLATION COMPONENTS
+
+The six checked inputs were the pinned 7-Zip extractor, WebView2 bootstrapper,
+qBittorrent installer and mpv archive for Windows, plus the VLCKit framework
+ZIP and qBittorrent helper for Mac. The WebView2 bootstrapper also passed
+Microsoft signature verification.
+
+Known viruses: 3628218
+Engine version: 1.5.5
+Scanned directories: 0
+Scanned files: 6
+Infected files: 0
+Data scanned: 1.29 GiB
+Data read: 144.19 MiB (ratio 9.15:1)
+Time: 100.399 sec (1 m 40 s)
+
+3. OPTIONAL YOUTUBE TOOLS
+
+Nine upstream downloads for yt-dlp, FFmpeg, ffprobe and Deno were scanned.
+This result applies to the pinned downloads. It does not cover other versions
+already installed on a viewer's computer or any future download.
+
+Known viruses: 3628218
+Engine version: 1.5.5
+Scanned directories: 1
+Scanned files: 9
+Infected files: 0
+Data scanned: 1.50 GiB
+Data read: 429.86 MiB (ratio 3.56:1)
+Time: 244.621 sec (4 m 4 s)
+
+SIGNING AND LIMITS
+
+The Windows installer, Frame.exe, Frame.dll and Frame.Core.dll have
+self-signed Authenticode signatures. The signed executable digests, signer
+fingerprint and trusted RFC 3161 timestamps were checked independently.
+Windows cannot verify the publisher through a publicly trusted authority.
+
+Windows certificate SHA-256
+e1b2310b78ba69f1d557e58c57caab9a545f71e361c504e9f332a69bf8a2945c
+
+The Mac application has an ad hoc signature. Checks covered 19 native
+binaries, 231 sealed resources, six framework links and 296 ZIP entries.
+It has not been signed with an Apple Developer ID, notarized or tested
+on a physical Mac.
+
+Each installer or ZIP has a separate ECDSA P-256 signature and timestamp.
+The release public key fingerprint is the SHA-256 of its DER-encoded SPKI.
+c829a113f1ce01434eb9f04a24f19e752292f76b47c5dc75934a0188c61bd58f
+
+The signature beside this report covers these exact bytes. The timestamp
+authority confirms when a signature existed. It does not endorse the apps,
+the findings or the publisher. Scans can miss threats. Keep your normal
+security checks enabled.

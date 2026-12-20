@@ -1,0 +1,5 @@
+5a5c9ad62f2da47fee77439e497aa6fe7cc3f276cf1c6e7de0d291936ff76cc1  Frame-Setup-0.5.0.exe
+5447af1df6446a069babb8ff1adcadaf057e602a1ba4f0a873c0323dcfc24aff  Frame-win-x64-0.5.0.zip
+f171d026136a71cef170a6b13948beb3a88ee3fc15107daec9bb91aa8621c9f8  movie night - Apple silicon.zip
+380e9e3553a8c294ba0ea6902ee75509dd7fb8b43464326c087dfa1b5700b501  Frame-source-0.5.0.zip
+ed57707c958b1526e98d14e0f28e673a88f0778fa2ba631b8b255b7d43161b7c  movie night - source.zip
