@@ -71,6 +71,8 @@ Each row compares predictions with bicubic upsampling on that validation pass. T
 
 The selected model processed **11,546 frames** of a 1080p60 gameplay edit on Colab L4 hardware. The 4K60 master passed a full decode, matched the source video and audio timestamps and preserved the AAC payload byte for byte. That run used the original production renderer. This portable CLI uses the same network and weights, with configurable dimensions, frame rate and recovery.
 
+[Compare V4 with GameUp8 on PHEROMONES](GAMEUP8.md) · A separate test measures how closely V4, eight-pass GameUpV2 and bicubic interpolation reconstruct 60 downsampled crops of the crosshair, kill feed and lower HUD.
+
 ## Test and extend
 
 ```sh
