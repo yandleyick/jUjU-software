@@ -58,7 +58,7 @@ Open a project name for notes and source on GitHub, or use the links in the seco
 | [Skyfall effects library](sky-effects/README.md) | Private build · A browser player for comparing 52 looks on the same edit. |
 | [Doomfist rollout · overlay engine](pop-engine/README.md) | Private build · Timed graphics and sound cues for explaining a movement sequence frame by frame. |
 | [Movie Maker and Premiere recovery](movie-recovery/README.md) | Prototype · Match old editing projects to surviving footage and flag missing clips. |
-| [Candlestick Editing Suite](suite/README.md) | Private build · A Windows launcher and setup guide covering recording through export. |
+| [candlestick Editing Suite](suite/README.md) | Private build · A Windows launcher and setup guide covering recording through export. |
 
 ## Websites and apps
 

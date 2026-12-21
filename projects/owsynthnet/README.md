@@ -2,13 +2,13 @@
 
 [^jUjU software](../../README.md) · [Project directory](../README.md) · **Private V3 · public V4**
 
-I’m [Julian McLendon (Candlestick)](https://yandleyick.com/). For the model in my Overwatch comparison, [run OW-Synth V4](../ow-v4/README.md) or [try the small CPU test](../ow-v4/examples/README.md).
+I’m [Julian McLendon (candlestick)](https://yandleyick.com/). For the model in my Overwatch comparison, [run OW-Synth V4](../ow-v4/README.md) or [try the small CPU test](../ow-v4/examples/README.md).
 
 A fast turn can turn a thin red outline into a smear. Sharpening the whole frame can put a bright edge around every letter in the kill feed. I want to clean up the first problem without introducing the second.
 
 ## Compare the footage
 
-[Open the 4K60 player](https://yandleyick.com/OWSynthNetv4) and press **A** for the original *PHEROMONES* edit or **B** for the V4 restoration in *LOCAL ATLANTA RESIDENT*. The track keeps playing as you switch. For a still comparison, drag the divider across the crosshair at 1:32.
+[Open the 4K60 player](https://yandleyick.com/OWSynthNetv4), choose **Compare cuts** and press **A** for the original *PHEROMONES* edit or **B** for the V4 restoration in *LOCAL ATLANTA RESIDENT*. The track keeps playing as you switch. For a still comparison, drag the divider across the crosshair at 1:32.
 
 I also compared V4, GameUp8 and bicubic interpolation on [60 crops from one clip](../ow-v4/GAMEUP8.md). V4 matched the source pixels more closely than GameUp8 on 50 crops. Bicubic had the highest average score across all three methods. The player lets you check motion and detail for yourself.
 

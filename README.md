@@ -1,6 +1,6 @@
 # ^jUjU software
 
-I’m [Julian McLendon](https://yandleyick.com/), known as Candlestick in Overwatch and yandleyick on GitHub. I founded ^jUjU software on November 16, 2026. I build games, cut montages and write the tools I use to find a few seconds of footage in hundreds of hours of recordings.
+I’m [Julian McLendon](https://yandleyick.com/), known as candlestick in Overwatch and yandleyick on GitHub. I founded ^jUjU software on November 16, 2026. I build games, cut montages and write the tools I use to find a few seconds of footage in hundreds of hours of recordings.
 
 ## OW-Synth V4 · Overwatch video restoration
 
@@ -24,7 +24,7 @@ My model uses five consecutive frames to restore the center frame at twice the w
 
 | Live project | What to try |
 | --- | --- |
-| **[OW-Synth V4](https://yandleyick.com/OWSynthNetv4)** | Switch between 1080p and 4K60 while the song plays. [Model & code](projects/ow-v4/README.md) |
+| **[OW-Synth V4](https://yandleyick.com/OWSynthNetv4)** | Choose **Compare cuts** to switch between 1080p and 4K60 while the song plays. [Model & code](projects/ow-v4/README.md) |
 | **[Creator Toolkit](https://yandleyick.com/creator-toolkit/)** | Build a command or browse 88 editing tools and resources. [Tools](projects/toolkit/README.md) · [Code](https://github.com/yandleyick/candlestick-creator-toolkit) |
 | **[FRAME & movie night](https://yandleyick.com/movie-night/)** | Try the [sync demo](https://yandleyick.com/movie-night/#demo) or download the two open-source players. [Windows](projects/frame/README.md) · [Mac](projects/movie-night/README.md) |
 | **[AIM GOD](https://yandleyick.com/aimgod/)** | Watch the trailer, compare 43 fighters and try a crosshair. [Playtest notes](projects/aimgod/README.md) |
@@ -44,9 +44,9 @@ To make a montage, I start with [clipping agents](projects/automatic-clipping-ag
 
 [OwSynthNet](projects/owsynthnet/README.md) covers my restoration experiments. You can run [OW-Synth V4](projects/ow-v4/README.md) on your own footage. I also write about [building plugins](projects/plugin-creation/README.md) and [designing websites and apps](projects/website-app-design/README.md).
 
-## Candlestick Creator Toolkit
+## candlestick Creator Toolkit
 
-I’ve built many tools and workflows. Seven of them are published in the Candlestick Creator Toolkit. I also curated a catalog of 88 third-party tools and resources, with links to the people and projects behind them. [Toolkit on GitHub](https://github.com/yandleyick/candlestick-creator-toolkit) · [Windows setup](https://github.com/yandleyick/candlestick-creator-toolkit/blob/main/docs/SETUP.md)
+I’ve built many tools and workflows. Seven of them are published in the candlestick Creator Toolkit. I also curated a catalog of 88 third-party tools and resources, with links to the people and projects behind them. [Toolkit on GitHub](https://github.com/yandleyick/candlestick-creator-toolkit) · [Windows setup](https://github.com/yandleyick/candlestick-creator-toolkit/blob/main/docs/SETUP.md)
 
 | What I made | How I use it |
 | --- | --- |

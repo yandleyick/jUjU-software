@@ -1,4 +1,4 @@
-# Candlestick Creator Toolkit
+# candlestick Creator Toolkit
 
 [^jUjU software](../../README.md) · [Project directory](../README.md) · **Live guide · public source**
 
