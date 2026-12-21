@@ -7,24 +7,24 @@ I’m Julian “Candlestick” McLendon. I founded ^jUjU software on November 16
 ## [yandleyick.com](https://yandleyick.com/)
 
 <p align="center">
-  <a href="https://yandleyick.com/mahasamadhi/watch/"><img src="projects/site/images/mahasamadhi.webp" alt="Mahasamadhi · The Balrog at the bridge of Khazad-dûm" width="35%"></a>
-  <a href="https://yandleyick.com/aimgod/"><img src="projects/site/images/aim-god.webp" alt="AIM GOD · A duel with twin pistols" width="31%"></a>
-  <a href="https://yandleyick.com/movie-night/"><img src="projects/site/images/movie-night.webp" alt="FRAME &amp; movie night · A lighthouse at dusk" width="31%"></a>
+  <a href="https://yandleyick.com/mahasamadhi/watch/"><img src="projects/site/images/mahasamadhi.webp" alt="Mahasamadhi · The Balrog at the bridge of Khazad-dûm" width="34%"></a>
+  <a href="https://yandleyick.com/aimgod/"><img src="projects/site/images/aim-god.webp" alt="AIM GOD · A duel with twin pistols" width="30%"></a>
+  <a href="https://yandleyick.com/movie-night/"><img src="projects/site/images/movie-night.webp" alt="FRAME &amp; movie night · A lighthouse at dusk" width="30%"></a>
 </p>
 
-| Open the project | What to try | On GitHub |
-| --- | --- | --- |
-| **[Mahasamadhi](https://yandleyick.com/mahasamadhi/)** | Follow Gandalf from the bridge to the summit in [3D](https://yandleyick.com/mahasamadhi/), [film](https://yandleyick.com/mahasamadhi/watch/) or [stills](https://yandleyick.com/#stills). | [Art notes](projects/mahasamadhi/README.md) |
-| **[AIM GOD](https://yandleyick.com/aimgod/)** | Watch the trailer, compare fighters and try a crosshair on a game frame. | [Playtest notes](projects/aimgod/README.md) |
-| **[MERCY MAIN DOXBIN](https://yandleyick.com/og-mercy-meta-analysis/)** | Change which remarks count and trace the new ranking back to the original clips. | [Method](projects/og-mercy/README.md) |
-| **[FRAME & movie night](https://yandleyick.com/movie-night/)** | Try the [sync demo](https://yandleyick.com/movie-night/#demo) or download the two open-source players. | [Windows](projects/frame/README.md) · [Mac](projects/movie-night/README.md) |
-| **[Harmony](https://yandleyick.com/harmony/)** | Try a private message, join a sample call and check the [benchmarks](https://yandleyick.com/harmony/#benchmarks). | [App notes](projects/harmony/README.md) |
-| **[OWSynthNet v4](https://yandleyick.com/OWSynthNetv4)** | Switch between the original and restored edits while the same song plays. | [Model & code](projects/ow-v4/README.md) |
-| **[Minority Report](https://yandleyick.com/minority-report/)** | Hear a fictional case, change the evidence and read the dissent. | [Scoring rules](projects/minority-report/README.md) |
-| **[DIDsluts · 18+](https://yandleyick.com/DIDsluts)** | Read four fictional stories or choose replies in a simulated date. | [Story gallery](projects/didsluts/README.md) |
-| **[Creator Toolkit](https://yandleyick.com/creator-toolkit/)** | Choose a task, enter a filename and copy the command. The Windows setup covers 29 packages. | [Tools](projects/toolkit/README.md) · [Code](https://github.com/yandleyick/candlestick-creator-toolkit) |
-| **[Freestyle Vault](https://yandleyick.com/freestyle-vault/)** | Explore 275 entries by tone and year, then jump from an excerpt to the full take. | [Listening guide](projects/vault/README.md) |
-| **[Yandleyick Wiki](https://yandleyick.com/wiki/)** | Open the [Overwatch iceberg](https://yandleyick.com/wiki/Overwatch_iceberg) and follow a reference to its sources. | [Archive guide](projects/wiki/README.md) |
+| Live project | What to try |
+| --- | --- |
+| **[Mahasamadhi](https://yandleyick.com/mahasamadhi/)** | Explore four scenes in 3D, [watch the film](https://yandleyick.com/mahasamadhi/watch/) or [view stills](https://yandleyick.com/#stills). [Art notes](projects/mahasamadhi/README.md) |
+| **[AIM GOD](https://yandleyick.com/aimgod/)** | Watch the trailer, compare 43 fighters and try a crosshair. [Playtest notes](projects/aimgod/README.md) |
+| **[MERCY MAIN DOXBIN](https://yandleyick.com/og-mercy-meta-analysis/)** | Filter the complaint rankings and check the clips behind them. [Method](projects/og-mercy/README.md) |
+| **[FRAME & movie night](https://yandleyick.com/movie-night/)** | Try the [sync demo](https://yandleyick.com/movie-night/#demo) or download the two open-source players. [Windows](projects/frame/README.md) · [Mac](projects/movie-night/README.md) |
+| **[Harmony](https://yandleyick.com/harmony/)** | Join a sample call and compare [load times](https://yandleyick.com/harmony/#benchmarks). [App notes](projects/harmony/README.md) |
+| **[OWSynthNet v4](https://yandleyick.com/OWSynthNetv4)** | Switch between 1080p and 4K60 while the song plays. [Model & code](projects/ow-v4/README.md) |
+| **[Minority Report](https://yandleyick.com/minority-report/)** | Hear a fictional case, change the evidence and read the dissent. [Scoring rules](projects/minority-report/README.md) |
+| **[DIDsluts · 18+](https://yandleyick.com/DIDsluts)** | Read four fictional stories or choose replies in a simulated date. [Story gallery](projects/didsluts/README.md) |
+| **[Creator Toolkit](https://yandleyick.com/creator-toolkit/)** | Build a command or browse 88 editing tools and resources. [Tools](projects/toolkit/README.md) · [Code](https://github.com/yandleyick/candlestick-creator-toolkit) |
+| **[Freestyle Vault](https://yandleyick.com/freestyle-vault/)** | Browse 275 entries and jump from a clip to the full take. [Listening guide](projects/vault/README.md) |
+| **[Yandleyick Wiki](https://yandleyick.com/wiki/)** | Open the [Overwatch iceberg](https://yandleyick.com/wiki/Overwatch_iceberg) and follow a reference to its sources. [Archive guide](projects/wiki/README.md) |
 
 I use [ILYFFMPEG](https://ilyffmpeg.yandleyick.com/) for YouTube links and [ILYMFFMPEG](https://ilymffmpeg.yandleyick.com/) for video embedded in a page. The [site guide](projects/site/README.md) covers both tools and the [Chicago Midway reader](projects/midway/README.md) at the end of Mahasamadhi.
 
