@@ -1,6 +1,16 @@
 # ^jUjU software
 
-I’m Julian “Candlestick” McLendon. I founded ^jUjU software on November 16, 2026. I build games, cut montages and write the tools I use to find a few seconds of footage in hundreds of hours of recordings.
+I’m [Julian McLendon](https://yandleyick.com/), known as Candlestick in Overwatch and yandleyick on GitHub. I founded ^jUjU software on November 16, 2026. I build games, cut montages and write the tools I use to find a few seconds of footage in hundreds of hours of recordings.
+
+## OW-Synth V4 · Overwatch video restoration
+
+My model uses five consecutive frames to restore the center frame at twice the width and height. [Switch between the original PHEROMONES and my 4K60 restoration](https://yandleyick.com/OWSynthNetv4). The comparison upload calls it OWSynthNet v4.
+
+[Run OW-Synth V4](projects/ow-v4/README.md) · [Test a moving crosshair on a CPU](projects/ow-v4/examples/README.md) · [See results on 60 gameplay crops](projects/ow-v4/GAMEUP8.md)
+
+[MIT code](projects/ow-v4/LICENSE) · [CC BY-NC-SA 4.0 weights](projects/ow-v4/weights/LICENSE.md)
+
+## Project directory
 
 **[All 48 project pages](projects/README.md)** · [Live project guide](projects/site/README.md) · [Editing agents](#editing-and-review) · [Creator Toolkit](#candlestick-creator-toolkit) · [Archive history](#archive-provenance-and-ownership)
 
@@ -14,15 +24,15 @@ I’m Julian “Candlestick” McLendon. I founded ^jUjU software on November 16
 
 | Live project | What to try |
 | --- | --- |
-| **[Mahasamadhi](https://yandleyick.com/mahasamadhi/)** | Explore four scenes in 3D, [watch the film](https://yandleyick.com/mahasamadhi/watch/) or [view stills](https://yandleyick.com/#stills). [Art notes](projects/mahasamadhi/README.md) |
-| **[AIM GOD](https://yandleyick.com/aimgod/)** | Watch the trailer, compare 43 fighters and try a crosshair. [Playtest notes](projects/aimgod/README.md) |
-| **[MERCY MAIN DOXBIN](https://yandleyick.com/og-mercy-meta-analysis/)** | Filter the complaint rankings and check the clips behind them. [Method](projects/og-mercy/README.md) |
+| **[OW-Synth V4](https://yandleyick.com/OWSynthNetv4)** | Switch between 1080p and 4K60 while the song plays. [Model & code](projects/ow-v4/README.md) |
+| **[Creator Toolkit](https://yandleyick.com/creator-toolkit/)** | Build a command or browse 88 editing tools and resources. [Tools](projects/toolkit/README.md) · [Code](https://github.com/yandleyick/candlestick-creator-toolkit) |
 | **[FRAME & movie night](https://yandleyick.com/movie-night/)** | Try the [sync demo](https://yandleyick.com/movie-night/#demo) or download the two open-source players. [Windows](projects/frame/README.md) · [Mac](projects/movie-night/README.md) |
+| **[AIM GOD](https://yandleyick.com/aimgod/)** | Watch the trailer, compare 43 fighters and try a crosshair. [Playtest notes](projects/aimgod/README.md) |
+| **[Mahasamadhi](https://yandleyick.com/mahasamadhi/)** | Explore four scenes in 3D, [watch the film](https://yandleyick.com/mahasamadhi/watch/) or [view stills](https://yandleyick.com/#stills). [Art notes](projects/mahasamadhi/README.md) |
+| **[MERCY MAIN DOXBIN](https://yandleyick.com/og-mercy-meta-analysis/)** | Filter the complaint rankings and check the clips behind them. [Method](projects/og-mercy/README.md) |
 | **[Harmony](https://yandleyick.com/harmony/)** | Join a sample call and compare [load times](https://yandleyick.com/harmony/#benchmarks). [App notes](projects/harmony/README.md) |
-| **[OWSynthNet v4](https://yandleyick.com/OWSynthNetv4)** | Switch between 1080p and 4K60 while the song plays. [Model & code](projects/ow-v4/README.md) |
 | **[Minority Report](https://yandleyick.com/minority-report/)** | Hear a fictional case, change the evidence and read the dissent. [Scoring rules](projects/minority-report/README.md) |
 | **[DIDsluts · 18+](https://yandleyick.com/DIDsluts)** | Read four fictional stories or choose replies in a simulated date. [Story gallery](projects/didsluts/README.md) |
-| **[Creator Toolkit](https://yandleyick.com/creator-toolkit/)** | Build a command or browse 88 editing tools and resources. [Tools](projects/toolkit/README.md) · [Code](https://github.com/yandleyick/candlestick-creator-toolkit) |
 | **[Freestyle Vault](https://yandleyick.com/freestyle-vault/)** | Browse 275 entries and jump from a clip to the full take. [Listening guide](projects/vault/README.md) |
 | **[Yandleyick Wiki](https://yandleyick.com/wiki/)** | Open the [Overwatch iceberg](https://yandleyick.com/wiki/Overwatch_iceberg) and follow a reference to its sources. [Archive guide](projects/wiki/README.md) |
 

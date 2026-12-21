@@ -10,15 +10,15 @@ Open a project name for notes and source on GitHub, or use the links in the seco
 
 | Project on GitHub | Live project |
 | --- | --- |
-| [Mahasamadhi](mahasamadhi/README.md) | [Explore in 3D](https://yandleyick.com/mahasamadhi/) · View stills or watch the [film](https://yandleyick.com/mahasamadhi/watch/) with all six tracks. |
-| [AIM GOD](aimgod/README.md) | [Game preview](https://yandleyick.com/aimgod/) · Compare 43 fighters across nine arenas. The Windows build stays private. |
-| [MERCY MAIN DOXBIN](og-mercy/README.md) | [Interactive report](https://yandleyick.com/og-mercy-meta-analysis/) · Filter complaints by topic and trace each result to a clip or thread. |
+| [OW-Synth V4](ow-v4/README.md) | [4K60 comparison](https://yandleyick.com/OWSynthNetv4) · Compare the original and restored footage. [Run a CPU test](ow-v4/examples/README.md). MIT code and CC BY-NC-SA 4.0 weights. |
+| [Creator Toolkit](toolkit/README.md) | [Windows guide](https://yandleyick.com/creator-toolkit/) · Try seven editing tasks and browse 88 tools and resources. |
 | [FRAME](frame/README.md) & [movie night](movie-night/README.md) | [Sync demo & downloads](https://yandleyick.com/movie-night/) · Watch together on Windows and Mac with two open-source players. |
+| [AIM GOD](aimgod/README.md) | [Game preview](https://yandleyick.com/aimgod/) · Compare 43 fighters across nine arenas. The Windows build stays private. |
+| [Mahasamadhi](mahasamadhi/README.md) | [Explore in 3D](https://yandleyick.com/mahasamadhi/) · View stills or watch the [film](https://yandleyick.com/mahasamadhi/watch/) with all six tracks. |
+| [MERCY MAIN DOXBIN](og-mercy/README.md) | [Interactive report](https://yandleyick.com/og-mercy-meta-analysis/) · Filter complaints by topic and trace each result to a clip or thread. |
 | [Harmony](harmony/README.md) | [Sample room](https://yandleyick.com/harmony/) · Try the chat and call demo. The live service is invite-only. |
-| [OWSynthNet v4](ow-v4/README.md) | [4K60 comparison](https://yandleyick.com/OWSynthNetv4) · Compare the original and restored footage. The code uses MIT terms. The weights use CC BY-NC-SA 4.0. |
 | [Minority Report](minority-report/README.md) | [Simulated court](https://yandleyick.com/minority-report/) · See which of nine judges change their votes when a record drops out. |
 | [DIDsluts · 18+](didsluts/README.md) | [Story gallery](https://yandleyick.com/DIDsluts) · Explore four fictional stories and choose how a date unfolds. |
-| [Creator Toolkit](toolkit/README.md) | [Windows guide](https://yandleyick.com/creator-toolkit/) · Try seven editing tasks and browse 88 tools and resources. |
 | [Freestyle Vault](vault/README.md) | [Listening room](https://yandleyick.com/freestyle-vault/) · Filter 275 entries by tone or year and jump into longer takes. |
 | [Yandleyick Wiki](wiki/README.md) | [Community archive](https://yandleyick.com/wiki/) · Trace Overwatch stories to the forum threads, clips and broadcasts behind them. |
 

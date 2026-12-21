@@ -1,0 +1,34 @@
+{
+  "fixture": "moving-grid-v1",
+  "frames": [
+    2,
+    3,
+    4,
+    5,
+    6
+  ],
+  "input": "2x box reduction, JPEG Q40 4:2:0, 64x64 RGB",
+  "region": "center 96x96 of 128x128, pooled RGB",
+  "reference_sha256": "09a00b9ca0707da216fbdffce8e287f1119b073d371e2ba48f5cca0ce4580726",
+  "input_sha256": "e1193a65aa7ead64c2d3fe33d60c27c71336640bd60a37887106bb6172f5493f",
+  "model_sha256": "602719f3f7e1bed7e7d6df3d8138eec25c9f6a190ccce350948641e8e2542ebc",
+  "versions": {
+    "python": "3.12.10",
+    "numpy": "2.5.5",
+    "pillow": "13.0.0",
+    "libjpeg_turbo": "3.2.0",
+    "onnxruntime_cpu": "1.32.0"
+  },
+  "bicubic": {
+    "psnr_db": 20.4223,
+    "mae_8bit": 14.8704,
+    "white_pixels_per_frame": 37,
+    "white_mae_8bit": 103.5658
+  },
+  "ow_synth_v4": {
+    "psnr_db": 21.056,
+    "mae_8bit": 12.7998,
+    "white_pixels_per_frame": 37,
+    "white_mae_8bit": 110.9532
+  }
+}

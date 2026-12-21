@@ -1,4 +1,4 @@
-# OwSynthNet V4 vs. GameUp8 on PHEROMONES
+# OW-Synth V4 vs. GameUp8 on PHEROMONES
 
 [OW-Synth V4 Ultra 25M](README.md) · 20 December 2026 · 60 paired crops from one 30-second clip
 

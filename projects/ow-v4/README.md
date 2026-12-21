@@ -2,7 +2,9 @@
 
 [Open in Colab](https://colab.research.google.com/github/yandleyick/jUjU-software/blob/main/projects/ow-v4/Restore.ipynb) · [Run locally](#run-locally) · [Train from scratch](TRAINING.md) · [Model files](weights/LICENSE.md) · [Project directory](../README.md)
 
-**Restore compressed gameplay at twice the resolution, frame for frame.** OW-Synth V4 looks at two frames on either side of each picture to clean up compression artifacts while keeping small details like crosshairs, player outlines and kill-feed text readable. A 1920 × 1080 recording at 60 fps comes out at 3840 × 2160 at 60 fps.
+I’m [Julian McLendon (Candlestick)](https://yandleyick.com/). I built this video restoration model at [^jUjU software](../../README.md). The [Overwatch comparison upload](https://www.youtube.com/watch?v=iL5T6Tskrsg) calls it OWSynthNet v4.
+
+**Restore compressed gameplay at twice the width and height, frame for frame.** OW-Synth V4 looks at two frames on either side of each picture to clean up compression artifacts while keeping small details like crosshairs, player outlines and kill-feed text readable. A 1920 × 1080 recording at 60 fps comes out at 3840 × 2160 at 60 fps.
 
 **[Compare the original and the 4K60 render in your browser](https://yandleyick.com/OWSynthNetv4)**. Press **A** for the original or **B** for V4. Use the comma and period keys to step through individual frames. The footage includes flashing lights and fast camera movement.
 
@@ -74,6 +76,12 @@ Each row compares predictions with bicubic upsampling on that validation pass. T
 The selected model processed **11,546 frames** of a 1080p60 gameplay edit on Colab L4 hardware. The 4K60 master passed a full decode, matched the source video and audio timestamps and preserved the AAC payload byte for byte. That run used the original production renderer. This portable CLI uses the same network and weights, with configurable dimensions, frame rate and recovery.
 
 [Compare V4 with GameUp8 on PHEROMONES](GAMEUP8.md) · A separate test measures how closely V4, eight-pass GameUpV2 and bicubic interpolation reconstruct 60 downsampled crops of the crosshair, kill feed and lower HUD.
+
+## What happens to a one-pixel crosshair?
+
+[Run two synthetic examples on a CPU](examples/README.md) with the released ONNX model. On a moving grid, V4 had higher overall PSNR than bicubic, but the thin white cross came out darker. In the separate [PHEROMONES gameplay test](GAMEUP8.md), bicubic had the highest average PSNR. These first-party checks measure pixel differences. They can’t tell you which clip looks best in motion.
+
+[![Original, bicubic and OW-Synth V4 crops of a one-pixel crosshair and moving digits](examples/comparison.png)](examples/README.md)
 
 ## Test and extend
 

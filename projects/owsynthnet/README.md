@@ -2,6 +2,8 @@
 
 [^jUjU software](../../README.md) · [Project directory](../README.md) · **Private V3 · public V4**
 
+I’m [Julian McLendon (Candlestick)](https://yandleyick.com/). For the model in my Overwatch comparison, [run OW-Synth V4](../ow-v4/README.md) or [try the small CPU test](../ow-v4/examples/README.md).
+
 A fast turn can turn a thin red outline into a smear. Sharpening the whole frame can put a bright edge around every letter in the kill feed. I want to clean up the first problem without introducing the second.
 
 ## Compare the footage
