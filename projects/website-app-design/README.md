@@ -9,10 +9,16 @@ I design these interfaces around the moment someone wants to get back to. That m
 | Project | What I built |
 | --- | --- |
 | [Mahasamadhi](../mahasamadhi/README.md) | Four 3D scenes you can explore in a browser, [watch as a film](https://yandleyick.com/mahasamadhi/watch/) or browse as stills. |
+| [AIM GOD](../aimgod/README.md) | A [roster and arena browser](https://yandleyick.com/aimgod/) with a crosshair preview. |
+| [FRAME & movie night](../movie-night/README.md) | A [two-player demo](https://yandleyick.com/movie-night/#demo) that shows how the desktop apps share a clock. |
 | [Harmony](../harmony/README.md) | A messenger with a lobby, private chats and five voice rooms. The public demo lets you try the controls with sample accounts. |
-| [OW-Synth V4](../owsynthnet/README.md) | A comparison player that keeps the audio running while you switch between two versions of a shot. |
+| [OWSynthNet v4](../owsynthnet/README.md) | A comparison player that keeps the audio running while you switch between two versions of a shot. |
 | [Minority Report](../minority-report/README.md) | A simulated court where you can change the evidence and read each judge’s reasoning. |
-| [OG Mercy MetaAnalysis](../og-mercy/README.md) | A filterable ranking linked to an evidence ledger and a searchable player index. |
+| [MERCY MAIN DOXBIN](../og-mercy/README.md) | A filterable ranking linked to an evidence ledger and a searchable player index. |
+| [DIDsluts · 18+](../didsluts/README.md) | A story gallery and dating demo with fictional characters. |
+| [Creator Toolkit](../toolkit/README.md) | A searchable directory and [customizable commands](https://yandleyick.com/creator-toolkit/) for common editing tasks. |
+| [Freestyle Vault](../vault/README.md) | A [listening room](https://yandleyick.com/freestyle-vault/) with filters for tone, year and recording. |
+| [Yandleyick Wiki](../wiki/README.md) | A [community archive](https://yandleyick.com/wiki/) with an interactive Overwatch iceberg and a source directory. |
 | [ILYFFMPEG](../ily/README.md) and [ILYMFFMPEG](../ilym/README.md) | Two interfaces for bringing video and audio into a timeline. |
 
 [Open the live demos and reports](../site/README.md#live-demos-and-reports)
@@ -21,7 +27,7 @@ I design these interfaces around the moment someone wants to get back to. That m
 
 The [Chicago Midway reader](../midway/README.md) pairs narration with a camera you can move. In the [Freestyle Vault](../vault/README.md), a short excerpt can take me straight to the same line in a longer take.
 
-The [Aim Theory tour](../aim/README.md) and [creator wiki](../wiki/README.md) are offline for maintenance. The [Creator Toolkit](../toolkit/README.md) has setup instructions on GitHub.
+The [Aim Theory tour](../aim/README.md) is offline for maintenance.
 
 ## On the desktop
 

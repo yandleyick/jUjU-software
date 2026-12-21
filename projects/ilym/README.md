@@ -4,10 +4,8 @@
 
 When a video sits inside a webpage, this tool finds the main player and saves the source for editing.
 
-This site shares its server with ILYFFMPEG. The hosted service handles page links as a separate input type.
+The hosted tool takes a public page link. It skips sign-in pages, protected media and ongoing live streams.
 
 [Open ILYMFFMPEG](https://ilymffmpeg.yandleyick.com/)
 
-## Next step
-
-Test the shared server with an embedded video and verify that it selects the intended player.
+[How the tool selects a player](https://ilymffmpeg.yandleyick.com/docs/) · [YouTube links with ILYFFMPEG](../ily/README.md)

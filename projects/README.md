@@ -1,28 +1,32 @@
 # Project directory
 
-[^jUjU software](../README.md) · 48 project pages · Updated December 20, 2026
+[^jUjU software](../README.md) · 48 project pages · [Guide to yandleyick.com](site/README.md) · Updated December 21, 2026
 
-[Games and aim training](#games-and-aim-training) · [Interactive art](#interactive-art) · [Editing and restoration](#editing-and-restoration) · [Websites and apps](#websites-and-apps) · [Audio and recording](#audio-and-recording)
-
-Each page explains what I built and where to try it. For private projects, I share development notes here and keep the builds and media separately.
+[Featured work](#featured-work) · [Games and aim training](#games-and-aim-training) · [Interactive art](#interactive-art) · [Editing and restoration](#editing-and-restoration) · [Websites and apps](#websites-and-apps) · [Audio and recording](#audio-and-recording)
 
 ## Featured work
 
-| Project | Availability | What it does |
+The first column opens the project notes or source on GitHub. The second opens the live project.
+
+| Project | On [yandleyick.com](https://yandleyick.com/) | What you’ll find |
 | --- | --- | --- |
-| **[AimGod](aimgod/README.md)** | In development | Practice 1v1 aim with 43 fighters and compare movement, sightlines and hitboxes. |
-| **[OwSynthNet](owsynthnet/README.md)** | Private V3 · public V4 | See how I restore compressed gameplay and compare the original footage with the 4K60 result. |
-| **[Automatic Editing Agents](automatic-editing-agents/README.md)** | Public tools and private edits | Time shots to the music and cut captioned performances from transcripts. |
-| **[Automatic Clipping Agents](automatic-clipping-agents/README.md)** | Public tools and private builds | Find fights in long recordings using kill-feed events and bursts of chat. |
-| **[Automatic Grading Agents](automatic-grading-agents/README.md)** | Public tools and private reviews | Rank gameplay clips and compare verses with timestamps for each pick. |
-| **[Plugin Creation](plugin-creation/README.md)** | Public and private plugins | Compare verses with Rate Freestyle or inspect the reasoning behind a simulated court’s vote. |
-| **[Website / App Design](website-app-design/README.md)** | Live sites and desktop builds | Explore interactive 3D scenes, voice rooms and synchronized movie players. |
+| [Mahasamadhi](mahasamadhi/README.md) | [Explore in 3D](https://yandleyick.com/mahasamadhi/) | Browse stills or watch the [film](https://yandleyick.com/mahasamadhi/watch/) with the full soundtrack. |
+| [AIM GOD](aimgod/README.md) | [Game preview](https://yandleyick.com/aimgod/) | Compare 43 fighters and nine arenas. The Windows playtest is private. |
+| [MERCY MAIN DOXBIN](og-mercy/README.md) | [Interactive report](https://yandleyick.com/og-mercy-meta-analysis/) | Change what counts as a complaint and check the evidence behind a ranking. |
+| [FRAME](frame/README.md) & [movie night](movie-night/README.md) | [Sync demo & downloads](https://yandleyick.com/movie-night/) | Watch together with two open-source desktop players. |
+| [Harmony](harmony/README.md) | [Sample room](https://yandleyick.com/harmony/) | Try chat and calls. The live service requires an invitation. |
+| [OWSynthNet v4](ow-v4/README.md) | [4K60 comparison](https://yandleyick.com/OWSynthNetv4) | Run OW-Synth V4 at 2× resolution. MIT code and noncommercial weights. |
+| [Minority Report](minority-report/README.md) | [Simulated court](https://yandleyick.com/minority-report/) | Compare nine judges’ votes with and without the same piece of evidence. |
+| [DIDsluts · 18+](didsluts/README.md) | [Story gallery](https://yandleyick.com/DIDsluts) | Explore four fictional stories and branching conversations. |
+| [Creator Toolkit](toolkit/README.md) | [Windows guide](https://yandleyick.com/creator-toolkit/) | Try seven editing tasks and browse 88 tools and resources. |
+| [Freestyle Vault](vault/README.md) | [Listening room](https://yandleyick.com/freestyle-vault/) | Filter 275 entries by tone or year and jump into longer recordings. |
+| [Yandleyick Wiki](wiki/README.md) | [Community archive](https://yandleyick.com/wiki/) | Read Overwatch articles and trace their sources back to the original discussions. |
 
 ## Games and aim training
 
 | Project | Availability | What it does |
 | --- | --- | --- |
-| [Story FPS and aim trainer](story-fps/README.md) | Design | A single-player shooter that builds aim practice into story encounters. |
+| [Story FPS and aim trainer](story-fps/README.md) | Design | A single-player campaign concept that builds aim practice into story encounters. |
 | [Badlands Duel · Godot](badlands-godot/README.md) | Prototype | An early playable duel with movement, timing and rewind tests. |
 | [Badlands Duel · Roblox](badlands-roblox/README.md) | Prototype | A Luau version of the duel with separate client and server scripts. |
 | [Badlands · hit registration lab](badlands-network/README.md) | Prototype | Repeatable shots that compare the player’s view with the server’s hit test. |
@@ -33,17 +37,18 @@ Each page explains what I built and where to try it. For private projects, I sha
 
 | Project | Availability | What it does |
 | --- | --- | --- |
-| [Mahasamadhi](mahasamadhi/README.md) | Live site | Explore four 3D scenes, browse stills or watch a 93-second camera tour. |
-| [Chicago Midway 3D reader](midway/README.md) | Offline build | Follow a narrated story through an airport model, then take control of the camera. |
+| [Chicago Midway 3D reader](midway/README.md) | After Mahasamadhi · offline edition | Follow a narrated camera tour of the airport, then take control of the view. |
 
 ## Editing and restoration
 
 | Project | Availability | What it does |
 | --- | --- | --- |
-| [OW-Synth V4 Ultra 25M](ow-v4/README.md) | MIT code · noncommercial weights | Restore gameplay at 2× resolution with a five-frame model. Includes PyTorch, ONNX and Colab. |
+| [OwSynthNet](owsynthnet/README.md) | Private V3 · public V4 | Compare the two restoration workflows and see how I check fine details in motion. |
+| [Automatic Editing Agents](automatic-editing-agents/README.md) | Public tools and private edits | Time shots to the music and cut captioned performances from transcripts. |
+| [Automatic Clipping Agents](automatic-clipping-agents/README.md) | Public tools and private builds | Find fights in long recordings using kill-feed events and bursts of chat. |
+| [Automatic Grading Agents](automatic-grading-agents/README.md) | Public tools and private reviews | Rank gameplay clips and compare verses with timestamps for each pick. |
 | [Natural v3 restoration](natural/README.md) | Public source | Frame recovery for bringing back small changes in brightness in older footage. |
 | [GameUp and RIFE render pipeline](gameup/README.md) | Private build | Split a long render into jobs, check the frames and put the original audio back in sync. |
-| [Candlestick Creator Toolkit](toolkit/README.md) | Public source | Seven original tools and workflows alongside a catalog of 88 third-party resources. |
 | [Overwatch scanner](overwatch-scanner/README.md) | Public source | Find possible Tracer streaks in recorded gameplay and jump back to the fight for review. |
 | [Automatic clipping plugin](clipping/README.md) | Private plugin | An automatic clipping plugin developed for individual licensing. |
 | [Montage grading and shot review](montage-grades/README.md) | Private build | A ranked watchlist and a frame-by-frame player for comparing alternate cuts. |
@@ -59,24 +64,18 @@ Each page explains what I built and where to try it. For private projects, I sha
 
 | Project | Availability | What it does |
 | --- | --- | --- |
-| [Yandleyick.com](site/README.md) | Live site | Find the live demos, interactive reports and downloads in one place. |
-| [Harmony](harmony/README.md) | Public demo · invite-only service | Try a sample chat, join a simulated voice room and explore the call benchmarks. |
-| [Minority Report](minority-report/README.md) | Interactive demo | Remove one piece of evidence and see how nine simulated judges change their votes. |
-| [OG Mercy MetaAnalysis](og-mercy/README.md) | Interactive report | Filter historical Overwatch complaints and trace a ranking back to the source records. |
-| [ILYFFMPEG](ily/README.md) | Live site | Save video or audio from a YouTube link for editing. |
-| [ILYMFFMPEG](ilym/README.md) | Live site | Find the main video embedded in a webpage and save the source for editing. |
-| [FRAME 0.5.0](frame/README.md) | Open source · GPL-3.0-or-later | Watch movies or imported YouTube videos on Windows 11 and host invite-only rooms. |
-| [movie night 1.1.0](movie-night/README.md) | Open source · GPL-3.0-or-later | Apple silicon companion to FRAME. Native playback on macOS still needs testing. |
+| [Yandleyick.com](site/README.md) | [Live site](https://yandleyick.com/) | A guide to every project in the Works menu, with links to demos, downloads and code. |
+| [Plugin Creation](plugin-creation/README.md) | Public and private plugins | Compare verses with Rate Freestyle or inspect the reasoning behind a simulated court’s vote. |
+| [Website / App Design](website-app-design/README.md) | Live sites and desktop builds | Explore interactive 3D scenes, voice rooms and synchronized movie players. |
+| [ILYFFMPEG](ily/README.md) | [Device setup](https://ilyffmpeg.yandleyick.com/) | Send a YouTube link to the personal downloader on your Windows PC. |
+| [ILYMFFMPEG](ilym/README.md) | [Web tool](https://ilymffmpeg.yandleyick.com/) | Find the main player on a public page and save the source for editing. |
 | [GAMEDAY](gameday/README.md) | Private build | A sports viewer with a recording timeline for Windows and Mac. |
-| [DIDsluts](didsluts/README.md) | 18+ demo | Read four fictional stories and try a dating demo with branching conversations. |
 | [Aim Theory](aim/README.md) | Maintenance | A guided camera tour of how I think about aiming. |
-| [Creator wiki and gallery](wiki/README.md) | Maintenance | Search articles, clips and source references, then browse related media in a gallery. |
 
 ## Audio and recording
 
 | Project | Availability | What it does |
 | --- | --- | --- |
-| [Freestyle Vault and listening pages](vault/README.md) | Offline build | Browse 275 entries by tone or year and jump from a highlight to the longer recording. |
 | [Freestyle Vault scorebook](scorebook/README.md) | Private build | Compare writing and vocal scores, inspect reviewer disagreements and find the passage behind a grade. |
 | [Rate Freestyle](rate-freestyle/README.md) | Public plugin | Compare verses and jump to the lines that set up a rhyme, reversal or callback. |
 | [Freestyle editor](freestyle-editor/README.md) | Public source | Find a passage in a timed transcript, adjust the cut by ear and export editable captions. |

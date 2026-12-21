@@ -11,6 +11,6 @@ The first scorebook covered 213 edits. The expanded [Freestyle Vault](../vault/R
 | Writing | Complexity 30%, depth 30%, development across lines 40% |
 | Vocal performance | Timing 40%, melody and phrasing 30%, delivery 30% |
 
-The two halves carry equal weight. I keep the raw grades visible and add the same offset to each total so the highest score reaches 100. That preserves the gaps between performances. The notes and recordings stay private.
+The two halves carry equal weight. I keep the raw grades visible and add the same offset to each total so the highest score reaches 100. That preserves the gaps between performances. The [listening room](https://yandleyick.com/freestyle-vault/) shows the published scores and notes. The working scorebook stays private.
 
 [Rate Freestyle](../rate-freestyle/README.md) · [Automatic Grading Agents](../automatic-grading-agents/README.md)

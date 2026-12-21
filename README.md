@@ -1,19 +1,38 @@
 # ^jUjU software
 
-I'm Julian 'candlestick' McLendon (yandleyick), founder of ^jUjU software. I make tools for the work I do for myself, such as AI agents that automatically edit music visuals and gaming montages or comb through hundreds of hours of footage to find highlights.
+I’m Julian “Candlestick” McLendon. I founded ^jUjU software on November 16, 2026. I build games, cut montages and write the tools I use to find a few seconds of footage in hundreds of hours of recordings.
 
-**[Browse all 48 project pages](projects/README.md)** · [Live demos](projects/site/README.md) · [OW-Synth V4](projects/ow-v4/README.md) · [Mahasamadhi](projects/mahasamadhi/README.md) · [Creator Toolkit](#candlestick-creator-toolkit) · [Archive history](#archive-provenance-and-ownership)
+**[All 48 project pages](projects/README.md)** · [Live project guide](projects/site/README.md) · [Editing agents](#editing-and-review) · [Creator Toolkit](#candlestick-creator-toolkit) · [Archive history](#archive-provenance-and-ownership)
 
-| Featured work | What I make |
-| :--- | :--- |
-| **[AimGod](projects/aimgod/README.md)** | I use my Unreal Engine aim trainer to test jumps, strafes and hit registration across 43 fighters in solo practice and private duels. |
-| **[OwSynthNet](projects/owsynthnet/README.md)** | I restore compressed Overwatch footage at twice the resolution. [Switch between the original and the 4K60 restoration](https://yandleyick.com/OWSynthNetv4) while the same track plays. |
-| **[Automatic Editing Agents](projects/automatic-editing-agents/README.md)** | I time gameplay cuts to the beat, loop transitions and turn freestyle recordings into captioned videos. |
-| **[Automatic Clipping Agents](projects/automatic-clipping-agents/README.md)** | My agents scan hours of footage for highlights and take me straight to the start of each play. |
-| **[Automatic Grading Agents](projects/automatic-grading-agents/README.md)** | I rank gameplay clips and compare freestyle verses. Each pick comes with a reason and a moment I can replay. |
-| **[Plugin Creation](projects/plugin-creation/README.md)** | I built Rate Freestyle to compare verses and [Minority Report](projects/minority-report/README.md) to show how nine simulated judges weigh the same evidence. |
-| **[Website / App Design](projects/website-app-design/README.md)** | I build interactive 3D scenes, listening rooms and [Harmony](projects/harmony/README.md), an invite-only messenger with voice rooms and screen sharing. |
-| **[FRAME & movie night](projects/movie-night/README.md)** | I made two open-source players so friends on Windows and Mac can watch the same scene together. [Downloads and demo](https://yandleyick.com/movie-night/) |
+## [yandleyick.com](https://yandleyick.com/)
+
+<p align="center">
+  <a href="https://yandleyick.com/mahasamadhi/watch/"><img src="projects/site/images/mahasamadhi.webp" alt="Mahasamadhi · The Balrog at the bridge of Khazad-dûm" width="35%"></a>
+  <a href="https://yandleyick.com/aimgod/"><img src="projects/site/images/aim-god.webp" alt="AIM GOD · A duel with twin pistols" width="31%"></a>
+  <a href="https://yandleyick.com/movie-night/"><img src="projects/site/images/movie-night.webp" alt="FRAME &amp; movie night · A lighthouse at dusk" width="31%"></a>
+</p>
+
+| Open the project | What to try | On GitHub |
+| --- | --- | --- |
+| **[Mahasamadhi](https://yandleyick.com/mahasamadhi/)** | Follow Gandalf from the bridge to the summit in [3D](https://yandleyick.com/mahasamadhi/), [film](https://yandleyick.com/mahasamadhi/watch/) or [stills](https://yandleyick.com/#stills). | [Art notes](projects/mahasamadhi/README.md) |
+| **[AIM GOD](https://yandleyick.com/aimgod/)** | Watch the trailer, compare fighters and try a crosshair on a game frame. | [Playtest notes](projects/aimgod/README.md) |
+| **[MERCY MAIN DOXBIN](https://yandleyick.com/og-mercy-meta-analysis/)** | Change which remarks count and trace the new ranking back to the original clips. | [Method](projects/og-mercy/README.md) |
+| **[FRAME & movie night](https://yandleyick.com/movie-night/)** | Try the [sync demo](https://yandleyick.com/movie-night/#demo) or download the two open-source players. | [Windows](projects/frame/README.md) · [Mac](projects/movie-night/README.md) |
+| **[Harmony](https://yandleyick.com/harmony/)** | Try a private message, join a sample call and check the [benchmarks](https://yandleyick.com/harmony/#benchmarks). | [App notes](projects/harmony/README.md) |
+| **[OWSynthNet v4](https://yandleyick.com/OWSynthNetv4)** | Switch between the original and restored edits while the same song plays. | [Model & code](projects/ow-v4/README.md) |
+| **[Minority Report](https://yandleyick.com/minority-report/)** | Hear a fictional case, change the evidence and read the dissent. | [Scoring rules](projects/minority-report/README.md) |
+| **[DIDsluts · 18+](https://yandleyick.com/DIDsluts)** | Read four fictional stories or choose replies in a simulated date. | [Story gallery](projects/didsluts/README.md) |
+| **[Creator Toolkit](https://yandleyick.com/creator-toolkit/)** | Choose a task, enter a filename and copy the command. The Windows setup covers 29 packages. | [Tools](projects/toolkit/README.md) · [Code](https://github.com/yandleyick/candlestick-creator-toolkit) |
+| **[Freestyle Vault](https://yandleyick.com/freestyle-vault/)** | Explore 275 entries by tone and year, then jump from an excerpt to the full take. | [Listening guide](projects/vault/README.md) |
+| **[Yandleyick Wiki](https://yandleyick.com/wiki/)** | Open the [Overwatch iceberg](https://yandleyick.com/wiki/Overwatch_iceberg) and follow a reference to its sources. | [Archive guide](projects/wiki/README.md) |
+
+I use [ILYFFMPEG](https://ilyffmpeg.yandleyick.com/) for YouTube links and [ILYMFFMPEG](https://ilymffmpeg.yandleyick.com/) for video embedded in a page. The [site guide](projects/site/README.md) covers both tools and the [Chicago Midway reader](projects/midway/README.md) at the end of Mahasamadhi.
+
+## Editing and review
+
+To make a montage, I start with [clipping agents](projects/automatic-clipping-agents/README.md) that flag fights in hours of recordings. My [grading agents](projects/automatic-grading-agents/README.md) give each pick a timestamp and a reason. I use [editing agents](projects/automatic-editing-agents/README.md) to line the best moments up with the music.
+
+[OwSynthNet](projects/owsynthnet/README.md) covers my restoration experiments. You can run [OW-Synth V4](projects/ow-v4/README.md) on your own footage. I also write about [building plugins](projects/plugin-creation/README.md) and [designing websites and apps](projects/website-app-design/README.md).
 
 ## Candlestick Creator Toolkit
 
