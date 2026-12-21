@@ -12,7 +12,7 @@ Open a project name for notes and source on GitHub, or use the links in the seco
 | --- | --- |
 | [Mahasamadhi](mahasamadhi/README.md) | [Explore in 3D](https://yandleyick.com/mahasamadhi/) · View stills or watch the [film](https://yandleyick.com/mahasamadhi/watch/) with all six tracks. |
 | [AIM GOD](aimgod/README.md) | [Game preview](https://yandleyick.com/aimgod/) · Compare 43 fighters across nine arenas. The Windows build stays private. |
-| [MERCY MAIN DOXBIN](og-mercy/README.md) | [Interactive report](https://yandleyick.com/og-mercy-meta-analysis/) · See how the ranking changes when you include remarks about rank. |
+| [MERCY MAIN DOXBIN](og-mercy/README.md) | [Interactive report](https://yandleyick.com/og-mercy-meta-analysis/) · Filter complaints by topic and trace each result to a clip or thread. |
 | [FRAME](frame/README.md) & [movie night](movie-night/README.md) | [Sync demo & downloads](https://yandleyick.com/movie-night/) · Watch together on Windows and Mac with two open-source players. |
 | [Harmony](harmony/README.md) | [Sample room](https://yandleyick.com/harmony/) · Try the chat and call demo. The live service is invite-only. |
 | [OWSynthNet v4](ow-v4/README.md) | [4K60 comparison](https://yandleyick.com/OWSynthNetv4) · Compare the original and restored footage. The code uses MIT terms. The weights use CC BY-NC-SA 4.0. |
@@ -31,7 +31,7 @@ Open a project name for notes and source on GitHub, or use the links in the seco
 | [Badlands Duel · Roblox](badlands-roblox/README.md) | Prototype · A Luau version of the duel with separate client and server scripts. |
 | [Badlands · hit registration lab](badlands-network/README.md) | Prototype · Repeatable shots that compare the player’s view with the server’s hit test. |
 | [Konr Wings](overlay/README.md) | Public source · A Windows crosshair that follows the game between monitors. |
-| [Candlestick<wbr>Debloat · Serpentine FPS Guide](debloat/README.md) | Public source · A PowerShell launcher that previews 35 Windows settings and prepares a GeForce driver. |
+| [Candlestick&shy;Debloat · Serpentine FPS Guide](debloat/README.md "CandlestickDebloat") | Public source · A PowerShell launcher that previews 35 Windows settings and prepares a GeForce driver. |
 
 ## Interactive art
 
@@ -64,9 +64,9 @@ Open a project name for notes and source on GitHub, or use the links in the seco
 
 | Project | Availability and description |
 | --- | --- |
-| [Yandleyick.com](site/README.md) | [Live site](https://yandleyick.com/) · A guide to every project in the Works menu, with links to demos, downloads and code. |
+| [Website guide](site/README.md) | [Live site](https://yandleyick.com/) · Find demos, downloads and code for every project in the Works menu. |
 | [Plugin Creation](plugin-creation/README.md) | Public and private plugins · Compare verses with Rate Freestyle or inspect the reasoning behind a simulated court’s vote. |
-| [Website / App Design](website-app-design/README.md) | Live sites and desktop builds · Explore interactive 3D scenes, voice rooms and synchronized movie players. |
+| [Website / App Design](website-app-design/README.md) | Live sites and desktop builds · Explore 3D scenes, voice rooms and apps that keep movies in sync. |
 | [ILYFFMPEG](ily/README.md) | [Device setup](https://ilyffmpeg.yandleyick.com/) · Send a YouTube link to the personal downloader on your Windows PC. |
 | [ILYMFFMPEG](ilym/README.md) | [Web tool](https://ilymffmpeg.yandleyick.com/) · Find the main player on a public page and save the source for editing. |
 | [GAMEDAY](gameday/README.md) | Private build · A sports viewer with a recording timeline for Windows and Mac. |
