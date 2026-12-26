@@ -4,9 +4,11 @@
 
 **[Download for Windows and Mac](https://yandleyick.com/movie-night/?via=github-software#downloads)** · [Try the sync demo](https://yandleyick.com/movie-night/?via=github-software#demo) · [Check a downloaded file](https://frame-movie-night.jpodjuju.chatgpt.site/)
 
-I made two desktop players so friends on Windows and Mac can watch together. When one of us needs a break, the host pauses the room. When we come back, everyone picks up at the same moment.
+**An all-in-one torrent client and video player for Windows and Mac.** I built FRAME and movie night so friends on different computers can watch together. Download to your library, press play and invite a friend. When the host pauses for a break, both screens stop at the same moment.
 
-![The lighthouse at sunset from the playback demo](https://yandleyick.com/movie-night/lighthouse.jpg)
+[![FRAME for Windows playing the official Midsommar trailer, with Watch together and subtitle controls](https://yandleyick.com/movie-night/frame-player.jpg)](https://yandleyick.com/movie-night/?via=github-software)
+
+*FRAME playing the official [Midsommar trailer from A24](https://a24films.com/films/midsommar). The film isn’t included.*
 
 ## December 20, 2026 preview
 
@@ -18,6 +20,17 @@ Both players are open source. Rooms stay invite-only.
 | [movie night 1.1.0](source/MovieNight/README.md) | Apple silicon, macOS 14 or later | [App ZIP](https://yandleyick.com/movie-night/downloads/2026-12-20/movie-night-1.1.0-apple-silicon.zip) | [Browse](source/MovieNight/) · [ZIP with upstream sources](https://yandleyick.com/movie-night/downloads/2026-12-20/movie-night-1.1.0-source.zip) |
 
 **Before installing** read the [release notes and checksums](release/README.md). Windows builds use a self-signed certificate and may show an unknown publisher. The Mac app has an ad hoc signature, lacks Apple notarization and has yet to be tested on macOS. Gatekeeper may block it. Leave system protections enabled.
+
+## From torrent to playback
+
+Both apps use qBittorrent. Sign in to the built-in RuTracker catalog to start a transfer, or open a local video without an account. Completed downloads appear in your library. BitTorrent can share pieces of your download and expose your IP address to peers independently of the private watch room. Only download and share material you have permission to use.
+
+| movie night · Transfers | movie night · Library |
+| --- | --- |
+| [![Transfer speeds, progress bars and Play buttons](https://yandleyick.com/movie-night/movie-night-transfers.jpg)](https://yandleyick.com/movie-night/movie-night-transfers.jpg) | [![Midsommar selected in the movie night library](https://yandleyick.com/movie-night/movie-night-library.jpg)](https://yandleyick.com/movie-night/movie-night-library.jpg) |
+| Follow each download and play a finished transfer. | Select a poster to see the details and play the movie. |
+
+The Mac screenshots show the bundled interface in a browser preview with sample data. [Screenshots and film credits](https://yandleyick.com/movie-night/?via=github-software#screens) include A24’s *Midsommar* poster and the Blender open movie artwork.
 
 ## Watch together
 

@@ -2,7 +2,7 @@
 
 [^jUjU software](../../README.md) · [Project directory](../README.md) · [Open source under GPL-3.0-or-later](../movie-night/source/Frame/LICENSE)
 
-I built FRAME so I could pick a movie, invite a friend on a Mac and pause for both of us without counting down over a call. It plays local files and saved YouTube videos. Each person opens a matching copy. The host controls the timeline and each viewer controls their own audio and subtitles.
+**FRAME combines a torrent client and video player in one Windows app.** I built it so I could invite a friend on a Mac and pause for both of us without counting down over a call. Each person opens a matching copy. The host controls the timeline and each viewer controls their own audio and subtitles.
 
 **[Downloads and browser demo](https://yandleyick.com/movie-night/?via=github-software)** · [Windows source](../movie-night/source/Frame/) · [Shared room code](../movie-night/source/Shared/) · [Mac companion](../movie-night/README.md)
 
@@ -17,6 +17,14 @@ This is a self-signed preview. Windows may show an unknown publisher. Check the 
 | [Source ZIP](https://yandleyick.com/movie-night/downloads/2026-12-20/Frame-source-0.5.0.zip) | The matching source, tests, installer instructions and dependency manifest. |
 
 [Check a file in your browser](https://frame-movie-night.jpodjuju.chatgpt.site/) · [Signed checksums and reports](../movie-night/release/) · [Native dependencies and source links](../movie-night/source/Frame/docs/DEPENDENCIES.md)
+
+[![FRAME for Windows playing the official Midsommar trailer, with Watch together and subtitle controls](https://yandleyick.com/movie-night/frame-player.jpg)](https://yandleyick.com/movie-night/?via=github-software)
+
+*FRAME playing the official [Midsommar trailer from A24](https://a24films.com/films/midsommar). The film isn’t included.*
+
+## Download or open a video
+
+Sign in to RuTracker to download a title from the catalog. Follow the transfer under **Downloads**. FRAME uses qBittorrent and adds completed videos to **My library**. BitTorrent can upload pieces to other peers and expose your IP address to them. Only download and share material you have permission to use. Local playback works without a catalog account.
 
 ## Start a room
 

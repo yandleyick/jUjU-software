@@ -12,7 +12,7 @@ Open a project name for notes and source on GitHub, or use the links in the seco
 | --- | --- |
 | [OW-Synth V4](ow-v4/README.md) | [4K60 comparison](https://yandleyick.com/OWSynthNetv4?via=github-software) · Compare the original and restored footage. [Run a CPU test](ow-v4/examples/README.md). MIT code and CC BY-NC-SA 4.0 weights. |
 | [Creator Toolkit](toolkit/README.md) | [Windows guide](https://yandleyick.com/creator-toolkit/?via=github-software) · Try seven editing tasks and browse 88 tools and resources. |
-| [FRAME](frame/README.md) & [movie night](movie-night/README.md) | [Sync demo & downloads](https://yandleyick.com/movie-night/?via=github-software) · Watch together on Windows and Mac with two open-source players. |
+| [FRAME](frame/README.md) & [movie night](movie-night/README.md) | [Screenshots & downloads](https://yandleyick.com/movie-night/?via=github-software) · Open-source torrent client and video player for Windows and Mac with synchronized watch rooms. |
 | [AIM GOD](aimgod/README.md) | [Game preview](https://yandleyick.com/aimgod/?via=github-software) · Compare 43 fighters across nine arenas. The Windows build stays private. |
 | [Mahasamadhi](mahasamadhi/README.md) | [Explore in 3D](https://yandleyick.com/mahasamadhi/?via=github-software) · View stills or watch the [film](https://yandleyick.com/mahasamadhi/watch/?via=github-software) with all six tracks. |
 | [MERCY MAIN DOXBIN](og-mercy/README.md) | [Interactive report](https://yandleyick.com/og-mercy-meta-analysis/?via=github-software) · Filter complaints by topic and trace each result to a clip or thread. |

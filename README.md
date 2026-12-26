@@ -19,14 +19,14 @@ My model uses five consecutive frames to restore the center frame at twice the w
 <p align="center">
   <a href="https://yandleyick.com/mahasamadhi/watch/?via=github-software"><img src="projects/site/images/mahasamadhi.webp" alt="Mahasamadhi · The Balrog at the bridge of Khazad-dûm" width="34%"></a>
   <a href="https://yandleyick.com/aimgod/?via=github-software"><img src="projects/site/images/aim-god.webp" alt="AIM GOD · A duel with twin pistols" width="30%"></a>
-  <a href="https://yandleyick.com/movie-night/?via=github-software"><img src="projects/site/images/movie-night.webp" alt="FRAME &amp; movie night · A lighthouse at dusk" width="30%"></a>
+  <a href="https://yandleyick.com/movie-night/?via=github-software"><img src="https://yandleyick.com/movie-night/frame-player.jpg" alt="FRAME playing the official Midsommar trailer on Windows" width="30%"></a>
 </p>
 
 | Live project | What to try |
 | --- | --- |
 | **[OW-Synth V4](https://yandleyick.com/OWSynthNetv4?via=github-software)** | Choose **Compare cuts** to switch between 1080p and 4K60 while the song plays. [Model & code](projects/ow-v4/README.md) |
 | **[Creator Toolkit](https://yandleyick.com/creator-toolkit/?via=github-software)** | Build a command or browse 88 editing tools and resources. [Tools](projects/toolkit/README.md) · [Code](https://github.com/yandleyick/candlestick-creator-toolkit) |
-| **[FRAME & movie night](https://yandleyick.com/movie-night/?via=github-software)** | Try the [sync demo](https://yandleyick.com/movie-night/?via=github-software#demo) or download the two open-source players. [Windows](projects/frame/README.md) · [Mac](projects/movie-night/README.md) |
+| **[FRAME & movie night](https://yandleyick.com/movie-night/?via=github-software)** | All-in-one torrent client and video player with invite-only watch rooms. [Downloads](https://yandleyick.com/movie-night/?via=github-software#downloads) · [Screenshots](https://yandleyick.com/movie-night/?via=github-software#screens) · [Sync demo](https://yandleyick.com/movie-night/?via=github-software#demo) · [Windows](projects/frame/README.md) · [Mac](projects/movie-night/README.md) |
 | **[AIM GOD](https://yandleyick.com/aimgod/?via=github-software)** | Watch the trailer, compare 43 fighters and try a crosshair. [Playtest notes](projects/aimgod/README.md) |
 | **[Mahasamadhi](https://yandleyick.com/mahasamadhi/?via=github-software)** | Explore four scenes in 3D, [watch the film](https://yandleyick.com/mahasamadhi/watch/?via=github-software) or [view stills](https://yandleyick.com/?via=github-software#stills). [Art notes](projects/mahasamadhi/README.md) |
 | **[MERCY MAIN DOXBIN](https://yandleyick.com/og-mercy-meta-analysis/?via=github-software)** | Filter the complaint rankings and check the clips behind them. [Method](projects/og-mercy/README.md) |
