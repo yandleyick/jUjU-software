@@ -1,6 +1,6 @@
 # Project directory
 
-[^jUjU software](../README.md) · 48 project pages · [Guide to yandleyick.com](site/README.md) · Updated December 21, 2026
+[^jUjU software](../README.md) · 48 project pages · [Guide to yandleyick.com](site/README.md) · Updated December 25, 2026
 
 [Featured work](#featured-work) · [Games and aim training](#games-and-aim-training) · [Interactive art](#interactive-art) · [Editing and restoration](#editing-and-restoration) · [Websites and apps](#websites-and-apps) · [Audio and recording](#audio-and-recording)
 
@@ -16,7 +16,7 @@ Open a project name for notes and source on GitHub, or use the links in the seco
 | [AIM GOD](aimgod/README.md) | [Game preview](https://yandleyick.com/aimgod/?via=github-software) · Compare 43 fighters across nine arenas. The Windows build stays private. |
 | [Mahasamadhi](mahasamadhi/README.md) | [Explore in 3D](https://yandleyick.com/mahasamadhi/?via=github-software) · View stills or watch the [film](https://yandleyick.com/mahasamadhi/watch/?via=github-software) with all six tracks. |
 | [MERCY MAIN DOXBIN](og-mercy/README.md) | [Interactive report](https://yandleyick.com/og-mercy-meta-analysis/?via=github-software) · Filter complaints by topic and trace each result to a clip or thread. |
-| [Harmony](harmony/README.md) | [Sample room](https://yandleyick.com/harmony/?via=github-software) · Try the chat and call demo. The live service is invite-only. |
+| [Harmony](harmony/README.md) | [Sample room](https://yandleyick.com/harmony/?via=github-software) · Try the chat and call demo or [join Harmony Main](https://harmony.yandleyick.com/#join) when spots are open. |
 | [Minority Report](minority-report/README.md) | [Simulated court](https://yandleyick.com/minority-report/?via=github-software) · See which of nine judges change their votes when a record drops out. |
 | [DIDsluts · 18+](didsluts/README.md) | [Story gallery](https://yandleyick.com/DIDsluts?via=github-software) · Explore four fictional stories and choose how a date unfolds. |
 | [Freestyle Vault](vault/README.md) | [Listening room](https://yandleyick.com/freestyle-vault/?via=github-software) · Filter cuts by tone or year and jump into longer takes. |
