@@ -20,4 +20,4 @@ I kept asking the same question when I went back through a practice session. Whe
 
 My private [Minority Report plugin](../minority-report/README.md) organizes claims and supporting records for nine simulated judges. Each judge follows a different set of rules. I can trace a vote back to the evidence, read the dissent and see what changes when one record drops out.
 
-The [public case editor](https://yandleyick.com/minority-report/) uses the same rules. Start with the fictional hearing to try it without installing the plugin.
+The [public case editor](https://yandleyick.com/minority-report/?via=github-software) uses the same rules. Start with the fictional hearing to try it without installing the plugin.

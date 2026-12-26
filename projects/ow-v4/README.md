@@ -2,11 +2,11 @@
 
 [Open in Colab](https://colab.research.google.com/github/yandleyick/jUjU-software/blob/main/projects/ow-v4/Restore.ipynb) · [Run locally](#run-locally) · [Train from scratch](TRAINING.md) · [Model files](weights/LICENSE.md) · [Project directory](../README.md)
 
-I’m [Julian McLendon (candlestick)](https://yandleyick.com/). I built this video restoration model at [^jUjU software](../../README.md). The [Overwatch comparison upload](https://www.youtube.com/watch?v=iL5T6Tskrsg) calls it OWSynthNet v4.
+I’m [Julian McLendon (candlestick)](https://yandleyick.com/?via=github-model). I built this video restoration model at [^jUjU software](../../README.md). The [Overwatch comparison upload](https://www.youtube.com/watch?v=iL5T6Tskrsg) calls it OWSynthNet v4.
 
 **Restore compressed gameplay at twice the width and height, frame for frame.** OW-Synth V4 uses the two frames before and after each picture to reduce compression artifacts. Thin crosshairs can still fade and small text can blur. [See where V4 loses detail](#what-happens-to-a-one-pixel-crosshair). A 1920 × 1080 recording at 60 fps comes out at 3840 × 2160 at 60 fps.
 
-**[Compare the original and the 4K60 render in your browser](https://yandleyick.com/OWSynthNetv4)**. Choose **Compare cuts**, then press **A** for the original or **B** for V4. Use the comma and period keys to step through individual frames. The footage includes flashing lights and fast camera movement.
+**[Compare the original and the 4K60 render in your browser](https://yandleyick.com/OWSynthNetv4?via=github-model)**. Choose **Compare cuts**, then press **A** for the original or **B** for V4. Use the comma and period keys to step through individual frames. You can also [watch the full 4K restoration](https://yandleyick.com/OWSynthNetv4/watch/?via=github-model). The footage includes flashing lights and fast camera movement.
 
 The [code is MIT licensed](LICENSE). The [pretrained weights are CC BY-NC-SA 4.0](weights/LICENSE.md) for noncommercial use. Both the PyTorch checkpoint and ONNX export are included in Git. No account, external model host, V3 installation or Drive mount is needed for local inference.
 

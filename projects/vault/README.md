@@ -4,7 +4,7 @@
 
 I built the Vault so I could hear what came before a line. A short excerpt can point into a longer recording, right where the passage starts.
 
-**[Play the Vault](https://yandleyick.com/freestyle-vault/)** · [Filter by tone](https://yandleyick.com/freestyle-vault/#tonePanel) · [Browse by title or year](https://yandleyick.com/freestyle-vault/#browse)
+**[Play the Vault](https://yandleyick.com/freestyle-vault/?via=github-software)** · [Filter by tone](https://yandleyick.com/freestyle-vault/?via=github-software#tonePanel) · [Browse by title or year](https://yandleyick.com/freestyle-vault/?via=github-software#browse)
 
 ## Julian + Tale
 
@@ -12,8 +12,8 @@ Start with *Expansive*, jump into the 42 picks from *Discord Friends 2* or play 
 
 ## Inside the collection
 
-- **275 entries** include 274 graded selections and a silent title card. I can filter by year or tone and open the [scorebook](../scorebook/README.md) to compare reviews.
-- **Full beats** connects 68 highlights to 49 longer recordings. I can hear the handoff, restart or beat change around a pick.
+- **Browse by year or tone** to find a cut. The [scorebook](../scorebook/README.md) explains the ratings on reviewed performances. The BandLab cuts are separated by beat and remain ungraded.
+- **Full beats** links highlights to their longer recordings. I can hear the handoff, restart or beat change around a pick.
 - **The 29** collects 29 full performances from 15 sessions. The listening notes mark moments within a take.
 
 The listening room serves the public collection. I keep the offline player, original sessions and working files separately.

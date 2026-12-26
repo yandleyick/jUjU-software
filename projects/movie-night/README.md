@@ -2,7 +2,7 @@
 
 [^jUjU software](../../README.md) · [Project directory](../README.md) · [Source code](source/) · [GPL-3.0-or-later](source/LICENSE)
 
-**[Download for Windows and Mac](https://yandleyick.com/movie-night/#downloads)** · [Try the sync demo](https://yandleyick.com/movie-night/#demo) · [Check a downloaded file](https://frame-movie-night.jpodjuju.chatgpt.site/)
+**[Download for Windows and Mac](https://yandleyick.com/movie-night/?via=github-software#downloads)** · [Try the sync demo](https://yandleyick.com/movie-night/?via=github-software#demo) · [Check a downloaded file](https://frame-movie-night.jpodjuju.chatgpt.site/)
 
 I made two desktop players so friends on Windows and Mac can watch together. When one of us needs a break, the host pauses the room. When we come back, everyone picks up at the same moment.
 

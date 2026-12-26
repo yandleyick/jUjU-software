@@ -4,7 +4,7 @@
 
 If I click on a player just as they change direction, does the shot land where I saw it land? I built AIM GOD around that question.
 
-**[Watch the gameplay trailer](https://yandleyick.com/aimgod/)** · [Explore the roster and arenas](https://yandleyick.com/aimgod/#features) · [Read the campaign concept](https://yandleyick.com/aimgod/#campaign)
+**[Watch the gameplay trailer](https://yandleyick.com/aimgod/?via=github-software)** · [Explore the roster and arenas](https://yandleyick.com/aimgod/?via=github-software#features) · [Read the campaign concept](https://yandleyick.com/aimgod/?via=github-software#campaign)
 
 The first player to 20 eliminations wins. On the website, pick a fighter to compare weapons, eye height and jump height. Switch to one of nine arenas or try a crosshair against a game frame. The trailer contains flashing lights and fast motion.
 

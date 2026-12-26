@@ -4,7 +4,7 @@
 
 I built FRAME so I could pick a movie, invite a friend on a Mac and pause for both of us without counting down over a call. It plays local files and saved YouTube videos. Each person opens a matching copy. The host controls the timeline and each viewer controls their own audio and subtitles.
 
-**[Downloads and browser demo](https://yandleyick.com/movie-night/)** · [Windows source](../movie-night/source/Frame/) · [Shared room code](../movie-night/source/Shared/) · [Mac companion](../movie-night/README.md)
+**[Downloads and browser demo](https://yandleyick.com/movie-night/?via=github-software)** · [Windows source](../movie-night/source/Frame/) · [Shared room code](../movie-night/source/Shared/) · [Mac companion](../movie-night/README.md)
 
 ## Windows 11 x64
 

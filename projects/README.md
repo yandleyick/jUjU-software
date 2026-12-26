@@ -6,21 +6,21 @@
 
 ## Featured work
 
-Open a project name for notes and source on GitHub, or use the links in the second column to try it on [yandleyick.com](https://yandleyick.com/).
+Open a project name for notes and source on GitHub, or use the links in the second column to try it on [yandleyick.com](https://yandleyick.com/?via=github-software).
 
 | Project on GitHub | Live project |
 | --- | --- |
-| [OW-Synth V4](ow-v4/README.md) | [4K60 comparison](https://yandleyick.com/OWSynthNetv4) · Compare the original and restored footage. [Run a CPU test](ow-v4/examples/README.md). MIT code and CC BY-NC-SA 4.0 weights. |
-| [Creator Toolkit](toolkit/README.md) | [Windows guide](https://yandleyick.com/creator-toolkit/) · Try seven editing tasks and browse 88 tools and resources. |
-| [FRAME](frame/README.md) & [movie night](movie-night/README.md) | [Sync demo & downloads](https://yandleyick.com/movie-night/) · Watch together on Windows and Mac with two open-source players. |
-| [AIM GOD](aimgod/README.md) | [Game preview](https://yandleyick.com/aimgod/) · Compare 43 fighters across nine arenas. The Windows build stays private. |
-| [Mahasamadhi](mahasamadhi/README.md) | [Explore in 3D](https://yandleyick.com/mahasamadhi/) · View stills or watch the [film](https://yandleyick.com/mahasamadhi/watch/) with all six tracks. |
-| [MERCY MAIN DOXBIN](og-mercy/README.md) | [Interactive report](https://yandleyick.com/og-mercy-meta-analysis/) · Filter complaints by topic and trace each result to a clip or thread. |
-| [Harmony](harmony/README.md) | [Sample room](https://yandleyick.com/harmony/) · Try the chat and call demo. The live service is invite-only. |
-| [Minority Report](minority-report/README.md) | [Simulated court](https://yandleyick.com/minority-report/) · See which of nine judges change their votes when a record drops out. |
-| [DIDsluts · 18+](didsluts/README.md) | [Story gallery](https://yandleyick.com/DIDsluts) · Explore four fictional stories and choose how a date unfolds. |
-| [Freestyle Vault](vault/README.md) | [Listening room](https://yandleyick.com/freestyle-vault/) · Filter 275 entries by tone or year and jump into longer takes. |
-| [Yandleyick Wiki](wiki/README.md) | [Community archive](https://yandleyick.com/wiki/) · Trace Overwatch stories to the forum threads, clips and broadcasts behind them. |
+| [OW-Synth V4](ow-v4/README.md) | [4K60 comparison](https://yandleyick.com/OWSynthNetv4?via=github-software) · Compare the original and restored footage. [Run a CPU test](ow-v4/examples/README.md). MIT code and CC BY-NC-SA 4.0 weights. |
+| [Creator Toolkit](toolkit/README.md) | [Windows guide](https://yandleyick.com/creator-toolkit/?via=github-software) · Try seven editing tasks and browse 88 tools and resources. |
+| [FRAME](frame/README.md) & [movie night](movie-night/README.md) | [Sync demo & downloads](https://yandleyick.com/movie-night/?via=github-software) · Watch together on Windows and Mac with two open-source players. |
+| [AIM GOD](aimgod/README.md) | [Game preview](https://yandleyick.com/aimgod/?via=github-software) · Compare 43 fighters across nine arenas. The Windows build stays private. |
+| [Mahasamadhi](mahasamadhi/README.md) | [Explore in 3D](https://yandleyick.com/mahasamadhi/?via=github-software) · View stills or watch the [film](https://yandleyick.com/mahasamadhi/watch/?via=github-software) with all six tracks. |
+| [MERCY MAIN DOXBIN](og-mercy/README.md) | [Interactive report](https://yandleyick.com/og-mercy-meta-analysis/?via=github-software) · Filter complaints by topic and trace each result to a clip or thread. |
+| [Harmony](harmony/README.md) | [Sample room](https://yandleyick.com/harmony/?via=github-software) · Try the chat and call demo. The live service is invite-only. |
+| [Minority Report](minority-report/README.md) | [Simulated court](https://yandleyick.com/minority-report/?via=github-software) · See which of nine judges change their votes when a record drops out. |
+| [DIDsluts · 18+](didsluts/README.md) | [Story gallery](https://yandleyick.com/DIDsluts?via=github-software) · Explore four fictional stories and choose how a date unfolds. |
+| [Freestyle Vault](vault/README.md) | [Listening room](https://yandleyick.com/freestyle-vault/?via=github-software) · Filter cuts by tone or year and jump into longer takes. |
+| [Yandleyick Wiki](wiki/README.md) | [Community archive](https://yandleyick.com/wiki/Main_Page?via=github-software) · Trace Overwatch stories to the forum threads, clips and broadcasts behind them. |
 
 ## Games and aim training
 
@@ -64,7 +64,7 @@ Open a project name for notes and source on GitHub, or use the links in the seco
 
 | Project | Availability and description |
 | --- | --- |
-| [Website guide](site/README.md) | [Live site](https://yandleyick.com/) · Find demos, downloads and code for every project in the Works menu. |
+| [Website guide](site/README.md) | [Live site](https://yandleyick.com/?via=github-software) · Find demos, downloads and code for every project in the Works menu. |
 | [Plugin Creation](plugin-creation/README.md) | Public and private plugins · Compare verses with Rate Freestyle or inspect the reasoning behind a simulated court’s vote. |
 | [Website / App Design](website-app-design/README.md) | Live sites and desktop builds · Explore 3D scenes, voice rooms and apps that keep movies in sync. |
 | [ILYFFMPEG](ily/README.md) | [Device setup](https://ilyffmpeg.yandleyick.com/) · Send a YouTube link to the personal downloader on your Windows PC. |
