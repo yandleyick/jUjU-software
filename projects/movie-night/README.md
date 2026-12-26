@@ -10,16 +10,16 @@
 
 *FRAME playing the official [Midsommar trailer from A24](https://a24films.com/films/midsommar). The film isn’t included.*
 
-## December 20, 2026 preview
+## December 26, 2026 preview
 
 Both players are open source. Rooms stay invite-only.
 
 | Player | Platform | Download | Matching source |
 | --- | --- | --- | --- |
-| [FRAME 0.5.0](../frame/README.md) | Windows 11 x64 | [Installer](https://yandleyick.com/movie-night/downloads/2026-12-20/Frame-Setup-0.5.0.exe) or [portable ZIP](https://yandleyick.com/movie-night/downloads/2026-12-20/Frame-win-x64-0.5.0.zip) | [Browse](source/Frame/) · [ZIP](https://yandleyick.com/movie-night/downloads/2026-12-20/Frame-source-0.5.0.zip) |
-| [movie night 1.1.0](source/MovieNight/README.md) | Apple silicon, macOS 14 or later | [App ZIP](https://yandleyick.com/movie-night/downloads/2026-12-20/movie-night-1.1.0-apple-silicon.zip) | [Browse](source/MovieNight/) · [ZIP with upstream sources](https://yandleyick.com/movie-night/downloads/2026-12-20/movie-night-1.1.0-source.zip) |
+| [FRAME 0.5.1](../frame/README.md) | Windows 11 x64 | [Installer](https://yandleyick.com/movie-night/downloads/2026-12-26/Frame-Setup-0.5.1.exe) or [portable ZIP](https://yandleyick.com/movie-night/downloads/2026-12-26/Frame-win-x64-0.5.1.zip) | [Browse](source/Frame/) · [ZIP](https://yandleyick.com/movie-night/downloads/2026-12-26/Frame-source-0.5.1.zip) |
+| [movie night 1.1.0](source/MovieNight/README.md) | Apple silicon, macOS 14 or later | [App ZIP](https://yandleyick.com/movie-night/downloads/2026-12-26/movie-night-1.1.0-apple-silicon.zip) | [Browse](source/MovieNight/) · [ZIP with upstream sources](https://yandleyick.com/movie-night/downloads/2026-12-26/movie-night-1.1.0-source.zip) |
 
-**Before installing** read the [release notes and checksums](release/README.md). Windows builds use a self-signed certificate and may show an unknown publisher. The Mac app has an ad hoc signature, lacks Apple notarization and has yet to be tested on macOS. Gatekeeper may block it. Leave system protections enabled.
+**Before installing** read the [release notes and checksums](release/README.md). The FRAME 0.5.1 installer and the app inside the portable ZIP are signed by **Julian McLendon** using Microsoft Artifact Signing. Check the Windows publisher under **Properties → Digital Signatures**. The Mac app has an ad hoc signature, lacks Apple notarization and has yet to be tested on macOS. Gatekeeper may block it. Leave system protections enabled.
 
 ## From torrent to playback
 

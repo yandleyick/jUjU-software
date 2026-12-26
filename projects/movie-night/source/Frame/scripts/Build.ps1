@@ -7,7 +7,10 @@ param(
     [switch]$PublishOnly,
     [ValidatePattern('^[A-Fa-f0-9]{40}$')][string]$SigningThumbprint,
     [string]$SignTool,
-    [switch]$AllowSelfSigned
+    [switch]$AllowSelfSigned,
+    [switch]$UsePublicSigning,
+    [string]$PublisherKit,
+    [string]$PublisherProfile
 )
 $ErrorActionPreference = 'Stop'
 . (Join-Path $PSScriptRoot 'Dependencies.ps1')
@@ -20,7 +23,24 @@ $snapshot = Join-Path $stage 'Frame-source'
 $manifest = Read-FrameManifest
 $isLocal = $false
 $signArguments = @()
-if ($SigningThumbprint) {
+$publicContext = $null
+if ($UsePublicSigning) {
+    if ($AllowSelfSigned -or $SigningThumbprint -or !$PublisherKit -or !$PublisherProfile) {
+        throw 'For public signing, supply only the publisher kit and validated profile. Local signing is separate.'
+    }
+    if ((Test-Path -LiteralPath $out) -and @(Get-ChildItem -LiteralPath $out -Force).Count) {
+        throw 'Use a fresh output directory. Previously signed releases must stay intact.'
+    }
+    $configPath=(Resolve-Path -LiteralPath $PublisherProfile).Path
+    if ($configPath.StartsWith(($root+[IO.Path]::DirectorySeparatorChar),[StringComparison]::OrdinalIgnoreCase)) {
+        throw 'Store the private publisher configuration outside the project.'
+    }
+    . (Join-Path $PSScriptRoot 'PublicSigning.ps1')
+    $tools=Get-JujuPublisherTools -Kit $PublisherKit -SignTool $SignTool
+    $publicContext=New-JujuPublisherContext -Tools $tools -Config $configPath -Work $stage
+} elseif ($PublisherKit -or $PublisherProfile) {
+    throw 'To request Microsoft signing explicitly, use -UsePublicSigning with the publisher kit and profile.'
+} elseif ($SigningThumbprint) {
     if (!$SignTool) { $SignTool = (Get-Command signtool.exe -ErrorAction Stop).Source }
     $SignTool = (Resolve-Path -LiteralPath $SignTool).Path
     $toolIdentity = Get-AuthenticodeSignature -FilePath $SignTool
@@ -79,7 +99,7 @@ foreach ($name in $sharedFiles) {
 Add-Type -AssemblyName System.IO.Compression.FileSystem
 function Add-FrameArchiveFile($Zip, [string]$Source, [string]$Name) {
     $entry = $Zip.CreateEntry($Name, 'Optimal')
-    $entry.LastWriteTime = [DateTimeOffset]::new(2026,12,20,0,0,0,[TimeSpan]::Zero)
+    $entry.LastWriteTime = [DateTimeOffset]::new(2026,12,26,0,0,0,[TimeSpan]::Zero)
     $inputFile = [IO.File]::OpenRead($Source)
     try {
         $outputFile = $entry.Open()
@@ -101,7 +121,11 @@ try {
     & $Dotnet publish src/Frame.App/Frame.App.csproj -c Release -r win-x64 --self-contained true -o $stagedPublish -p:DebugType=None -p:DebugSymbols=false -p:ContinuousIntegrationBuild=true --nologo
     if ($LASTEXITCODE -ne 0) { throw 'dotnet publish failed.' }
 } finally { Pop-Location }
-if ($SigningThumbprint) {
+if ($publicContext) {
+    foreach ($ourFile in @('Frame.exe','Frame.dll','Frame.Core.dll')) {
+        Invoke-JujuPublicSignature $publicContext (Join-Path $stagedPublish $ourFile)
+    }
+} elseif ($SigningThumbprint) {
     foreach ($ourFile in @('Frame.exe','Frame.dll','Frame.Core.dll')) {
         $target = Join-Path $stagedPublish $ourFile
         & $SignTool @signArguments $target
@@ -153,12 +177,20 @@ if (-not $PublishOnly) {
     $include = Join-Path $stage 'manifest.iss'
     [IO.File]::WriteAllLines($include, [string[]]$defines)
     $signOptions = @()
-    if ($SigningThumbprint) {
+    if ($publicContext) {
+        $signOptions = @('/DFrameSigning=1',('/SFrameRelease=' + $publicContext.InnoCommand))
+    } elseif ($SigningThumbprint) {
         $command = '$q' + $SignTool + '$q ' + ($signArguments -join ' ') + ' $f'
         $signOptions = @('/DFrameSigning=1',('/SFrameRelease=' + $command))
     }
-    & $Iscc /Qp @signOptions "/DFrameVersion=$version" "/DManifestInclude=$include" "/DOutputDirectory=$stage" "/DPublishDirectory=$stagedPublish" "/DSourceZip=$zipPath" "/DBootstrapPath=$webview" (Join-Path $snapshot 'installer/Frame.iss')
-    if ($LASTEXITCODE -ne 0) { throw 'Inno Setup compilation failed.' }
+    $compilerArgs = @('/Qp') + $signOptions + @("/DFrameVersion=$version","/DManifestInclude=$include","/DOutputDirectory=$stage","/DPublishDirectory=$stagedPublish","/DSourceZip=$zipPath","/DBootstrapPath=$webview",(Join-Path $snapshot 'installer/Frame.iss'))
+    if ($publicContext) {
+        Invoke-JujuSdkTool $publicContext $Iscc $compilerArgs
+        Confirm-JujuPublicSignature $publicContext (Join-Path $stage $setupName)
+    } else {
+        & $Iscc @compilerArgs
+        if ($LASTEXITCODE -ne 0) { throw 'Inno Setup compilation failed.' }
+    }
     if ($SigningThumbprint) { Confirm-FrameSigner (Join-Path $stage $setupName) }
     Copy-Item -LiteralPath (Join-Path $stage $setupName) -Destination $out -Force
 }

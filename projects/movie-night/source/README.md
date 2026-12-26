@@ -22,7 +22,7 @@ git sparse-checkout set projects/movie-night projects/frame
 cd projects/movie-night/source
 ```
 
-The app files match the December 20 source ZIPs. Both ZIPs contain identical copies of `Shared`. The checkout uses one copy alongside the two app folders. The [Mac source ZIP](https://yandleyick.com/movie-night/downloads/2026-12-20/movie-night-1.1.0-source.zip) also includes the qBittorrent packager’s source bundle and matching VLC and VLCKit snapshots. [Windows native dependency sources and build information](Frame/docs/DEPENDENCIES.md) are listed separately.
+The Windows files match [FRAME 0.5.1](https://yandleyick.com/movie-night/downloads/2026-12-26/Frame-source-0.5.1.zip), released December 26. The Mac files match movie night 1.1.0, unchanged since December 20. Both ZIPs contain identical copies of `Shared`. The checkout uses one copy alongside the two app folders. The [Mac source ZIP](https://yandleyick.com/movie-night/downloads/2026-12-26/movie-night-1.1.0-source.zip) also includes the qBittorrent packager’s source bundle and matching VLC and VLCKit snapshots. [Windows native dependency sources and build information](Frame/docs/DEPENDENCIES.md) are listed separately.
 
 ## Try the local tests
 

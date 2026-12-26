@@ -5,7 +5,7 @@ param(
     [string[]]$Files,
     [string]$Report,
     [string]$OutputDirectory,
-    [string]$Series = "FRAME 0.5.0 and movie night 1.1.0"
+    [string]$Series = "FRAME 0.5.1 and movie night 1.1.0"
 )
 $ErrorActionPreference = "Stop"
 if (!$IsWindows) { throw 'Run only on the Windows release machine.' }

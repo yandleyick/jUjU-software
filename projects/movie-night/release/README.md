@@ -1,14 +1,29 @@
-# December 20, 2026 release checks
+# December 26, 2026 release checks
 
-[Downloads](https://yandleyick.com/movie-night/#downloads) · [Browser file checker](https://frame-movie-night.jpodjuju.chatgpt.site/) · [Offline verification kit](https://yandleyick.com/movie-night/downloads/2026-12-20/FRAME-verification-2026-12-20.zip) · [Verifier source](../source/Verification/verify.mjs)
+[Downloads](https://yandleyick.com/movie-night/#downloads) · [Browser file checker](https://frame-movie-night.jpodjuju.chatgpt.site/) · [Offline verification kit](https://yandleyick.com/movie-night/downloads/2026-12-26/FRAME-verification-2026-12-26.zip) · [Verifier source](../source/Verification/verify.mjs)
 
-The [signed release list](release.json) covers the Windows installer, portable Windows app, Mac app and both source archives. The attached signatures verify file integrity against the project’s public key. A match does not establish a verified publisher or guarantee safety.
+## Windows publisher
 
-- **Windows** uses a self-signed certificate. You may see an unknown-publisher warning.
-- **Mac** uses an ad hoc signature. The app has no Apple notarization and native playback on macOS has yet to be tested. Gatekeeper may block it.
-- **Scans** are documented in the [application report](application-scan.txt) and [full verification record](verification-record.txt). The latter documents an initial Mac source archive size limit and the completed follow-up scans.
+**Julian McLendon** is the verified individual publisher for FRAME 0.5.1 from ^jUjU software. Microsoft Artifact Signing issued the certificates. Windows reported valid signatures and Microsoft timestamps on the installer, `Frame.exe`, `Frame.dll` and `Frame.Core.dll`. The portable ZIP carries a separate project signature.
 
-Leave system protections enabled. If a file fails a check or its origin is in doubt, keep it closed.
+Before launching the installer or extracted player, open **Properties → Digital Signatures → Julian McLendon → Details**. Check that Windows says the signature is OK. In PowerShell, from the folder containing the download, you can also run
+
+```powershell
+$s = Get-AuthenticodeSignature -LiteralPath ".\Frame-Setup-0.5.1.exe"
+$s.Status
+$s.SignerCertificate.Subject
+$s.TimeStamperCertificate.Subject
+```
+
+Look for `Valid`, the expected name and a Microsoft timestamp. Check the [verification record](verification-record.txt) for the exact certificate fingerprints. SmartScreen can still warn about a new file. Keep system protections enabled.
+
+## Download checks
+
+The [signed release list](release.json) covers both Windows packages, the Mac app and both source archives. [ClamAV reported zero detections](application-scan.txt) in all five downloads and in 516 files extracted from the Windows portable ZIP on December 26 UTC. A scan can miss threats. If a check fails or you are unsure about a file, keep it closed.
+
+**Mac** · movie night 1.1.0 has an ad hoc signature and has yet to be tested on macOS. Apple has not notarized it. Gatekeeper may block the app.
+
+For older downloads, use the [December 20 records](https://github.com/yandleyick/jUjU-software/tree/5f2c8c97ced09fc35798a70c2b89701bf0daf4db/projects/movie-night/release). FRAME 0.5.0 was self-signed.
 
 ## Verify a file
 
@@ -17,8 +32,8 @@ Leave system protections enabled. If a file fails a check or its origin is in do
 3. Review the verifier and compare the public key fingerprint through a separate trusted channel before relying on the result. With Node.js 20 or later, run the command for your file from the parent directory.
 
 ```sh
-node Verification/verify.mjs "Frame-Setup-0.5.0.exe"
-node Verification/verify.mjs "Frame-win-x64-0.5.0.zip"
+node Verification/verify.mjs "Frame-Setup-0.5.1.exe"
+node Verification/verify.mjs "Frame-win-x64-0.5.1.zip"
 node Verification/verify.mjs "movie night - Apple silicon.zip"
 node Verification/verify.mjs --reports
 ```
@@ -29,4 +44,4 @@ node Verification/verify.mjs --reports
 c829a113f1ce01434eb9f04a24f19e752292f76b47c5dc75934a0188c61bd58f
 ```
 
-The distribution ZIP for these checks is separate from the five signed downloads. Its SHA-256 is `00df554ffb05f8b297e9c171d3b4c4e260cf1c0e6569509e64a3ea16ca97179e`. Detailed OpenSSL and extracted-folder instructions are in `Verification/README.txt` inside the kit.
+The distribution ZIP for these checks is separate from the five signed downloads. Its SHA-256 is `424f9f2c711cc4bb7471181806a12b620cbda24573a0288724f7f8d2ff2eb0d1`. Detailed OpenSSL and extracted-folder instructions are in `Verification/README.txt` inside the kit.

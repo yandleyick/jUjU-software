@@ -1,4 +1,4 @@
-# FRAME 0.5.0 for Windows
+# FRAME 0.5.1 for Windows
 
 [^jUjU software](../../README.md) · [Project directory](../README.md) · [Open source under GPL-3.0-or-later](../movie-night/source/Frame/LICENSE)
 
@@ -8,13 +8,15 @@
 
 ## Windows 11 x64
 
-This is a self-signed preview. Windows may show an unknown publisher. Check the file before running it and leave security features on.
+**Windows publisher · Julian McLendon**
+
+I signed FRAME 0.5.1 using Microsoft Artifact Signing. Before you run the installer or the extracted `Frame.exe`, right-click it, choose **Properties → Digital Signatures**, select **Julian McLendon** and open **Details**. Windows should report that the signature is OK. Keep SmartScreen and antivirus protection on. A new download may still trigger a warning.
 
 | File | What it contains |
 | --- | --- |
-| [Installer](https://yandleyick.com/movie-night/downloads/2026-12-20/Frame-Setup-0.5.0.exe) | Per-user setup. It needs internet access for verified native component downloads. |
-| [Portable ZIP](https://yandleyick.com/movie-night/downloads/2026-12-20/Frame-win-x64-0.5.0.zip) | Extract the entire folder and open `Frame-win-x64\Frame.exe`. WebView2 is needed for the shared panel. |
-| [Source ZIP](https://yandleyick.com/movie-night/downloads/2026-12-20/Frame-source-0.5.0.zip) | The matching source, tests, installer instructions and dependency manifest. |
+| [Installer](https://yandleyick.com/movie-night/downloads/2026-12-26/Frame-Setup-0.5.1.exe) | Per-user setup. It needs internet access for verified native component downloads. |
+| [Portable ZIP](https://yandleyick.com/movie-night/downloads/2026-12-26/Frame-win-x64-0.5.1.zip) | Extract the entire folder and open `Frame-win-x64\Frame.exe`. WebView2 is needed for the shared panel. |
+| [Source ZIP](https://yandleyick.com/movie-night/downloads/2026-12-26/Frame-source-0.5.1.zip) | The matching source, tests, installer instructions and dependency manifest. |
 
 [Check a file in your browser](https://frame-movie-night.jpodjuju.chatgpt.site/) · [Signed checksums and reports](../movie-night/release/) · [Native dependencies and source links](../movie-night/source/Frame/docs/DEPENDENCIES.md)
 
@@ -34,4 +36,4 @@ Open a movie with Ctrl+O or import a video you have permission to save with Ctrl
 
 Start with [the source guide](../movie-night/source/README.md). The Windows project and its [build instructions](../movie-night/source/Frame/README.md) live beside the shared code and local relay tests so both players can be built from one checkout.
 
-The next release step is to sign with a publicly trusted Windows publisher identity.
+The [verification record](../movie-night/release/verification-record.txt) identifies the signing certificate for each Windows file. You can build FRAME locally without signing credentials.

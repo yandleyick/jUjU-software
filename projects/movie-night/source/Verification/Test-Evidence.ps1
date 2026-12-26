@@ -34,8 +34,34 @@ foreach($name in $names) {
 }
 $exe = @($manifest.files.name | Where-Object { $_ -like 'Frame-Setup-*.exe' })
 if ($exe.Count -ne 1) {throw 'Expected a single installer.'}
-& $DotNet $checks authenticode $pin "$app\Frame.exe" "$app\Frame.dll" "$app\Frame.Core.dll" (Join-Path $root $exe[0])
-if ($LASTEXITCODE) {throw 'Windows signature check failed.'}
+$public = $exe[0] -ceq 'Frame-Setup-0.5.1.exe'
+if (!$public -and $exe[0] -cne 'Frame-Setup-0.5.0.exe') { throw 'Use the matching verification tools for your release version.' }
+$approvedEku = '1.3.6.1.4.1.311.97.87268729.805695788.850448033.767920959'
+$approvedCN = 'Julian McLendon'
+$expectedPins = @{}
+if ($public) {
+    $record = Get-Content -LiteralPath (Join-Path $proof 'verification-record.txt') -Raw
+    if (!$record.Contains("Profile EKU  $approvedEku") -or !$record.Contains("Publisher  $approvedCN")) {throw 'The signed publisher record does not match this profile.'}
+}
+foreach ($file in @("$app\Frame.exe","$app\Frame.dll","$app\Frame.Core.dll",(Join-Path $root $exe[0]))) {
+    $certPin=$pin
+    $fileName=[System.IO.Path]::GetFileName($file)
+    if ($public) {
+        $trust=Get-AuthenticodeSignature -LiteralPath $file
+        if ($trust.Status -ne 'Valid' -or !$trust.SignerCertificate -or !$trust.TimeStamperCertificate -or $trust.SignatureType -ne 'Authenticode') { throw "Windows trust failed for $fileName." }
+        $cert=$trust.SignerCertificate
+        $eku=@($cert.EnhancedKeyUsageList|ForEach-Object ObjectId)
+        if($cert.GetNameInfo('SimpleName',$false) -cne $approvedCN -or
+           $eku -notcontains '1.3.6.1.5.5.7.3.3' -or $eku -notcontains '1.3.6.1.4.1.311.97.1.0' -or
+           $eku -notcontains $approvedEku) { throw "Unexpected Microsoft Artifact Signing identity for $fileName." }
+        $certPin=$cert.GetCertHashString([Security.Cryptography.HashAlgorithmName]::SHA256).ToLowerInvariant()
+        if (!$record.Contains("Certificate  $certPin  $fileName")) {throw "Certificate is absent from the signed verification record for $fileName."}
+    }
+    $expectedPins[$fileName]=$certPin
+    & $DotNet $checks authenticode $certPin $file
+    if ($LASTEXITCODE) {throw "Windows signature check failed for $fileName."}
+}
+$pin=$expectedPins['Frame.exe']
 # Alter disposable copies only. No launch, installer execution or trust changes.
 $tmp = [IO.Directory]::CreateDirectory((Join-Path ([IO.Path]::GetTempPath()) ("FrameRecords-"+[guid]::NewGuid().ToString('N')))).FullName
 try {
@@ -76,5 +102,12 @@ try {
         Remove-Item -LiteralPath $actual -Recurse -Force
     }
 }
+# Confirm the untouched control after the last expected rejection.
+& $DotNet $checks authenticode $pin "$app\Frame.exe" | Out-Null
+if ($LASTEXITCODE) {throw 'Untouched executable control failed.'}
 Write-Output "All $($names.Count) detached timestamps and four embedded timestamps verified."
-Write-Output 'Release signatures and content match. Public publisher identity remains unverified.'
+if ($public) {
+    Write-Output 'Release integrity, Microsoft Artifact Signing profile, Windows publisher trust and timestamps verified. Mac notarization is separate.'
+} else {
+    Write-Output 'Legacy release signatures and content match. The original Windows publisher is self-signed.'
+}

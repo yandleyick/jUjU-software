@@ -1,4 +1,4 @@
-# Dependency sources for Frame 0.5.0
+# Dependency sources for Frame 0.5.1
 
 The installer contains Frame, its source ZIP, the .NET runtime, WebView2 SDK assemblies, and Microsoft's signed WebView2 bootstrapper. During setup, it retrieves the three original upstream archives listed below. It verifies each archive and the extracted executables before copying the player and download engine into Frame. The temporary decoder and archives are discarded. Building and running the development app uses the same pinned downloads.
 

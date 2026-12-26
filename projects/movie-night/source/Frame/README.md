@@ -1,4 +1,4 @@
-# Frame 0.5.0 for Windows
+# Frame 0.5.1 for Windows
 
 Frame plays local movies and imported YouTube videos. Friends on Windows and Mac can watch in an invitation-only room. Each person plays their own copy. The host controls play, pause and seeking. Everyone chooses their own audio, subtitles, volume and fullscreen mode.
 
@@ -6,19 +6,19 @@ Frame plays local movies and imported YouTube videos. Friends on Windows and Mac
 
 Windows 11 x64 is required. Quit any earlier copy from the notification area before updating.
 
-- **Frame-Setup-0.5.0.exe** installs for your Windows account and adds Frame to the Start menu. Setup verifies the downloads for its native components and installs the Microsoft Edge WebView2 Runtime if missing. Keep an internet connection during setup.
-- **Frame-win-x64-0.5.0.zip** contains the player, download engine and .NET runtime. Extract the entire ZIP and open **Frame.exe** inside **Frame-win-x64**. Local playback works offline. The Watch together panel, YouTube and catalog require [Microsoft Edge WebView2](https://developer.microsoft.com/microsoft-edge/webview2/).
-- **Frame-source-0.5.0.zip** contains the matching editable source. Both Windows distributions include that ZIP under **source**. Compare a download's SHA-256 against the release manifest from a trusted source before opening it.
+- **Frame-Setup-0.5.1.exe** installs for your Windows account and adds Frame to the Start menu. Setup verifies the downloads for its native components and installs the Microsoft Edge WebView2 Runtime if missing. Keep an internet connection during setup.
+- **Frame-win-x64-0.5.1.zip** contains the player, download engine and .NET runtime. Extract the entire ZIP and open **Frame.exe** inside **Frame-win-x64**. Local playback works offline. The Watch together panel, YouTube and catalog require [Microsoft Edge WebView2](https://developer.microsoft.com/microsoft-edge/webview2/).
+- **Frame-source-0.5.1.zip** contains the matching editable source. Both Windows distributions include that ZIP under **source**. Compare a download's SHA-256 against the release manifest from a trusted source before opening it.
 
 ```powershell
-Get-FileHash -Algorithm SHA256 -LiteralPath .\Frame-Setup-0.5.0.exe
+Get-FileHash -Algorithm SHA256 -LiteralPath .\Frame-Setup-0.5.1.exe
 ```
 
 ## Check the download
 
 Open [the FRAME file checker](https://frame-movie-night.jpodjuju.chatgpt.site/) before opening an installer or extracting a ZIP. The checker runs in the browser and compares the file to a signed release list. A match confirms the exact bytes for this build. It cannot guarantee safety.
 
-The 0.5.0 test release uses a self-signed Windows certificate and a separate release key. Windows can show an unrecognized publisher. A timestamp records when a file was signed. It does not establish the publisher's identity. Do not install a new root certificate or turn off security checks.
+For the publisher's 0.5.1 release, check **Properties → Digital Signatures → Details** on the installer or on **Frame.exe** in a fresh portable extraction. Check for a valid timestamped signature from the individual publisher listed on the [download page](https://yandleyick.com/movie-night/#windows). Locally compiled copies use your own build settings. Leave Windows security and root certificate settings enabled. A signature verifies a publisher and file integrity. It cannot guarantee safety.
 
 ## Start a movie night
 
@@ -61,6 +61,8 @@ Use PowerShell 7.4 or later, the .NET 10.0.404 x64 SDK and Inno Setup 6.7.4 on W
 Pass the actual compiler path for a per-user installation. Options include `-Dotnet` for a private SDK, `-Cache` for downloaded components and intermediates, `-OutputDirectory` for the release location and `-PublishOnly` to skip Inno Setup. The defaults are **.build-cache** and **dist**. The build makes a clean source snapshot, restores NuGet dependencies, compiles a self-contained app from the snapshot, verifies native components, creates the portable ZIP and writes **Frame-SHA256.txt**.
 
 Signing is optional for source builds. To sign the three FRAME binaries, Setup and its uninstaller, pass `-SignTool` with a Windows SDK SignTool path and `-SigningThumbprint` with the thumbprint of a code-signing certificate in the current user's personal store. Test certificates require `-AllowSelfSigned`. The build requests RFC 3161 timestamps. Keep private keys outside this directory and never distribute them.
+
+For a Microsoft Artifact Signing Public Trust build, use a new empty output directory and pass `-UsePublicSigning` with `-PublisherKit` and `-PublisherProfile`. The kit holds the pinned Microsoft signing client, its runtime and the original package. Keep your profile configuration outside the source tree. The normal browser sign-in can be replaced by an already authenticated Azure CLI using the explicit `AzureCli` credential setting in the private profile. The build checks the publisher, certificate usage, timestamp and Windows trust before creating release files. The source ZIP contains no publisher credentials.
 
 For development, download the pinned engines and run a local profile with catalog access disabled.
 

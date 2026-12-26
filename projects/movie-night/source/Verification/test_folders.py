@@ -35,14 +35,18 @@ def mutate(path):
 
 def test(folder, tmp):
     checks = folder / "Verification"
+    manifest = json.loads((checks / "release.json").read_text(encoding="utf8"))
+    win_zip, = [f["name"] for f in manifest["files"] if f["name"].startswith("Frame-win-x64-") and f["name"].endswith(".zip")]
+    if win_zip not in ("Frame-win-x64-0.5.0.zip", "Frame-win-x64-0.5.1.zip"):
+        raise ValueError("Unexpected Windows release.")
     if (checks / "verify.mjs").read_bytes() != Path(__file__).with_name("verify.mjs").read_bytes():
         raise ValueError("Unexpected verifier.")
-    run(checks, "source downloads", folder / "Frame-win-x64-0.5.0.zip", folder / "movie night - Apple silicon.zip")
+    run(checks, "source downloads", folder / win_zip, folder / "movie night - Apple silicon.zip")
     for path in checks.iterdir():
         if path.is_file():
             shutil.copyfile(path, tmp / path.name)
     win = tmp / "Frame-win-x64"
-    with zipfile.ZipFile(folder / "Frame-win-x64-0.5.0.zip") as z:
+    with zipfile.ZipFile(folder / win_zip) as z:
         z.extractall(tmp)
     run(tmp, "fresh Windows extraction", "--folder", win)
     item = win / "Frame.Core.dll"

@@ -4,7 +4,7 @@
     <UseWPF>true</UseWPF><UseWindowsForms>true</UseWindowsForms>
     <ImplicitUsings>enable</ImplicitUsings><Nullable>enable</Nullable>
     <AssemblyName>Frame</AssemblyName><RootNamespace>Frame.App</RootNamespace>
-    <Version>0.5.0</Version><ApplicationManifest>app.manifest</ApplicationManifest>
+    <Version>0.5.1</Version><ApplicationManifest>app.manifest</ApplicationManifest>
     <!-- Release snapshots carry Shared/ inside Frame-source. In a checkout it is a sibling. -->
     <FrameSharedRoot Condition="Exists('$(MSBuildThisFileDirectory)../../Shared/Watch/WatchHub.cs')">$(MSBuildThisFileDirectory)../../Shared</FrameSharedRoot>
     <FrameSharedRoot Condition="'$(FrameSharedRoot)' == ''">$(MSBuildThisFileDirectory)../../../Shared</FrameSharedRoot>
