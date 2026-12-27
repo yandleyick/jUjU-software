@@ -25,7 +25,7 @@ My model uses five consecutive frames to restore the center frame at twice the w
 | Live project | What to try |
 | --- | --- |
 | **[OW-Synth V4](https://yandleyick.com/OWSynthNetv4?via=github-software)** | Choose **Compare cuts** to switch between 1080p and 4K60 while the song plays. [Model & code](projects/ow-v4/README.md) |
-| **[Creator Toolkit](https://yandleyick.com/creator-toolkit/?via=github-software)** | Build a command or browse 88 editing tools and resources. [Tools](projects/toolkit/README.md) · [Code](https://github.com/yandleyick/candlestick-creator-toolkit) |
+| **[Creator Toolkit](https://yandleyick.com/creator-toolkit/?via=github-software)** | Browse 120 tools and resources, including 40 portable Windows packages. [Tools](projects/toolkit/README.md) · [Code](https://github.com/yandleyick/candlestick-creator-toolkit) |
 | **[FRAME & movie night](https://yandleyick.com/movie-night/?via=github-software)** | All-in-one torrent client and video player with invite-only watch rooms. [Downloads](https://yandleyick.com/movie-night/?via=github-software#downloads) · [Screenshots](https://yandleyick.com/movie-night/?via=github-software#screens) · [Sync demo](https://yandleyick.com/movie-night/?via=github-software#demo) · [Windows](projects/frame/README.md) · [Mac](projects/movie-night/README.md) |
 | **[AIM GOD](https://yandleyick.com/aimgod/?via=github-software)** | Watch the trailer, compare 43 fighters and try a crosshair. [Playtest notes](projects/aimgod/README.md) |
 | **[Mahasamadhi](https://yandleyick.com/mahasamadhi/?via=github-software)** | Explore four scenes in 3D, [watch the film](https://yandleyick.com/mahasamadhi/watch/?via=github-software) or [view stills](https://yandleyick.com/?via=github-software#stills). [Art notes](projects/mahasamadhi/README.md) |
@@ -46,7 +46,7 @@ To make a montage, I start with [clipping agents](projects/automatic-clipping-ag
 
 ## candlestick Creator Toolkit
 
-I’ve built many tools and workflows. Seven of them are published in the candlestick Creator Toolkit. I also curated a catalog of 88 third-party tools and resources, with links to the people and projects behind them. [Toolkit on GitHub](https://github.com/yandleyick/candlestick-creator-toolkit) · [Windows setup](https://github.com/yandleyick/candlestick-creator-toolkit/blob/main/docs/SETUP.md)
+I’ve built many tools and workflows. Seven of them are published in the candlestick Creator Toolkit. I also curated a list of 120 third-party tools and resources. The Windows installer sets up 40 portable packages and checks each download. [Toolkit on GitHub](https://github.com/yandleyick/candlestick-creator-toolkit) · [Windows setup](https://github.com/yandleyick/candlestick-creator-toolkit/blob/main/docs/SETUP.md)
 
 | What I made | How I use it |
 | --- | --- |

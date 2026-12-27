@@ -1,12 +1,12 @@
 # candlestick Creator Toolkit
 
-[^jUjU software](../../README.md) · [Project directory](../README.md) · **Live guide · public source**
+[^jUjU software](../../README.md) · [Project directory](../README.md) · **Tool list · public source**
 
 I keep the tools I use to edit, clean up and review footage in one Windows toolkit. The updater checks downloaded packages before switching versions.
 
-The toolkit includes a package catalog and checksums. Third-party programs and models belong to their respective developers.
+The installer downloads 40 portable Windows packages (2.13 GB), including HandBrake, MKVToolNix, Video Compare, ImageGlass, ScreenToGif, Gifski and Oxipng. [Versions and checksums](https://github.com/yandleyick/candlestick-creator-toolkit/blob/main/catalog/fmhy-package-lock.json) Third-party programs and models belong to their respective developers.
 
-**[Open the Creator Toolkit](https://yandleyick.com/creator-toolkit/?via=github-software)** · [Browse 88 tools and resources](https://yandleyick.com/creator-toolkit/?via=github-software#tools) · [Toolkit source](https://github.com/yandleyick/candlestick-creator-toolkit)
+**[Browse 120 tools and resources](https://yandleyick.com/creator-toolkit/?via=github-software)** · [Windows installer ZIP](https://github.com/yandleyick/candlestick-creator-toolkit/archive/refs/heads/main.zip) · [Toolkit source](https://github.com/yandleyick/candlestick-creator-toolkit)
 
 The site has seven task guides. Try [trimming a clip](https://yandleyick.com/creator-toolkit/?via=github-software#trim) or [making a contact sheet](https://yandleyick.com/creator-toolkit/?via=github-software#sheet). Set the input filename and options in the guide, then copy the command to run on your PC.
 

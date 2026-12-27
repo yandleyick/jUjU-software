@@ -16,7 +16,7 @@ The [homepage](https://yandleyick.com/?via=github-software) introduces Julian Mc
 | **[OW-Synth V4](https://yandleyick.com/OWSynthNetv4?via=github-software)** | Choose **Compare cuts** to switch between 1080p and 4K60 while the song plays. [Model & code](../ow-v4/README.md) · [V3](../owsynthnet/README.md) |
 | **[Minority Report](https://yandleyick.com/minority-report/?via=github-software)** | Hear a fictional case, change the evidence and read the dissent. [Scoring rules](../minority-report/README.md) |
 | **[DIDsluts · 18+](https://yandleyick.com/DIDsluts?via=github-software)** | Read four fictional stories or choose replies in a simulated date. [Story gallery](../didsluts/README.md) |
-| **[Creator Toolkit](https://yandleyick.com/creator-toolkit/?via=github-software)** | Build a command or browse 88 editing tools and resources. [Tools](../toolkit/README.md) · [Code](https://github.com/yandleyick/candlestick-creator-toolkit) |
+| **[Creator Toolkit](https://yandleyick.com/creator-toolkit/?via=github-software)** | Browse 120 tools and resources, including 40 portable Windows packages. [Tools](../toolkit/README.md) · [Code](https://github.com/yandleyick/candlestick-creator-toolkit) |
 | **[Freestyle Vault](https://yandleyick.com/freestyle-vault/?via=github-software)** | Browse by year or tone and jump from a clip to the full take. [Listening guide](../vault/README.md) |
 | **[Yandleyick Wiki](https://yandleyick.com/wiki/Main_Page?via=github-software)** | Open the [Overwatch iceberg](https://yandleyick.com/wiki/Overwatch_iceberg?via=github-software) and follow a reference to its sources. [Archive guide](../wiki/README.md) |
 
