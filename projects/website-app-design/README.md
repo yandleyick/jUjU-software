@@ -11,7 +11,7 @@ I design these interfaces around the moment someone wants to get back to. That m
 | [Mahasamadhi](https://yandleyick.com/mahasamadhi/?via=github-software) | An interactive 3D film about Gandalf’s death and return. Take control of the camera, [watch the film](https://yandleyick.com/mahasamadhi/watch/?via=github-software) or [browse the stills](https://yandleyick.com/mahasamadhi/?via=github-software#stills). |
 | [AIM GOD](https://yandleyick.com/aimgod/?via=github-software) | A [fighter and arena browser](https://yandleyick.com/aimgod/?via=github-software#features), a crosshair preview and a guide to the public Windows alpha. |
 | [Harmony](https://yandleyick.com/harmony/?via=github-software) | A chat and voice app with five voice rooms, 1080p screen sharing and a [desktop performance comparison](https://yandleyick.com/harmony/?via=github-software#benchmarks). |
-| [FRAME & movie night](https://yandleyick.com/movie-night/?via=github-software) | A [two-player demo](https://yandleyick.com/movie-night/?via=github-software#demo) that shows how the released desktop players share a clock. |
+| [FRAME & movie night](https://yandleyick.com/movie-night/?via=github-software) | A guide to FRAME’s RuTracker integration, torrent downloads and built-in player. [See the downloads and library](https://yandleyick.com/movie-night/?via=github-software#screens). |
 | [OW-Synth V4](https://yandleyick.com/OWSynthNetv4?via=github-software) | A comparison player that keeps the audio running while you switch between two versions of a shot. |
 | [Creator Toolkit](https://yandleyick.com/creator-toolkit/?via=github-software) | A searchable directory and [customizable commands](https://yandleyick.com/creator-toolkit/?via=github-software#trim) for common editing tasks. |
 | [Freestyle Vault](https://yandleyick.com/freestyle-vault/?via=github-software) | A five-round listening minigame with a personal scorecard, panel scores and public voting. |
@@ -32,8 +32,8 @@ The [Aim Theory tour](../aim/README.md) is offline for maintenance.
 
 - **[AIM GOD](https://yandleyick.com/aimgod/?via=github-software)** lets two players duel online or warm up against a bot.
 - **[Harmony](https://yandleyick.com/harmony/?via=github-software)** brings chat, calls and screen sharing together in one Windows app.
-- **[FRAME](https://yandleyick.com/movie-night/?via=github-software)** puts a poster wall, queue and video player in one Windows app.
+- **[FRAME](https://yandleyick.com/movie-night/?via=github-software)** is an all-in-one torrent player for Windows. Sign in to RuTracker, track downloads and play finished videos from your library.
 - **[movie night](https://yandleyick.com/movie-night/?via=github-software#mac)** takes a Mac user from a poster to native playback in the same window.
 - **[GAMEDAY](../gameday/README.md)** pairs a sports viewer with a recording timeline on Windows and Mac.
 
-[Try the sync demo and download both players](https://yandleyick.com/movie-night/?via=github-software) or [read the source](../movie-night/source/README.md). The players share a friends list and room clock. I keep live service configuration and private keys out of this repository.
+[Download both players](https://yandleyick.com/movie-night/?via=github-software#downloads) or [read the source](../movie-night/source/README.md). Both players also support [synchronized watch rooms](https://yandleyick.com/movie-night/?via=github-software#demo). I keep live service configuration and private keys out of this repository.

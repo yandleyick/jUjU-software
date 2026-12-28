@@ -1,10 +1,12 @@
 # Build FRAME and movie night
 
-Both desktop apps share a friends list, invitation protocol and playback clock. This folder keeps the two platform projects together so a change to room behavior can be tested on both sides.
+[FRAME](https://yandleyick.com/movie-night/?via=github-software) is an all-in-one torrent player with RuTracker integration. On Windows, the [RuTracker provider](Frame/src/Frame.Core/RuTrackerProvider.cs) finds matching releases. The [download coordinator](Frame/src/Frame.Core/DownloadCoordinator.cs) manages transfers through [qBittorrent](Frame/src/Frame.Core/QBitDownloadEngine.cs) and adds finished videos to the library.
+
+[movie night](https://yandleyick.com/movie-night/?via=github-software#mac) is the Mac companion. Both apps also share a friends list, invitation protocol and playback clock for optional watch rooms.
 
 | Directory | Purpose |
 | --- | --- |
-| [Frame](Frame/README.md) | Windows 11 x64 player, WPF UI, native dependency pins, installer recipe and tests |
+| [Frame](Frame/README.md) | Windows 11 x64 torrent player, RuTracker integration, WPF interface, native dependency pins, installer and tests |
 | [MovieNight](MovieNight/README.md) | Apple silicon Mac player, AppKit host, playback framework integration, .NET service and packaging |
 | [Shared](Shared/) | Clock corrections, media matching, profile storage, optional [YouTube tools](Shared/YouTubeTools/README.md) and the shared Friends panel |
 | [Relay](Relay/README.md) | Room service, empty database schema, in-memory test host and mocked Discord tests |

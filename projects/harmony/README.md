@@ -18,4 +18,4 @@ The Windows app can switch between Main and a server you host. The [server 1.2.0
 
 I measured voice calls and 1080p screen sharing on one Windows 11 PC. Harmony used less private RAM in both tests. Discord used less CPU during screen sharing. The calls ran separately. Harmony used generated audio and a local viewer, while Discord used a live call and a remote viewer.
 
-[Compare the results](https://yandleyick.com/harmony/?via=github-software#benchmarks) · [Read the test setup](https://yandleyick.com/harmony/?via=github-software#active-method) · [Watch together in FRAME](https://yandleyick.com/movie-night/?via=github-software)
+[Compare the results](https://yandleyick.com/harmony/?via=github-software#benchmarks) · [Read the test setup](https://yandleyick.com/harmony/?via=github-software#active-method) · [FRAME torrent player](https://yandleyick.com/movie-night/?via=github-software)

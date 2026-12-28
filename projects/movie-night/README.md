@@ -2,9 +2,9 @@
 
 [^jUjU software](../../README.md) · [Project directory](../README.md) · [Source code](source/) · [GPL-3.0-or-later](source/LICENSE)
 
-**[Download for Windows and Mac](https://yandleyick.com/movie-night/?via=github-software#downloads)** · [Try the sync demo](https://yandleyick.com/movie-night/?via=github-software#demo) · [Check a downloaded file](https://frame-movie-night.jpodjuju.chatgpt.site/)
+**[FRAME](https://yandleyick.com/movie-night/?via=github-software) is an all-in-one torrent player with RuTracker integration.** Search the catalog, manage qBittorrent downloads and play completed videos from your library in one Windows app. [movie night](https://yandleyick.com/movie-night/?via=github-software#mac) brings the same workflow to Mac.
 
-**An all-in-one torrent client and video player for Windows and Mac.** I built FRAME and movie night so friends on different computers can watch together. Download to your library, press play and invite a friend. When the host pauses for a break, both screens stop at the same moment.
+**[Download for Windows and Mac](https://yandleyick.com/movie-night/?via=github-software#downloads)** · [From torrent to playback](#from-torrent-to-playback) · [Check a downloaded file](https://frame-movie-night.jpodjuju.chatgpt.site/)
 
 [![FRAME for Windows playing the official Midsommar trailer, with Watch together and subtitle controls](https://yandleyick.com/movie-night/frame-player.jpg)](https://yandleyick.com/movie-night/?via=github-software)
 
@@ -12,7 +12,7 @@
 
 ## Windows release and Mac preview · December 26, 2026
 
-Both players are open source. Rooms stay invite-only.
+Both players are open source. The catalog requires a RuTracker account. Local playback works without one.
 
 | Player | Platform | Download | Matching source |
 | --- | --- | --- | --- |
@@ -23,7 +23,9 @@ Both players are open source. Rooms stay invite-only.
 
 ## From torrent to playback
 
-Both apps use qBittorrent. Sign in to the built-in RuTracker catalog to start a transfer, or open a local video without an account. Completed downloads appear in your library. BitTorrent can share pieces of your download and expose your IP address to peers independently of the private watch room. Only download and share material you have permission to use.
+Sign in to RuTracker inside the app and choose a title. Track progress while qBittorrent downloads the video. When it finishes, play it from the transfer list or find it later in your library.
+
+BitTorrent can share pieces of your download and expose your IP address to peers independently of the private watch room. Only download and share material you have permission to use.
 
 | movie night · Transfers | movie night · Library |
 | --- | --- |
@@ -33,6 +35,8 @@ Both apps use qBittorrent. Sign in to the built-in RuTracker catalog to start a 
 The Mac screenshots show the bundled interface in a browser preview with sample data. [Screenshots and film credits](https://yandleyick.com/movie-night/?via=github-software#screens) include A24’s *Midsommar* poster and the Blender open movie artwork.
 
 ## Watch together
+
+FRAME and movie night also offer invite-only watch rooms. [Try the sync demo](https://yandleyick.com/movie-night/?via=github-software#demo) to see how the host controls playback on both screens.
 
 1. Add a friend by sharing a link directly or through Discord. Link your own devices to use one friends list in both apps.
 2. Open a movie, start a room and invite the friends you want to join. A friend link alone never grants room access.

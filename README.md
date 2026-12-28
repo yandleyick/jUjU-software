@@ -16,9 +16,9 @@ I’m [Julian McLendon](https://yandleyick.com/portfolio/?via=github-software#ab
 | --- | --- | --- |
 | **[AIM GOD](https://yandleyick.com/aimgod/?via=github-software)** · Free alpha | Pick from 43 fighters and 26 arenas. Practice against a bot or duel online. First to 20 eliminations wins. | [First duel](projects/aimgod/README.md) |
 | **[Harmony](https://yandleyick.com/harmony/?via=github-software)** · 0.3 Beta | Chat, make voice calls and share your screen at 1080p. Join Harmony Main or [host your own server](https://yandleyick.com/harmony/?via=github-software#server-downloads). | [Setup](projects/harmony/README.md) · [Source](https://github.com/yandleyick/harmony) |
-| **[FRAME](https://yandleyick.com/movie-night/?via=github-software)** · 0.5.1 | Play local videos, manage torrents and watch in sync with friends on Windows 11. [Try the sync demo](https://yandleyick.com/movie-night/?via=github-software#demo). | [Guide](projects/frame/README.md) · [Source](projects/movie-night/source/) |
+| **[FRAME](https://yandleyick.com/movie-night/?via=github-software)** · 0.5.1 | An all-in-one torrent player with RuTracker integration. Search the catalog, download with qBittorrent and play finished videos in FRAME. | [Guide](projects/frame/README.md) · [Source](projects/movie-night/source/) |
 
-[movie night for Mac](https://yandleyick.com/movie-night/?via=github-software#mac) shares a room clock with FRAME. The [Mac guide](projects/movie-night/README.md) covers the Apple silicon preview and its testing status.
+FRAME’s catalog uses your RuTracker sign-in. Local files play without an account. You can also [watch in sync](https://yandleyick.com/movie-night/?via=github-software#demo) with friends using FRAME or [movie night for Mac](https://yandleyick.com/movie-night/?via=github-software#mac). [Mac preview notes](projects/movie-night/README.md)
 
 ## Interactive projects
 
