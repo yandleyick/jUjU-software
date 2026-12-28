@@ -1,14 +1,20 @@
-# AIM GOD
+# [AIM GOD](https://yandleyick.com/aimgod/?via=github-software)
 
-[^jUjU software](../../README.md) · [Project directory](../README.md) · **Public preview · private Windows playtest**
+[^jUjU software](../../README.md) · [Project directory](../README.md) · **Free Windows alpha · 2026.12.28.2**
 
 If I click on a player just as they change direction, does the shot land where I saw it land? I built AIM GOD around that question.
 
-**[Watch the gameplay trailer](https://yandleyick.com/aimgod/?via=github-software)** · [Explore the roster and arenas](https://yandleyick.com/aimgod/?via=github-software#features) · [Read the campaign concept](https://yandleyick.com/aimgod/?via=github-software#campaign)
+**[Download AIM GOD for Windows x64](https://yandleyick.com/aimgod/?via=github-software)** · [Fighters and arenas](https://yandleyick.com/aimgod/?via=github-software#features) · [Signature and checksum](https://yandleyick.com/aimgod/?via=github-software#download-checks) · [Campaign concept](https://yandleyick.com/aimgod/?via=github-software#campaign)
 
-The first player to 20 eliminations wins. On the website, pick a fighter to compare weapons, eye height and jump height. Switch to one of nine arenas or try a crosshair against a game frame. The trailer contains flashing lights and fast motion.
+The public alpha is out. Choose from **43 fighters and 26 arenas**. Practice against a bot or play a one-on-one duel online. The first player to 20 eliminations wins. The game and trailer contain flashing lights and fast motion.
 
-**AIM GOD 2026.12.20.1** brings the full 43-fighter roster and menus together with the movement and projectile effects from the earlier playtest. The Unreal Engine project still uses the name **Badlands Duel**.
+## Your first duel
+
+1. Extract the whole ZIP. Keep the **Engine** and **AimGod** folders beside **AIM GOD.exe**. The ZIP includes the Unreal Engine 5.8 files you need.
+2. Open **AIM GOD.exe**, press a key at the title screen and press **Enter** to practice. Press **Tab** to choose your fighter.
+3. Press **F3** for Match Setup. Check the ping and open seats for Atlanta or Los Angeles, then choose **Play** or **Spectate**. Each room has space for two fighters and four spectators.
+
+[First duel guide](https://yandleyick.com/aimgod/?via=github-software#playtest) · [Gameplay trailer](https://yandleyick.com/aimgod/?via=github-software)
 
 ## Inside a duel
 
@@ -16,14 +22,12 @@ The first player to 20 eliminations wins. On the website, pick a fighter to comp
 - **Aiming.** The world and the first-person weapon have separate field-of-view controls. I can shrink the weapon on screen without changing how far away the target looks.
 - **Hit registration.** The collision viewer has 100 views of standing and crouched hitboxes. The [network tests](../badlands-network/README.md) compare the target on the shooter's screen with the position the server checked.
 
-## Windows playtest
+## Earlier playtest results
 
-I use this build for solo practice and private duels. Both players need the same version. I kept the Windows build and Unreal source private and left the public servers on their previous version.
+The Unreal Engine project uses the name **Badlands Duel**. I keep the Unreal source private.
 
-The final Unreal run passed **209 of 209 checks**. Five passed with HTTP warnings. The tests included jump arcs at 30 and 120 simulation steps per second and shots against the rendered fighter models.
+The Unreal test run for build 2026.12.20.1 passed **209 of 209 checks**. Five passed with HTTP warnings. The tests included jump arcs at 30 and 120 simulation steps per second and shots against the rendered fighter models.
 
 In a separate two-client test, a fighter crossed the firing line. The server checked the same shot against the fighter’s earlier and current positions. Only the earlier position registered a hit.
-
-The next test is to repeat the same change of direction at several network delays and compare both players’ views with the server’s result.
 
 [Godot prototype](../badlands-godot/README.md) · [Roblox prototype](../badlands-roblox/README.md) · [Single-player aim trainer](../story-fps/README.md)

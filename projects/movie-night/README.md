@@ -1,4 +1,4 @@
-# FRAME & movie night
+# [FRAME & movie night](https://yandleyick.com/movie-night/?via=github-software)
 
 [^jUjU software](../../README.md) · [Project directory](../README.md) · [Source code](source/) · [GPL-3.0-or-later](source/LICENSE)
 
@@ -10,7 +10,7 @@
 
 *FRAME playing the official [Midsommar trailer from A24](https://a24films.com/films/midsommar). The film isn’t included.*
 
-## December 26, 2026 preview
+## Windows release and Mac preview · December 26, 2026
 
 Both players are open source. Rooms stay invite-only.
 

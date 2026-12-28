@@ -1,14 +1,22 @@
-# Freestyle Vault
+# [Freestyle Vault](https://yandleyick.com/freestyle-vault/?via=github-software)
 
-[^jUjU software](../../README.md) · [Project directory](../README.md) · **Live listening room · offline edition**
+[^jUjU software](../../README.md) · [Project directory](../README.md) · **Five on Five · Browser minigame**
 
-I built the Vault so I could hear what came before a line. A short excerpt can point into a longer recording, right where the passage starts.
+**[Play Five on Five](https://yandleyick.com/freestyle-vault/?via=github-software)** · candlestick vs. Juice WRLD
 
-**[Play the Vault](https://yandleyick.com/freestyle-vault/?via=github-software)** · [Filter by tone](https://yandleyick.com/freestyle-vault/?via=github-software#tonePanel) · [Browse by title or year](https://yandleyick.com/freestyle-vault/?via=github-software#browse)
+I built the Vault so I could hear what came before a line. Now it opens with a five-round listening minigame. You’re the judge.
 
-## Julian + Tale
+## How to play
 
-Start with *Expansive*, jump into the 42 picks from *Discord Friends 2* or play **The 29**. Search for the exact title of an older clip to land on that moment in a longer performance. Pick **Ballad** or **Anthem** to narrow the list, or **Mixed Features** for cuts that move between them.
+1. Start both recordings in a round. Listen back to any part you want to compare.
+2. Vote for **candlestick**, **Juice WRLD** or **Draw**. Your vote reveals the panel’s scores and the global vote for that matchup.
+3. Score all five rounds to unlock the Vault. See how often you agreed with the panel, then open the collection.
+
+You can unlock the Vault with any combination of picks. The panel uses three AI graders. Listener votes count toward the public totals and leave the panel’s scores unchanged. Enable JavaScript and cookies so the game can save your progress.
+
+## After you unlock the Vault
+
+Start with *Expansive*, jump into the picks from *Discord Friends 2* or play **The 29**. Search for the exact title of an older clip to land on that moment in a longer performance. Pick **Ballad** or **Anthem** to narrow the list, or **Mixed Features** for cuts that move between them.
 
 ## Inside the collection
 
@@ -16,6 +24,6 @@ Start with *Expansive*, jump into the 42 picks from *Discord Friends 2* or play 
 - **Full beats** links highlights to their longer recordings. I can hear the handoff, restart or beat change around a pick.
 - **The 29** collects 29 full performances from 15 sessions. The listening notes mark moments within a take.
 
-The listening room serves the public collection. I keep the offline player, original sessions and working files separately.
+I keep the offline player, original sessions and working files separately.
 
 [Freestyle editor](../freestyle-editor/README.md) · [Rate Freestyle](../rate-freestyle/README.md) · [50 v 50 comparison player](../fifty/README.md)

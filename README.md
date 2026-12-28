@@ -1,39 +1,58 @@
 # ^jUjU software
 
-I’m [Julian McLendon](https://yandleyick.com/?via=github-software), known as candlestick in Overwatch and yandleyick on GitHub. I founded ^jUjU software on November 16, 2026. I build games, cut montages and write the tools I use to find a few seconds of footage in hundreds of hours of recordings.
+I’m [Julian McLendon](https://yandleyick.com/portfolio/?via=github-software#about), known as candlestick in Overwatch and yandleyick on GitHub. I founded ^jUjU software on November 16, 2026. I build games, cut montages and write the tools I use to find a few seconds of footage in hundreds of hours of recordings.
 
-## OW-Synth V4 · Overwatch video restoration
+**[All 48 project guides](projects/README.md)** · [Portfolio](https://yandleyick.com/portfolio/?via=github-software) · [Guide to yandleyick.com](projects/site/README.md) · [Editing and review](#editing-and-review) · [Archive history](#archive-provenance-and-ownership)
 
-My model uses five consecutive frames to restore the center frame at twice the width and height. [Switch between the original PHEROMONES and my 4K60 restoration](https://yandleyick.com/OWSynthNetv4?via=github-software). The comparison upload calls it OWSynthNet v4.
+<p align="center">
+  <a href="https://yandleyick.com/mahasamadhi/?via=github-software"><img src="projects/site/images/mahasamadhi.webp" alt="Mahasamadhi · The Balrog at the bridge of Khazad-dûm" width="34%"></a>
+  <a href="https://yandleyick.com/aimgod/?via=github-software"><img src="projects/site/images/aim-god.webp" alt="AIM GOD · A duel with twin pistols" width="30%"></a>
+  <a href="https://yandleyick.com/movie-night/?via=github-software"><img src="projects/site/images/movie-night.webp" alt="FRAME &amp; movie night · A lighthouse at dusk" width="30%"></a>
+</p>
+
+## Released on Windows
+
+| Project | What you can do | On GitHub |
+| --- | --- | --- |
+| **[AIM GOD](https://yandleyick.com/aimgod/?via=github-software)** | Play the free Windows alpha. Choose from 43 fighters and 26 arenas, practice against a bot or join a duel in Atlanta or Los Angeles. First to 20 eliminations wins. | [Getting started](projects/aimgod/README.md) |
+| **[Harmony](https://yandleyick.com/harmony/?via=github-software)** | Use Harmony 0.3 Beta for chat, voice calls and 1080p screen sharing. Join Harmony Main or [host your own server](https://yandleyick.com/harmony/?via=github-software#server-downloads). | [App guide](projects/harmony/README.md) · [Source](https://github.com/yandleyick/harmony) |
+| **[FRAME](https://yandleyick.com/movie-night/?via=github-software)** | Download FRAME 0.5.1 for Windows 11. Play local videos, manage torrents and watch in sync with friends in an invite-only room. [Try the sync demo](https://yandleyick.com/movie-night/?via=github-software#demo). | [Windows guide](projects/frame/README.md) · [Source](projects/movie-night/source/) |
+
+[movie night for Mac](https://yandleyick.com/movie-night/?via=github-software#mac) shares a room clock with FRAME. The [Mac guide](projects/movie-night/README.md) covers the Apple silicon preview and its testing status.
+
+## Interactive projects
+
+### [Mahasamadhi](https://yandleyick.com/mahasamadhi/?via=github-software)
+
+Mahasamadhi is an interactive 3D film about Gandalf’s death and return. It follows him from the fire beneath the bridge of Khazad-dûm to the snow on Zirakzigil, over Mordor and back to the Fellowship in a forest clearing. You can let the camera carry you through all four scenes like a film, or take control and explore them from your own angle.
+
+*When Gandalf the Grey returns as Gandalf the White, how much of him is still the same?*
+
+I optimized the WebGL scenes for different GPUs. The film picks a graphics preset at startup. Lite mode draws fewer particles, simplifies shadows and cuts the combined size of the eight Fellowship models by **about 89%**, from **42.8 MiB to 4.7 MiB**.
+
+[Enter 3D](https://yandleyick.com/mahasamadhi/?via=github-software) · [Watch the film](https://yandleyick.com/mahasamadhi/watch/?via=github-software) · [View stills](https://yandleyick.com/mahasamadhi/?via=github-software#stills) · [How the graphics scale](projects/mahasamadhi/README.md)
+
+### [Freestyle Vault](https://yandleyick.com/freestyle-vault/?via=github-software)
+
+I turned the Vault into a five-round minigame. Each round pairs a candlestick freestyle with a Juice WRLD performance. Listen to both, pick a winner or call a draw, then compare your vote with the panel and other listeners. **Score all five rounds to unlock the collection.**
+
+[Play Five on Five](https://yandleyick.com/freestyle-vault/?via=github-software) · [How voting works](projects/vault/README.md)
+
+## [OW-Synth V4](https://yandleyick.com/OWSynthNetv4?via=github-software) · Overwatch video restoration
+
+My model uses five consecutive frames to restore the center frame at twice the width and height. [Switch between Cursed’s original PHEROMONES and my 4K60 restoration](https://yandleyick.com/OWSynthNetv4?via=github-software#cuts). At [1:32 in the still comparison](https://yandleyick.com/OWSynthNetv4?via=github-software#compare), drag the divider across the crosshair to see which details survive.
 
 [Watch the 4K restoration](https://yandleyick.com/OWSynthNetv4/watch/?via=github-software) · [Run OW-Synth V4](projects/ow-v4/README.md) · [Test a moving crosshair on a CPU](projects/ow-v4/examples/README.md) · [See results on 60 gameplay crops](projects/ow-v4/GAMEUP8.md)
 
 [MIT code](projects/ow-v4/LICENSE) · [CC BY-NC-SA 4.0 weights](projects/ow-v4/weights/LICENSE.md)
 
-## Project directory
+## More on [yandleyick.com](https://yandleyick.com/portfolio/?via=github-software)
 
-**[All 48 project pages](projects/README.md)** · [Live project guide](projects/site/README.md) · [Editing agents](#editing-and-review) · [Creator Toolkit](#candlestick-creator-toolkit) · [Archive history](#archive-provenance-and-ownership)
-
-## [yandleyick.com](https://yandleyick.com/?via=github-software)
-
-<p align="center">
-  <a href="https://yandleyick.com/mahasamadhi/watch/?via=github-software"><img src="projects/site/images/mahasamadhi.webp" alt="Mahasamadhi · The Balrog at the bridge of Khazad-dûm" width="34%"></a>
-  <a href="https://yandleyick.com/aimgod/?via=github-software"><img src="projects/site/images/aim-god.webp" alt="AIM GOD · A duel with twin pistols" width="30%"></a>
-  <a href="https://yandleyick.com/movie-night/?via=github-software"><img src="https://yandleyick.com/movie-night/frame-player.jpg" alt="FRAME playing the official Midsommar trailer on Windows" width="30%"></a>
-</p>
-
-| Live project | What to try |
+| Project | What to try |
 | --- | --- |
-| **[OW-Synth V4](https://yandleyick.com/OWSynthNetv4?via=github-software)** | Choose **Compare cuts** to switch between 1080p and 4K60 while the song plays. [Model & code](projects/ow-v4/README.md) |
-| **[Creator Toolkit](https://yandleyick.com/creator-toolkit/?via=github-software)** | Browse 120 tools and resources, including 40 portable Windows packages. [Tools](projects/toolkit/README.md) · [Code](https://github.com/yandleyick/candlestick-creator-toolkit) |
-| **[FRAME & movie night](https://yandleyick.com/movie-night/?via=github-software)** | All-in-one torrent client and video player with invite-only watch rooms. [Downloads](https://yandleyick.com/movie-night/?via=github-software#downloads) · [Screenshots](https://yandleyick.com/movie-night/?via=github-software#screens) · [Sync demo](https://yandleyick.com/movie-night/?via=github-software#demo) · [Windows](projects/frame/README.md) · [Mac](projects/movie-night/README.md) |
-| **[AIM GOD](https://yandleyick.com/aimgod/?via=github-software)** | Watch the trailer, compare 43 fighters and try a crosshair. [Playtest notes](projects/aimgod/README.md) |
-| **[Mahasamadhi](https://yandleyick.com/mahasamadhi/?via=github-software)** | Explore four scenes in 3D, [watch the film](https://yandleyick.com/mahasamadhi/watch/?via=github-software) or [view stills](https://yandleyick.com/?via=github-software#stills). [Art notes](projects/mahasamadhi/README.md) |
-| **[MERCY MAIN DOXBIN](https://yandleyick.com/og-mercy-meta-analysis/?via=github-software)** | Filter the complaint rankings and check the clips behind them. [Method](projects/og-mercy/README.md) |
-| **[Harmony](https://yandleyick.com/harmony/?via=github-software)** | Join a sample call and compare [load times](https://yandleyick.com/harmony/?via=github-software#benchmarks). [App notes](projects/harmony/README.md) |
-| **[Minority Report](https://yandleyick.com/minority-report/?via=github-software)** | Hear a fictional case, change the evidence and read the dissent. [Scoring rules](projects/minority-report/README.md) |
+| **[Creator Toolkit](https://yandleyick.com/creator-toolkit/?via=github-software)** | Browse 120 tools and resources or [build an FFmpeg command](https://yandleyick.com/creator-toolkit/?via=github-software#trim). [Toolkit guide](projects/toolkit/README.md) · [Source](https://github.com/yandleyick/candlestick-creator-toolkit) |
+| **[MERCY MAIN DOXBIN](https://yandleyick.com/og-mercy-meta-analysis/?via=github-software)** | Sort the Overwatch BattleTag directory by post date. [Project history](projects/og-mercy/README.md) |
 | **[DIDsluts · 18+](https://yandleyick.com/DIDsluts?via=github-software)** | Read four fictional stories or choose replies in a simulated date. [Story gallery](projects/didsluts/README.md) |
-| **[Freestyle Vault](https://yandleyick.com/freestyle-vault/?via=github-software)** | Browse by year or tone and jump from a clip to the full take. [Listening guide](projects/vault/README.md) |
 | **[Yandleyick Wiki](https://yandleyick.com/wiki/Main_Page?via=github-software)** | Open the [Overwatch iceberg](https://yandleyick.com/wiki/Overwatch_iceberg?via=github-software) and follow a reference to its sources. [Archive guide](projects/wiki/README.md) |
 
 I use [ILYFFMPEG](https://ilyffmpeg.yandleyick.com/) for YouTube links and [ILYMFFMPEG](https://ilymffmpeg.yandleyick.com/) for video embedded in a page. The [site guide](projects/site/README.md) covers both tools and the [Chicago Midway reader](projects/midway/README.md) at the end of Mahasamadhi.
@@ -46,7 +65,7 @@ To make a montage, I start with [clipping agents](projects/automatic-clipping-ag
 
 ## candlestick Creator Toolkit
 
-I’ve built many tools and workflows. Seven of them are published in the candlestick Creator Toolkit. I also curated a list of 120 third-party tools and resources. The Windows installer sets up 40 portable packages and checks each download. [Toolkit on GitHub](https://github.com/yandleyick/candlestick-creator-toolkit) · [Windows setup](https://github.com/yandleyick/candlestick-creator-toolkit/blob/main/docs/SETUP.md)
+I’ve built many tools and workflows. Seven of them are published in the [candlestick Creator Toolkit](https://yandleyick.com/creator-toolkit/?via=github-software). I also curated a list of 120 third-party tools and resources. The Windows installer sets up 40 portable packages and checks each download. [Toolkit on GitHub](https://github.com/yandleyick/candlestick-creator-toolkit) · [Windows setup](https://github.com/yandleyick/candlestick-creator-toolkit/blob/main/docs/SETUP.md)
 
 | What I made | How I use it |
 | --- | --- |
@@ -58,7 +77,7 @@ I’ve built many tools and workflows. Seven of them are published in the candle
 | [Overwatch scanner](https://github.com/yandleyick/candlestick-creator-toolkit/blob/main/docs/OVERWATCH.md) | I built a kill-feed scanner to flag stretches where Tracer may have landed several final blows in one life. I jump to those timestamps, watch the whole fight, and pick the montage clips. |
 | [Restoration workflow](https://github.com/yandleyick/candlestick-creator-toolkit/blob/main/docs/RESTORATION.md) | I wrote the frame-recovery step for my Natural v3 workflow. I use it to bring back fine brightness detail, compare the result with the original footage, and decide which older Overwatch clips to denoise or upscale for a montage. |
 
-## Game in development
+## Single-player game in development
 
 I’m developing a [story-driven, single-player first-person shooter](projects/story-fps/README.md) that doubles as an aim trainer. Aim practice is part of playing through the story.
 
@@ -101,7 +120,7 @@ I estimate that my wider Discord index covers roughly twice as many media items 
 
 Recorded and written output under `candlestick` / `yandleyick`:
 
-- **Freestyle Provenance.** **~12,000** estimated lifetime hours freestyling off the dome, with **177 curated cuts** (125 min / ~2.08 hrs across 36 sessions) and **182 extended cuts** (174 min / ~2.91 hrs across 10.4+ hrs of indexed VODs) recorded and preserved in the Freestyle Vault ([antiantipsychotics.com](https://antiantipsychotics.com) / [yandleyick.com](https://yandleyick.com))—representing under **0.03%** of total lifetime hours captured on tape.
+- **Freestyle Provenance.** **~12,000** estimated lifetime hours freestyling off the dome, with **177 curated cuts** (125 min / ~2.08 hrs across 36 sessions) and **182 extended cuts** (174 min / ~2.91 hrs across 10.4+ hrs of indexed VODs) recorded and preserved in the [Freestyle Vault](https://yandleyick.com/freestyle-vault/?via=github-software) and [Julian + Tale](https://antiantipsychotics.com)—representing under **0.03%** of total lifetime hours captured on tape.
 - **Songwriting Archive.** **17** songs & verse drafts (9 beat-linked + 8 untitled + 1 `EXTRA CREDIT` block) in the 2022–2026 master songs file totaling **4,584 total words** (4,283 lyric words across 435 lines)—representing ~1.3 hrs pure typing, ~12–15 hrs active songwriting, and ~20–38+ hrs beat-looping sessions—plus **5** earlier 2017–2019 lyric notebooks.
 - **Written Communication & Prose.** Unique, innovative cadence-driven written communication across a wide network of people, exemplified by the October 10, 2026 Best Man speech *"[Slowly then all at once; congratulations to JSM and WSM 10/10/26](https://docs.google.com/document/d/19AIkVD9Wr8d7Fxna0IIFksfW2MOna-AEpvcD3OpQ9MU/edit?usp=drivesdk&ouid=114981278100370352414)"* (10/10/2026), featuring the opening line: *"Slowly, then all at once. Such an unfortunate side effect of our misshapen perception of time is how hard we push towards tomorrow, only to become more fond of yesterday once its events compress all the way down to still images that occasionally come in color."*
 

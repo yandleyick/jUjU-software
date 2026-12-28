@@ -8,31 +8,32 @@ I design these interfaces around the moment someone wants to get back to. That m
 
 | Project | What I built |
 | --- | --- |
-| [Mahasamadhi](../mahasamadhi/README.md) | Four 3D scenes you can explore in a browser, [watch as a film](https://yandleyick.com/mahasamadhi/watch/?via=github-software) or browse as stills. |
-| [AIM GOD](../aimgod/README.md) | A [roster and arena browser](https://yandleyick.com/aimgod/?via=github-software) with a crosshair preview. |
-| [FRAME & movie night](../movie-night/README.md) | A [two-player demo](https://yandleyick.com/movie-night/?via=github-software#demo) that shows how the desktop apps share a clock. |
-| [Harmony](../harmony/README.md) | A messenger with a lobby, private chats and five voice rooms. The public demo lets you try the controls with sample accounts. |
-| [OWSynthNet v4](../owsynthnet/README.md) | A comparison player that keeps the audio running while you switch between two versions of a shot. |
-| [Minority Report](../minority-report/README.md) | A simulated court where you can change the evidence and read each judge’s reasoning. |
-| [MERCY MAIN DOXBIN](../og-mercy/README.md) | A filterable ranking linked to an evidence ledger and a searchable player index. |
-| [DIDsluts · 18+](../didsluts/README.md) | A story gallery and dating demo with fictional characters. |
-| [Creator Toolkit](../toolkit/README.md) | A searchable directory and [customizable commands](https://yandleyick.com/creator-toolkit/?via=github-software) for common editing tasks. |
-| [Freestyle Vault](../vault/README.md) | A [listening room](https://yandleyick.com/freestyle-vault/?via=github-software) with filters for tone, year and recording. |
-| [Yandleyick Wiki](../wiki/README.md) | A [community archive](https://yandleyick.com/wiki/Main_Page?via=github-software) with an interactive Overwatch iceberg and a source directory. |
-| [ILYFFMPEG](../ily/README.md) and [ILYMFFMPEG](../ilym/README.md) | Two interfaces for bringing video and audio into a timeline. |
+| [Mahasamadhi](https://yandleyick.com/mahasamadhi/?via=github-software) | An interactive 3D film about Gandalf’s death and return. Take control of the camera, [watch the film](https://yandleyick.com/mahasamadhi/watch/?via=github-software) or [browse the stills](https://yandleyick.com/mahasamadhi/?via=github-software#stills). |
+| [AIM GOD](https://yandleyick.com/aimgod/?via=github-software) | A [fighter and arena browser](https://yandleyick.com/aimgod/?via=github-software#features), a crosshair preview and a guide to the public Windows alpha. |
+| [Harmony](https://yandleyick.com/harmony/?via=github-software) | A chat and voice app with five voice rooms, 1080p screen sharing and a [desktop performance comparison](https://yandleyick.com/harmony/?via=github-software#benchmarks). |
+| [FRAME & movie night](https://yandleyick.com/movie-night/?via=github-software) | A [two-player demo](https://yandleyick.com/movie-night/?via=github-software#demo) that shows how the released desktop players share a clock. |
+| [OW-Synth V4](https://yandleyick.com/OWSynthNetv4?via=github-software) | A comparison player that keeps the audio running while you switch between two versions of a shot. |
+| [Creator Toolkit](https://yandleyick.com/creator-toolkit/?via=github-software) | A searchable directory and [customizable commands](https://yandleyick.com/creator-toolkit/?via=github-software#trim) for common editing tasks. |
+| [Freestyle Vault](https://yandleyick.com/freestyle-vault/?via=github-software) | A five-round listening minigame with a personal scorecard, panel scores and public voting. |
+| [MERCY MAIN DOXBIN](https://yandleyick.com/og-mercy-meta-analysis/?via=github-software) | A BattleTag directory that sorts by post date. |
+| [DIDsluts · 18+](https://yandleyick.com/DIDsluts?via=github-software) | A story gallery and dating demo with fictional characters. |
+| [Yandleyick Wiki](https://yandleyick.com/wiki/Main_Page?via=github-software) | A community archive with an interactive Overwatch iceberg and a source directory. |
+| [ILYFFMPEG](https://ilyffmpeg.yandleyick.com/) and [ILYMFFMPEG](https://ilymffmpeg.yandleyick.com/) | Two interfaces for bringing video and audio into a timeline. |
 
-[Open the live demos and reports](../site/README.md#live-demos-and-reports)
+[Browse the project guides](../site/README.md#live-demos-and-reports)
 
 ## Interactive readers and players
 
-The [Chicago Midway reader](../midway/README.md) pairs narration with a camera you can move. In the [Freestyle Vault](../vault/README.md), a short excerpt can take me straight to the same line in a longer take.
+The [Chicago Midway reader](../midway/README.md) pairs narration with a camera you can move. After I unlock the [Freestyle Vault](https://yandleyick.com/freestyle-vault/?via=github-software), a short excerpt can take me straight to the same line in a longer take.
 
 The [Aim Theory tour](../aim/README.md) is offline for maintenance.
 
 ## On the desktop
 
-- **[FRAME](../frame/README.md)** puts a poster wall, queue and video player in one Windows app.
-- **[movie night](../movie-night/README.md)** takes a Mac user from a poster to native playback in the same window.
+- **[AIM GOD](https://yandleyick.com/aimgod/?via=github-software)** lets two players duel online or warm up against a bot.
+- **[Harmony](https://yandleyick.com/harmony/?via=github-software)** brings chat, calls and screen sharing together in one Windows app.
+- **[FRAME](https://yandleyick.com/movie-night/?via=github-software)** puts a poster wall, queue and video player in one Windows app.
+- **[movie night](https://yandleyick.com/movie-night/?via=github-software#mac)** takes a Mac user from a poster to native playback in the same window.
 - **[GAMEDAY](../gameday/README.md)** pairs a sports viewer with a recording timeline on Windows and Mac.
 
 [Try the sync demo and download both players](https://yandleyick.com/movie-night/?via=github-software) or [read the source](../movie-night/source/README.md). The players share a friends list and room clock. I keep live service configuration and private keys out of this repository.

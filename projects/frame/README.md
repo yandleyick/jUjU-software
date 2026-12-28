@@ -1,10 +1,10 @@
-# FRAME 0.5.1 for Windows
+# [FRAME 0.5.1 for Windows](https://yandleyick.com/movie-night/?via=github-software)
 
 [^jUjU software](../../README.md) · [Project directory](../README.md) · [Open source under GPL-3.0-or-later](../movie-night/source/Frame/LICENSE)
 
 **FRAME combines a torrent client and video player in one Windows app.** I built it so I could invite a friend on a Mac and pause for both of us without counting down over a call. Each person opens a matching copy. The host controls the timeline and each viewer controls their own audio and subtitles.
 
-**[Downloads and browser demo](https://yandleyick.com/movie-night/?via=github-software)** · [Windows source](../movie-night/source/Frame/) · [Shared room code](../movie-night/source/Shared/) · [Mac companion](../movie-night/README.md)
+**[Download the Windows release](https://yandleyick.com/movie-night/?via=github-software#windows)** · [Try the sync demo](https://yandleyick.com/movie-night/?via=github-software#demo) · [Windows source](../movie-night/source/Frame/) · [Shared room code](../movie-night/source/Shared/) · [Mac companion](../movie-night/README.md)
 
 ## Windows 11 x64
 

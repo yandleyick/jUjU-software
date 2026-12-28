@@ -1,26 +1,27 @@
 # Project directory
 
-[^jUjU software](../README.md) · 48 project pages · [Guide to yandleyick.com](site/README.md) · Updated December 25, 2026
+[^jUjU software](../README.md) · 48 project pages · [Guide to yandleyick.com](site/README.md) · Updated December 28, 2026
 
 [Featured work](#featured-work) · [Games and aim training](#games-and-aim-training) · [Interactive art](#interactive-art) · [Editing and restoration](#editing-and-restoration) · [Websites and apps](#websites-and-apps) · [Audio and recording](#audio-and-recording)
 
 ## Featured work
 
-Open a project name for notes and source on GitHub, or use the links in the second column to try it on [yandleyick.com](https://yandleyick.com/?via=github-software).
+Open a project to try it on [yandleyick.com](https://yandleyick.com/portfolio/?via=github-software). The guides cover setup, source code and design decisions.
 
-| Project on GitHub | Live project |
-| --- | --- |
-| [OW-Synth V4](ow-v4/README.md) | [4K60 comparison](https://yandleyick.com/OWSynthNetv4?via=github-software) · Compare the original and restored footage. [Run a CPU test](ow-v4/examples/README.md). MIT code and CC BY-NC-SA 4.0 weights. |
-| [Creator Toolkit](toolkit/README.md) | [Tool list](https://yandleyick.com/creator-toolkit/?via=github-software) · Browse 120 tools and resources, including 40 Windows packages. |
-| [FRAME](frame/README.md) & [movie night](movie-night/README.md) | [Screenshots & downloads](https://yandleyick.com/movie-night/?via=github-software) · Open-source torrent client and video player for Windows and Mac with synchronized watch rooms. |
-| [AIM GOD](aimgod/README.md) | [Game preview](https://yandleyick.com/aimgod/?via=github-software) · Compare 43 fighters across nine arenas. The Windows build stays private. |
-| [Mahasamadhi](mahasamadhi/README.md) | [Explore in 3D](https://yandleyick.com/mahasamadhi/?via=github-software) · View stills or watch the [film](https://yandleyick.com/mahasamadhi/watch/?via=github-software) with all six tracks. |
-| [MERCY MAIN DOXBIN](og-mercy/README.md) | [Interactive report](https://yandleyick.com/og-mercy-meta-analysis/?via=github-software) · Filter complaints by topic and trace each result to a clip or thread. |
-| [Harmony](harmony/README.md) | [Sample room](https://yandleyick.com/harmony/?via=github-software) · Try the chat and call demo or [join Harmony Main](https://harmony.yandleyick.com/#join) when spots are open. |
-| [Minority Report](minority-report/README.md) | [Simulated court](https://yandleyick.com/minority-report/?via=github-software) · See which of nine judges change their votes when a record drops out. |
-| [DIDsluts · 18+](didsluts/README.md) | [Story gallery](https://yandleyick.com/DIDsluts?via=github-software) · Explore four fictional stories and choose how a date unfolds. |
-| [Freestyle Vault](vault/README.md) | [Listening room](https://yandleyick.com/freestyle-vault/?via=github-software) · Filter cuts by tone or year and jump into longer takes. |
-| [Yandleyick Wiki](wiki/README.md) | [Community archive](https://yandleyick.com/wiki/Main_Page?via=github-software) · Trace Overwatch stories to the forum threads, clips and broadcasts behind them. |
+| Live project | What’s available | GitHub guides |
+| --- | --- | --- |
+| **[Mahasamadhi](https://yandleyick.com/mahasamadhi/?via=github-software)** | Interactive 3D film · Follow Gandalf’s death and return through four scenes optimized for different GPUs. Take control of the camera or [watch the film](https://yandleyick.com/mahasamadhi/watch/?via=github-software). | [Graphics](mahasamadhi/README.md) |
+| **[AIM GOD](https://yandleyick.com/aimgod/?via=github-software)** | Free Windows alpha · Play to 20 eliminations against a bot or an online opponent. Choose from 43 fighters and 26 arenas. | [First duel](aimgod/README.md) |
+| **[Harmony](https://yandleyick.com/harmony/?via=github-software)** | 0.3 Beta · Chat, talk and share a screen at 1080p on Windows. Join Harmony Main or [host a server](https://yandleyick.com/harmony/?via=github-software#server-downloads). | [Setup](harmony/README.md) |
+| **[FRAME](https://yandleyick.com/movie-night/?via=github-software)** | Windows 0.5.1 · Play local videos, manage torrents and watch in sync with friends on Windows or [movie night for Mac](https://yandleyick.com/movie-night/?via=github-software#mac). | [Windows](frame/README.md) · [Mac](movie-night/README.md) |
+| **[OW-Synth V4](https://yandleyick.com/OWSynthNetv4?via=github-software)** | Restoration model · Compare 1080p footage with the 4K60 restoration. [Inspect the crosshair](https://yandleyick.com/OWSynthNetv4?via=github-software#compare) at 1:32. | [Model and code](ow-v4/README.md) |
+| **[Creator Toolkit](https://yandleyick.com/creator-toolkit/?via=github-software)** | Editing tools · Browse 120 tools and resources, install 40 Windows packages or [build an FFmpeg command](https://yandleyick.com/creator-toolkit/?via=github-software#trim). | [Installation](toolkit/README.md) |
+| **[Freestyle Vault](https://yandleyick.com/freestyle-vault/?via=github-software)** | Five-round minigame · Listen to candlestick and Juice WRLD, vote on each pair and unlock the collection after five rounds. | [Scoring](vault/README.md) |
+| **[MERCY MAIN DOXBIN](https://yandleyick.com/og-mercy-meta-analysis/?via=github-software)** | BattleTag directory · Sort Overwatch BattleTags by the date of the latest post. | [History](og-mercy/README.md) |
+| **[DIDsluts · 18+](https://yandleyick.com/DIDsluts?via=github-software)** | Interactive fiction · Read four fictional stories and try the branching dating demo. | [Story guide](didsluts/README.md) |
+| **[Yandleyick Wiki](https://yandleyick.com/wiki/Main_Page?via=github-software)** | Community archive · Trace a story from the [Overwatch iceberg](https://yandleyick.com/wiki/Overwatch_iceberg?via=github-software) to its sources. | [Sources](wiki/README.md) |
+
+[Run OW-Synth V4 on a CPU](ow-v4/examples/README.md) · [Harmony source](https://github.com/yandleyick/harmony) · [FRAME & movie night source](movie-night/source/) · [Creator Toolkit source](https://github.com/yandleyick/candlestick-creator-toolkit)
 
 ## Games and aim training
 
@@ -64,7 +65,8 @@ Open a project name for notes and source on GitHub, or use the links in the seco
 
 | Project | Availability and description |
 | --- | --- |
-| [Website guide](site/README.md) | [Live site](https://yandleyick.com/?via=github-software) · Find demos, downloads and code for every project in the Works menu. |
+| [Website guide](site/README.md) | [Portfolio](https://yandleyick.com/portfolio/?via=github-software) · Find the downloads, demos and guides for the ten entries in the Projects menu. |
+| [Minority Report](minority-report/README.md) | Private plugin · Compare how nine simulated judges weigh a fictional case. The public demo has been retired. |
 | [Plugin Creation](plugin-creation/README.md) | Public and private plugins · Compare verses with Rate Freestyle or inspect the reasoning behind a simulated court’s vote. |
 | [Website / App Design](website-app-design/README.md) | Live sites and desktop builds · Explore 3D scenes, voice rooms and apps that keep movies in sync. |
 | [ILYFFMPEG](ily/README.md) | [Device setup](https://ilyffmpeg.yandleyick.com/) · Send a YouTube link to the personal downloader on your Windows PC. |
