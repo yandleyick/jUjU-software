@@ -1,0 +1,7 @@
+-r requirements.txt
+torch>=2.5
+torchvision
+safetensors
+opencv-python-headless
+lpips
+onnx

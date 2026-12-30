@@ -38,13 +38,13 @@ I turned the Vault into a five-round minigame. Each round pairs a candlestick fr
 
 [Play Five on Five](https://yandleyick.com/freestyle-vault/?via=github-software) · [How voting works](projects/vault/README.md)
 
-## [OW-Synth V4](https://yandleyick.com/OWSynthNetv4?via=github-software) · Overwatch video restoration
+## [FPSSynthNetv5](https://yandleyick.com/FPSSynthNetv5?via=github-software) · FPS video restoration
 
-My model uses five consecutive frames to restore the center frame at twice the width and height. [Switch between Cursed’s original PHEROMONES and my 4K60 restoration](https://yandleyick.com/OWSynthNetv4?via=github-software#cuts). At [1:32 in the still comparison](https://yandleyick.com/OWSynthNetv4?via=github-software#compare), drag the divider across the crosshair to see which details survive.
+I built FPSSynthNetv5 to restore compressed gameplay from five consecutive frames. [Compare my original *Would You Still Love Me?* montage with the 4K60 result](https://yandleyick.com/FPSSynthNetv5?via=github-software#compare). Move the divider over Tracer’s hit marker and the kill feed.
 
-[Watch the 4K restoration](https://yandleyick.com/OWSynthNetv4/watch/?via=github-software) · [Run OW-Synth V4](projects/ow-v4/README.md) · [Test a moving crosshair on a CPU](projects/ow-v4/examples/README.md) · [See results on 60 gameplay crops](projects/ow-v4/GAMEUP8.md)
+The 240,000-step checkpoint beat V4 on 961 of 1,024 validation samples across five games. [The report](projects/fpssynthnet/REPORT.md) also shows where V4 retained fine reticles better.
 
-[MIT code](projects/ow-v4/LICENSE) · [CC BY-NC-SA 4.0 weights](projects/ow-v4/weights/LICENSE.md)
+[Source and weights](projects/fpssynthnet/README.md) · [Open in Colab](https://colab.research.google.com/github/yandleyick/jUjU-software/blob/main/projects/fpssynthnet/Restore.ipynb) · [MIT license for V5 code and weights](projects/fpssynthnet/LICENSE)
 
 ## More on [yandleyick.com](https://yandleyick.com/portfolio/?via=github-software)
 
@@ -61,7 +61,7 @@ I use [ILYFFMPEG](https://ilyffmpeg.yandleyick.com/) for YouTube links and [ILYM
 
 To make a montage, I start with [clipping agents](projects/automatic-clipping-agents/README.md) that flag fights in hours of recordings. My [grading agents](projects/automatic-grading-agents/README.md) give each pick a timestamp and a reason. I use [editing agents](projects/automatic-editing-agents/README.md) to line the best moments up with the music.
 
-[OwSynthNet](projects/owsynthnet/README.md) covers my restoration experiments. You can run [OW-Synth V4](projects/ow-v4/README.md) on your own footage. I also write about [building plugins](projects/plugin-creation/README.md) and [designing websites and apps](projects/website-app-design/README.md).
+You can run [FPSSynthNetv5](projects/fpssynthnet/README.md) on your own footage. I also write about [building plugins](projects/plugin-creation/README.md) and [designing websites and apps](projects/website-app-design/README.md).
 
 ## candlestick Creator Toolkit
 
@@ -129,3 +129,4 @@ Recorded and written output under `candlestick` / `yandleyick`:
 Keep each project in its own folder under `projects/`. In its README, record what’s being built, where the source files live, and the next step. Link to the shared original for large recordings, videos, and design files.
 
 Use a separate ChatGPT Project chat for each topic and copy decisions that affect the work into the project README. For code changes, open a pull request with a summary and how the change was checked.
+
