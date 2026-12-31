@@ -37,6 +37,12 @@ The table reports the arithmetic mean of individual RGB peak signal-to-noise rat
 
 Across all games the paired mean advantages were **+1.355 dB** over V4, **+2.775 dB** over one-pass GameUpV2 TSCUNet and **+1.852 dB** over bicubic. The corresponding medians were +0.720, +1.113 and +1.377 dB. V5 beat GameUpV2 on 1,003 samples and bicubic on 1,004. Its smallest average advantage over V4 was in Quake (+0.720 dB). Its largest was in Overwatch (+1.968 dB).
 
+## Do the surrounding frames help?
+
+I replaced the four neighbors with copies of the middle frame while keeping V5 and its target fixed. Real neighbors raised average PSNR by **0.046 dB** and won **729 of 1,024** comparisons. The gain was small. On the 256 Overwatch motion tests they reduced aligned change error by **0.74%**. This isolates the effect of changing the input to V5. It leaves open how well a model trained on single frames would do.
+
+[Read the five-frame experiment and check the scores](evaluation/)
+
 ## Motion and interface details
 
 For 256 of the 352 Overwatch samples, at least 5% of the flow mask was valid in both directions. We restored three successive frames and measured how closely their changes followed the reference changes after alignment. All models used the same optical flow and masks. Lower errors are better. Masking unreliable pixels can miss visible flicker.
