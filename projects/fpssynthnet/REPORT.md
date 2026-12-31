@@ -22,7 +22,7 @@ There is no native 4K master for this comparison. Those differences measure how 
 
 ## Five games, one test
 
-Each learned model receives the same five consecutive RGB frames, each 192 × 192 pixels. A single pass restores the middle frame at 384 × 384. The score compares its central 320 × 320 region to the corresponding native reference. Bicubic uses only the center frame. The test keeps surrounding pixels and applies no sharpening. OpenVINO 2026.5.1 ran the ONNX graphs on CPU with a float32 inference hint.
+In the original comparison, each learned model receives the same five consecutive RGB frames, each 192 × 192 pixels. A single pass restores the middle frame at 384 × 384. The score compares its central 320 × 320 region to the corresponding native reference. Bicubic uses only the center frame. The test keeps surrounding pixels and applies no sharpening. OpenVINO 2026.5.1 ran the ONNX graphs on CPU with a float32 inference hint.
 
 The table reports the arithmetic mean of individual RGB peak signal-to-noise ratios (PSNR) in dB. Higher scores mean a closer pixel match. The last column counts samples where V5 beat V4. The overall row weights each sample equally.
 
@@ -36,6 +36,12 @@ The table reports the arithmetic mean of individual RGB peak signal-to-noise rat
 | **All games** | 1024 | 36.978 | 35.623 | 34.204 | 35.126 | 961 |
 
 Across all games the paired mean advantages were **+1.355 dB** over V4, **+2.775 dB** over one-pass GameUpV2 TSCUNet and **+1.852 dB** over bicubic. The corresponding medians were +0.720, +1.113 and +1.377 dB. V5 beat GameUpV2 on 1,003 samples and bicubic on 1,004. Its smallest average advantage over V4 was in Quake (+0.720 dB). Its largest was in Overwatch (+1.968 dB).
+
+## What changes with an independent image upscaler?
+
+I added Real-ESRGAN x2plus and measured all five methods on the same samples. V5 led all five games by average RGB PSNR, luma SSIM and AlexNet LPIPS. It ranked first in **924 of 1,024** examples by PSNR and **651 of 1,024** on all three image measures together. On the Overwatch motion subset V5 had the lowest error in **199 of 256** examples. V5 training used an AlexNet LPIPS loss, so that score reflects part of the training objective. I have not run a blind viewer study.
+
+[Compare the five methods, review the exceptions and download the scores](evaluation/methods.md)
 
 ## Do the surrounding frames help?
 
@@ -99,4 +105,3 @@ All 674 tensors in the safetensors export matched the saved exponential moving a
 [Per-sample results](https://github.com/yandleyick/jUjU-software/blob/main/projects/fpssynthnet/validation.csv) · [Edit scores](https://github.com/yandleyick/jUjU-software/blob/main/projects/fpssynthnet/edit.csv) · [Reticle scores](https://github.com/yandleyick/jUjU-software/blob/main/projects/fpssynthnet/reticle.csv) · [Model hashes and aggregate measurements](https://github.com/yandleyick/jUjU-software/blob/main/projects/fpssynthnet/evaluation.json) · [SHA-256](https://github.com/yandleyick/jUjU-software/blob/main/projects/fpssynthnet/SHA256SUMS)
 
 The score files let readers recalculate means and paired counts. The source recordings, training shards and third-party models are excluded. The MIT license applies to FPSSynthNetv5 code and weights. Prior releases and third-party material retain their own terms.
-

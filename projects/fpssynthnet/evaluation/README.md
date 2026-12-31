@@ -2,6 +2,8 @@
 
 **Yes, with a small average gain.** Feeding FPSSynthNetv5 real neighbors improved the middle frame’s PSNR in 729 of 1,024 cases. The other 295 favored the repeated frame. The average advantage was 0.046 dB, with a median of 0.019 dB. In 814 cases the two results were within 0.10 dB of each other.
 
+For the separate comparison of V5, V4, GameUpV2, bicubic and Real-ESRGAN x2plus, see [Which restorer came closest to the gameplay reference?](methods.md)
+
 ## One change to the input
 
 On each example I ran the released step 240,000 model twice. The first run used the original five consecutive frames. For the control, I put the same middle frame in all five slots. The middle image, reference, weights, crop and inference settings stayed fixed.
