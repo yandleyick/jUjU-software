@@ -12,6 +12,8 @@ Five consecutive RGB frames go in. The model restores the middle frame at twice 
 
 ## Download
 
+[Get both weights on Hugging Face](https://huggingface.co/yandleyick/FPSSynthNet/tree/main) or use the direct downloads below. For questions about a restoration, [join the release discussion](https://huggingface.co/yandleyick/FPSSynthNet/discussions/1) with a game and timestamp.
+
 | File | Size | Use |
 | --- | ---: | --- |
 | [FPSSynthNetv5_2x_fp16.onnx](https://yandleyick.com/FPSSynthNetv5/downloads/FPSSynthNetv5_2x_fp16.onnx) | 103.99 MB | Dynamic ONNX graph, opset 17, float32 input and output, internal FP16 operations |
