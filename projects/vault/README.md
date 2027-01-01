@@ -1,8 +1,8 @@
-# [Freestyle Vault](https://yandleyick.com/freestyle-vault/?via=github-software)
+# [Freestyle Vault](https://yandleyick.com/freestyle-vault/)
 
 [^jUjU software](../../README.md) · [Project directory](../README.md) · **Five on Five · Browser minigame**
 
-**[Play Five on Five](https://yandleyick.com/freestyle-vault/?via=github-software)** · candlestick vs. Juice WRLD
+**[Play Five on Five](https://yandleyick.com/freestyle-vault/)** · candlestick vs. Juice WRLD
 
 I built the Vault so I could hear what came before a line. Now it opens with a five-round listening minigame. You’re the judge.
 

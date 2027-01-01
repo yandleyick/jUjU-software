@@ -1,8 +1,8 @@
 # Build FRAME and movie night
 
-[FRAME](https://yandleyick.com/movie-night/?via=github-software) is an all-in-one torrent player with RuTracker integration. On Windows, the [RuTracker provider](Frame/src/Frame.Core/RuTrackerProvider.cs) finds matching releases. The [download coordinator](Frame/src/Frame.Core/DownloadCoordinator.cs) manages transfers through [qBittorrent](Frame/src/Frame.Core/QBitDownloadEngine.cs) and adds finished videos to the library.
+[FRAME](https://yandleyick.com/movie-night/) is an all-in-one torrent player with RuTracker integration. On Windows, the [RuTracker provider](Frame/src/Frame.Core/RuTrackerProvider.cs) finds matching releases. The [download coordinator](Frame/src/Frame.Core/DownloadCoordinator.cs) manages transfers through [qBittorrent](Frame/src/Frame.Core/QBitDownloadEngine.cs) and adds finished videos to the library.
 
-[movie night](https://yandleyick.com/movie-night/?via=github-software#mac) is the Mac companion. Both apps also share a friends list, invitation protocol and playback clock for optional watch rooms.
+[movie night](https://yandleyick.com/movie-night/#mac) is the Mac companion. Both apps also share a friends list, invitation protocol and playback clock for optional watch rooms.
 
 | Directory | Purpose |
 | --- | --- |

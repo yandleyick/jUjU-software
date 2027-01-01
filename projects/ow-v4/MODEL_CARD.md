@@ -17,7 +17,7 @@ tags:
 
 OW-Synth V4 restores compressed gameplay at twice the width and height. A 1920 × 1080 recording at 60 fps becomes 3840 × 2160 at 60 fps. Each output frame keeps the timestamp of its source frame. Rendering runs offline.
 
-[Compare 1080p60 and 4K60](https://yandleyick.com/OWSynthNetv4) · [Code and setup](https://github.com/yandleyick/jUjU-software/tree/main/projects/ow-v4) · [Run in Colab](https://colab.research.google.com/github/yandleyick/jUjU-software/blob/main/projects/ow-v4/Restore.ipynb)
+[Current model · FPSSynthNetv5](https://github.com/yandleyick/jUjU-software/tree/main/projects/fpssynthnet) · [Watch the V4 comparison](https://www.youtube.com/watch?v=iL5T6Tskrsg) · [Code and setup](https://github.com/yandleyick/jUjU-software/tree/main/projects/ow-v4) · [Run in Colab](https://colab.research.google.com/github/yandleyick/jUjU-software/blob/main/projects/ow-v4/Restore.ipynb)
 
 ## How it works
 

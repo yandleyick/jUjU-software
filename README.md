@@ -1,59 +1,64 @@
 # ^jUjU software
 
-I’m [Julian McLendon](https://yandleyick.com/portfolio/?via=github-software#about), known as candlestick in Overwatch and yandleyick on GitHub. I founded ^jUjU software on November 16, 2026. I build games, cut montages and write the tools I use to find a few seconds of footage in hundreds of hours of recordings.
+I’m [Julian McLendon](https://yandleyick.com/portfolio/#about), known as candlestick in Overwatch and yandleyick on GitHub. I founded ^jUjU software on November 16, 2026. I build games, cut montages and write the tools I use to find a few seconds of footage in hundreds of hours of recordings.
 
-**[All 48 project guides](projects/README.md)** · [Portfolio](https://yandleyick.com/portfolio/?via=github-software) · [Guide to yandleyick.com](projects/site/README.md) · [Editing and review](#editing-and-review) · [Archive history](#archive-provenance-and-ownership)
+**[All 49 project guides](projects/README.md)** · [Portfolio](https://yandleyick.com/portfolio/) · [Guide to yandleyick.com](projects/site/README.md) · [Editing and review](#editing-and-review) · [Archive history](#archive-provenance-and-ownership)
+
+## [FPSSynthNetv5](https://yandleyick.com/FPSSynthNetv5) · 2× gameplay restoration
+
+[Compare 1080p60 and 4K60 in Valorant, Overwatch and Team Fortress 2](https://yandleyick.com/FPSSynthNetv5#three-games). Each pair shows the same minute of gameplay before and after restoration. For a closer look, [inspect Tracer’s hit marker at 00:42.500](https://yandleyick.com/FPSSynthNetv5#compare) in my montage *Would You Still Love Me?*
+
+FPSSynthNetv5 uses five consecutive frames to restore the middle one at twice the width and height. It keeps the original frame rate. I released the 240,000-step checkpoint with [MIT-licensed code and weights](projects/fpssynthnet/LICENSE).
+
+V5 scored higher than [OW-Synth V4](projects/ow-v4/README.md) on **961 of 1,024** validation samples across five games. Mean RGB PSNR rose from 35.62 to 36.98 dB. In a separate test of nine visible reticles, V4 matched the reference more closely on average at all four crop sizes. [Read the results and limitations](projects/fpssynthnet/REPORT.md).
+
+[Source and setup](projects/fpssynthnet/README.md) · [Run in Colab](https://colab.research.google.com/github/yandleyick/jUjU-software/blob/main/projects/fpssynthnet/Restore.ipynb) · [Download ONNX or PyTorch weights](https://huggingface.co/yandleyick/FPSSynthNet/tree/main)
 
 <p align="center">
-  <a href="https://yandleyick.com/mahasamadhi/?via=github-software"><img src="projects/site/images/mahasamadhi.webp" alt="Mahasamadhi · The Balrog at the bridge of Khazad-dûm" width="34%"></a>
-  <a href="https://yandleyick.com/aimgod/?via=github-software"><img src="projects/site/images/aim-god.webp" alt="AIM GOD · A duel with twin pistols" width="30%"></a>
-  <a href="https://yandleyick.com/movie-night/?via=github-software"><img src="projects/site/images/movie-night.webp" alt="FRAME &amp; movie night · A lighthouse at dusk" width="30%"></a>
+  <a href="https://yandleyick.com/FPSSynthNetv5#compare"><img src="https://yandleyick.com/fps-v5/v5-share.jpg" alt="FPSSynthNetv5 · Inspect the same Tracer pulse bomb in 1080p and 4K" width="24%"></a>
+  <a href="https://yandleyick.com/mahasamadhi/"><img src="projects/site/images/mahasamadhi.webp" alt="Mahasamadhi · The Balrog at the bridge of Khazad-dûm" width="26%"></a>
+  <a href="https://yandleyick.com/aimgod/"><img src="projects/site/images/aim-god.webp" alt="AIM GOD · A duel with twin pistols" width="22%"></a>
+  <a href="https://yandleyick.com/movie-night/"><img src="projects/site/images/movie-night.webp" alt="FRAME &amp; movie night · A lighthouse at dusk" width="22%"></a>
 </p>
 
 ## Released on Windows
 
 | Download | What you can do | On GitHub |
 | --- | --- | --- |
-| **[AIM GOD](https://yandleyick.com/aimgod/?via=github-software)** · Free alpha | Pick from 43 fighters and 26 arenas. Practice against a bot or duel online. First to 20 eliminations wins. | [First duel](projects/aimgod/README.md) |
-| **[Harmony](https://yandleyick.com/harmony/?via=github-software)** · 0.3 Beta | Chat, make voice calls and share your screen at 1080p. Join Harmony Main or [host your own server](https://yandleyick.com/harmony/?via=github-software#server-downloads). | [Setup](projects/harmony/README.md) · [Source](https://github.com/yandleyick/harmony) |
-| **[FRAME](https://yandleyick.com/movie-night/?via=github-software)** · 0.5.1 | An all-in-one torrent player with RuTracker integration. Search the catalog, download with qBittorrent and play finished videos in FRAME. | [Guide](projects/frame/README.md) · [Source](projects/movie-night/source/) |
+| **[AIM GOD](https://yandleyick.com/aimgod/)** · Free alpha | Pick from 43 fighters and 26 arenas. Practice against a bot or duel online. First to 20 eliminations wins. | [First duel](projects/aimgod/README.md) |
+| **[Harmony](https://yandleyick.com/harmony/)** · 0.3 Beta | Chat, make voice calls and share your screen at 1080p. Join Harmony Main or [host your own server](https://yandleyick.com/harmony/#server-downloads). | [Setup](projects/harmony/README.md) · [Source](https://github.com/yandleyick/harmony) |
+| **[FRAME](https://yandleyick.com/movie-night/)** · 0.5.1 | An all-in-one torrent player with RuTracker integration. Search the catalog, download with qBittorrent and play finished videos in FRAME. | [Guide](projects/frame/README.md) · [Source](projects/movie-night/source/) |
 
-FRAME’s catalog uses your RuTracker sign-in. Local files play without an account. You can also [watch in sync](https://yandleyick.com/movie-night/?via=github-software#demo) with friends using FRAME or [movie night for Mac](https://yandleyick.com/movie-night/?via=github-software#mac). [Mac preview notes](projects/movie-night/README.md)
+FRAME’s catalog uses your RuTracker sign-in. Local files play without an account. You can also [watch in sync](https://yandleyick.com/movie-night/#demo) with friends using FRAME or [movie night for Mac](https://yandleyick.com/movie-night/#mac). [Mac preview notes](projects/movie-night/README.md)
 
 ## Interactive projects
 
-### [Mahasamadhi](https://yandleyick.com/mahasamadhi/?via=github-software)
+### [Mahasamadhi](https://yandleyick.com/mahasamadhi/)
 
 Mahasamadhi is an interactive 3D film about Gandalf’s death and return. It follows him from the fire beneath the bridge of Khazad-dûm to the snow on Zirakzigil, over Mordor and back to the Fellowship in a forest clearing. You can let the camera carry you through all four scenes like a film, or take control and explore them from your own angle.
 
 *When Gandalf the Grey returns as Gandalf the White, how much of him is still the same?*
 
-I optimized the WebGL scenes for different GPUs. The film picks a graphics preset at startup. Lite mode draws fewer particles, simplifies shadows and cuts the combined size of the eight Fellowship models by **about 89%**, from **42.8 MiB to 4.7 MiB**.
+Mahasamadhi stands out as a WebGL 2 engine for real-time cinematography. In two of its strongest shots, the camera pulls far enough back to show what surrounds Gandalf. On Zirakzigil it’s a set of gold rings. In the clearing it’s his friends.
 
-[Enter 3D](https://yandleyick.com/mahasamadhi/?via=github-software) · [Watch the film](https://yandleyick.com/mahasamadhi/watch/?via=github-software) · [View stills](https://yandleyick.com/mahasamadhi/?via=github-software#stills) · [How the graphics scale](projects/mahasamadhi/README.md)
+The renderer builds on Three.js. The film picks a graphics preset at startup. Lite mode draws fewer particles, simplifies shadows and cuts the combined size of the eight Fellowship models by **about 89%**, from **42.8 MiB to 4.7 MiB**.
 
-### [Freestyle Vault](https://yandleyick.com/freestyle-vault/?via=github-software)
+[Enter 3D](https://yandleyick.com/mahasamadhi/) · [Watch the film](https://yandleyick.com/mahasamadhi/watch/) · [View stills](https://yandleyick.com/mahasamadhi/#stills) · [Inside the graphics engine](projects/mahasamadhi/README.md#real-time-cinematography)
+
+### [Freestyle Vault](https://yandleyick.com/freestyle-vault/)
 
 I turned the Vault into a five-round minigame. Each round pairs a candlestick freestyle with a Juice WRLD performance. Listen to both, pick a winner or call a draw, then compare your vote with the panel and other listeners. **Score all five rounds to unlock the collection.**
 
-[Play Five on Five](https://yandleyick.com/freestyle-vault/?via=github-software) · [How voting works](projects/vault/README.md)
+[Play Five on Five](https://yandleyick.com/freestyle-vault/) · [How voting works](projects/vault/README.md)
 
-## [FPSSynthNetv5](https://yandleyick.com/FPSSynthNetv5?via=github-software) · FPS video restoration
-
-I built FPSSynthNetv5 to restore compressed gameplay from five consecutive frames. [Compare my original *Would You Still Love Me?* montage with the 4K60 result](https://yandleyick.com/FPSSynthNetv5?via=github-software#compare). Move the divider over Tracer’s hit marker and the kill feed.
-
-The 240,000-step checkpoint beat V4 on 961 of 1,024 validation samples across five games. [The report](projects/fpssynthnet/REPORT.md) also shows where V4 retained fine reticles better.
-
-[Source and weights](projects/fpssynthnet/README.md) · [Open in Colab](https://colab.research.google.com/github/yandleyick/jUjU-software/blob/main/projects/fpssynthnet/Restore.ipynb) · [MIT license for V5 code and weights](projects/fpssynthnet/LICENSE)
-
-## More on [yandleyick.com](https://yandleyick.com/portfolio/?via=github-software)
+## More on [yandleyick.com](https://yandleyick.com/portfolio/)
 
 | Project | What to try |
 | --- | --- |
-| **[Creator Toolkit](https://yandleyick.com/creator-toolkit/?via=github-software)** | Browse 120 tools and resources or [build an FFmpeg command](https://yandleyick.com/creator-toolkit/?via=github-software#trim). [Toolkit guide](projects/toolkit/README.md) · [Source](https://github.com/yandleyick/candlestick-creator-toolkit) |
-| **[MERCY MAIN DOXBIN](https://yandleyick.com/og-mercy-meta-analysis/?via=github-software)** | Sort the Overwatch BattleTag directory by post date. [Project history](projects/og-mercy/README.md) |
-| **[DIDsluts · 18+](https://yandleyick.com/DIDsluts?via=github-software)** | Read four fictional stories or choose replies in a simulated date. [Story gallery](projects/didsluts/README.md) |
-| **[Yandleyick Wiki](https://yandleyick.com/wiki/Main_Page?via=github-software)** | Open the [Overwatch iceberg](https://yandleyick.com/wiki/Overwatch_iceberg?via=github-software) and follow a reference to its sources. [Archive guide](projects/wiki/README.md) |
+| **[Creator Toolkit](https://yandleyick.com/creator-toolkit/)** | Browse 120 tools and resources or [build an FFmpeg command](https://yandleyick.com/creator-toolkit/#trim). [Toolkit guide](projects/toolkit/README.md) · [Source](https://github.com/yandleyick/candlestick-creator-toolkit) |
+| **[MERCY MAIN DOXBIN](https://yandleyick.com/og-mercy-meta-analysis/)** | Sort the Overwatch BattleTag directory by post date. [Project history](projects/og-mercy/README.md) |
+| **[DIDsluts · 18+](https://yandleyick.com/DIDsluts)** | Read four fictional stories or choose replies in a simulated date. [Story gallery](projects/didsluts/README.md) |
+| **[Yandleyick Wiki](https://yandleyick.com/wiki/Main_Page)** | Open the [Overwatch iceberg](https://yandleyick.com/wiki/Overwatch_iceberg) and follow a reference to its sources. [Archive guide](projects/wiki/README.md) |
 
 I use [ILYFFMPEG](https://ilyffmpeg.yandleyick.com/) for YouTube links and [ILYMFFMPEG](https://ilymffmpeg.yandleyick.com/) for video embedded in a page. The [site guide](projects/site/README.md) covers both tools and the [Chicago Midway reader](projects/midway/README.md) at the end of Mahasamadhi.
 
@@ -65,7 +70,7 @@ You can run [FPSSynthNetv5](projects/fpssynthnet/README.md) on your own footage.
 
 ## candlestick Creator Toolkit
 
-I’ve built many tools and workflows. Seven of them are published in the [candlestick Creator Toolkit](https://yandleyick.com/creator-toolkit/?via=github-software). I also curated a list of 120 third-party tools and resources. The Windows installer sets up 40 portable packages and checks each download. [Toolkit on GitHub](https://github.com/yandleyick/candlestick-creator-toolkit) · [Windows setup](https://github.com/yandleyick/candlestick-creator-toolkit/blob/main/docs/SETUP.md)
+I’ve built many tools and workflows. Seven of them are published in the [candlestick Creator Toolkit](https://yandleyick.com/creator-toolkit/). I also curated a list of 120 third-party tools and resources. The Windows installer sets up 40 portable packages and checks each download. [Toolkit on GitHub](https://github.com/yandleyick/candlestick-creator-toolkit) · [Windows setup](https://github.com/yandleyick/candlestick-creator-toolkit/blob/main/docs/SETUP.md)
 
 | What I made | How I use it |
 | --- | --- |
@@ -120,7 +125,7 @@ I estimate that my wider Discord index covers roughly twice as many media items 
 
 Recorded and written output under `candlestick` / `yandleyick`:
 
-- **Freestyle Provenance.** **~12,000** estimated lifetime hours freestyling off the dome, with **177 curated cuts** (125 min / ~2.08 hrs across 36 sessions) and **182 extended cuts** (174 min / ~2.91 hrs across 10.4+ hrs of indexed VODs) recorded and preserved in the [Freestyle Vault](https://yandleyick.com/freestyle-vault/?via=github-software) and [Julian + Tale](https://antiantipsychotics.com)—representing under **0.03%** of total lifetime hours captured on tape.
+- **Freestyle Provenance.** **~12,000** estimated lifetime hours freestyling off the dome, with **177 curated cuts** (125 min / ~2.08 hrs across 36 sessions) and **182 extended cuts** (174 min / ~2.91 hrs across 10.4+ hrs of indexed VODs) recorded and preserved in the [Freestyle Vault](https://yandleyick.com/freestyle-vault/) and [Julian + Tale](https://antiantipsychotics.com)—representing under **0.03%** of total lifetime hours captured on tape.
 - **Songwriting Archive.** **17** songs & verse drafts (9 beat-linked + 8 untitled + 1 `EXTRA CREDIT` block) in the 2022–2026 master songs file totaling **4,584 total words** (4,283 lyric words across 435 lines)—representing ~1.3 hrs pure typing, ~12–15 hrs active songwriting, and ~20–38+ hrs beat-looping sessions—plus **5** earlier 2017–2019 lyric notebooks.
 - **Written Communication & Prose.** Unique, innovative cadence-driven written communication across a wide network of people, exemplified by the October 10, 2026 Best Man speech *"[Slowly then all at once; congratulations to JSM and WSM 10/10/26](https://docs.google.com/document/d/19AIkVD9Wr8d7Fxna0IIFksfW2MOna-AEpvcD3OpQ9MU/edit?usp=drivesdk&ouid=114981278100370352414)"* (10/10/2026), featuring the opening line: *"Slowly, then all at once. Such an unfortunate side effect of our misshapen perception of time is how hard we push towards tomorrow, only to become more fond of yesterday once its events compress all the way down to still images that occasionally come in color."*
 

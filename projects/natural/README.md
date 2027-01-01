@@ -6,7 +6,7 @@ I recover small changes in brightness from older footage, then compare the resul
 
 The toolkit contains my frame-recovery code. Optional restoration models have separate downloads.
 
-[Restoration guide](https://github.com/yandleyick/candlestick-creator-toolkit/blob/main/docs/RESTORATION.md) See [OwSynthNet](../owsynthnet/README.md) for my later work on compressed gameplay.
+[Restoration guide](https://github.com/yandleyick/candlestick-creator-toolkit/blob/main/docs/RESTORATION.md) · [FPSSynthNetv5 for compressed gameplay](../fpssynthnet/README.md) · [Earlier workflows](../owsynthnet/README.md)
 
 ## Next step
 

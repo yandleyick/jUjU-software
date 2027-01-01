@@ -1,10 +1,10 @@
-# [FRAME 0.5.1 for Windows](https://yandleyick.com/movie-night/?via=github-software)
+# [FRAME 0.5.1 for Windows](https://yandleyick.com/movie-night/)
 
 [^jUjU software](../../README.md) · [Project directory](../README.md) · [Open source under GPL-3.0-or-later](../movie-night/source/Frame/LICENSE)
 
 **FRAME is an all-in-one torrent player with RuTracker integration.** Find a movie in **Discover**, follow its download and play it from **My library** without switching apps. FRAME uses qBittorrent for downloads and plays videos in its built-in player.
 
-**[Download FRAME for Windows](https://yandleyick.com/movie-night/?via=github-software#windows)** · [Windows source](../movie-night/source/Frame/) · [Mac companion](https://yandleyick.com/movie-night/?via=github-software#mac)
+**[Download FRAME for Windows](https://yandleyick.com/movie-night/#windows)** · [Windows source](../movie-night/source/Frame/) · [Mac companion](https://yandleyick.com/movie-night/#mac)
 
 ## From RuTracker to playback
 
@@ -28,7 +28,7 @@ I signed FRAME 0.5.1 using Microsoft Artifact Signing. Before you run the instal
 
 [Check a file in your browser](https://frame-movie-night.jpodjuju.chatgpt.site/) · [Signed checksums and reports](../movie-night/release/) · [Native dependencies and source links](../movie-night/source/Frame/docs/DEPENDENCIES.md)
 
-[![FRAME for Windows playing the official Midsommar trailer, with Watch together and subtitle controls](https://yandleyick.com/movie-night/frame-player.jpg)](https://yandleyick.com/movie-night/?via=github-software)
+[![FRAME for Windows playing the official Midsommar trailer, with Watch together and subtitle controls](https://yandleyick.com/movie-night/frame-player.jpg)](https://yandleyick.com/movie-night/)
 
 *FRAME playing the official [Midsommar trailer from A24](https://a24films.com/films/midsommar). The film isn’t included.*
 
@@ -38,7 +38,7 @@ Invite a friend on Windows or Mac to watch the same cut. Each person plays their
 
 Open a movie, or press **Ctrl+Y** to import a YouTube video you have permission to save. Use **Ctrl+I** to add a friend, then **Ctrl+T** to start a room.
 
-[Try the sync demo](https://yandleyick.com/movie-night/?via=github-software#demo) · [Shared room code](../movie-night/source/Shared/) · [Mac guide](../movie-night/README.md)
+[Try the sync demo](https://yandleyick.com/movie-night/#demo) · [Shared room code](../movie-night/source/Shared/) · [Mac guide](../movie-night/README.md)
 
 ## Build and test
 

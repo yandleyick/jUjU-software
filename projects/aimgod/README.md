@@ -1,10 +1,10 @@
-# [AIM GOD](https://yandleyick.com/aimgod/?via=github-software)
+# [AIM GOD](https://yandleyick.com/aimgod/)
 
 [^jUjU software](../../README.md) · [Project directory](../README.md) · **Free Windows alpha · 2026.12.28.2**
 
 If I click on a player just as they change direction, does the shot land where I saw it land? I built AIM GOD around that question.
 
-**[Download AIM GOD for Windows x64](https://yandleyick.com/aimgod/?via=github-software)** · [Fighters and arenas](https://yandleyick.com/aimgod/?via=github-software#features) · [Signature and checksum](https://yandleyick.com/aimgod/?via=github-software#download-checks) · [Campaign concept](https://yandleyick.com/aimgod/?via=github-software#campaign)
+**[Download AIM GOD for Windows x64](https://yandleyick.com/aimgod/)** · [Fighters and arenas](https://yandleyick.com/aimgod/#features) · [Signature and checksum](https://yandleyick.com/aimgod/#download-checks) · [Campaign concept](https://yandleyick.com/aimgod/#campaign)
 
 The public alpha is out. Choose from **43 fighters and 26 arenas**. Practice against a bot or play a one-on-one duel online. The first player to 20 eliminations wins. The game and trailer contain flashing lights and fast motion.
 
@@ -14,7 +14,7 @@ The public alpha is out. Choose from **43 fighters and 26 arenas**. Practice aga
 2. Open **AIM GOD.exe**, press a key at the title screen and press **Enter** to practice. Press **Tab** to choose your fighter.
 3. Press **F3** for Match Setup. Check the ping and open seats for Atlanta or Los Angeles, then choose **Play** or **Spectate**. Each room has space for two fighters and four spectators.
 
-[First duel guide](https://yandleyick.com/aimgod/?via=github-software#playtest) · [Gameplay trailer](https://yandleyick.com/aimgod/?via=github-software)
+[First duel guide](https://yandleyick.com/aimgod/#playtest) · [Gameplay trailer](https://yandleyick.com/aimgod/)
 
 ## Inside a duel
 

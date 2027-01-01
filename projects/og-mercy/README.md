@@ -1,8 +1,8 @@
-# [MERCY MAIN DOXBIN](https://yandleyick.com/og-mercy-meta-analysis/?via=github-software)
+# [MERCY MAIN DOXBIN](https://yandleyick.com/og-mercy-meta-analysis/)
 
 [^jUjU software](../../README.md) · [Project directory](../README.md) · **BattleTag directory**
 
-[Open the directory](https://yandleyick.com/og-mercy-meta-analysis/?via=github-software) to browse full Overwatch BattleTags by post date. Use **Newest first** or **Oldest first** to change the order. Each tag appears once, using the most recent post date I found for it.
+[Open the directory](https://yandleyick.com/og-mercy-meta-analysis/) to browse full Overwatch BattleTags by post date. Use **Newest first** or **Oldest first** to change the order. Each tag appears once, using the most recent post date I found for it.
 
 ## Project history
 

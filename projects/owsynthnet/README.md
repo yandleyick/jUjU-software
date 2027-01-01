@@ -1,16 +1,18 @@
 # OwSynthNet
 
-[^jUjU software](../../README.md) · [Project directory](../README.md) · **Private V3 · public V4**
+[^jUjU software](../../README.md) · [Project directory](../README.md) · **[FPSSynthNetv5](../fpssynthnet/README.md) · OW-Synth V4 · Private V3**
 
-I’m [Julian McLendon (candlestick)](https://yandleyick.com/?via=github-software). For the model in my Overwatch comparison, [run OW-Synth V4](../ow-v4/README.md) or [try the small CPU test](../ow-v4/examples/README.md).
+I’m [Julian McLendon (candlestick)](https://yandleyick.com/). My current model, [FPSSynthNetv5](../fpssynthnet/README.md), restores compressed gameplay at twice the width and height with the original frame timing. [Compare three games](https://yandleyick.com/FPSSynthNetv5#three-games) or [try V5 in Colab](https://colab.research.google.com/github/yandleyick/jUjU-software/blob/main/projects/fpssynthnet/Restore.ipynb).
 
-A fast turn can turn a thin red outline into a smear. Sharpening the whole frame can put a bright edge around every letter in the kill feed. I want to clean up the first problem without introducing the second.
+A fast turn can smear a thin red outline. Sharpening the whole frame can put a bright edge around every letter in the kill feed. I want to clean up the first problem without introducing the second.
 
 ## Compare the footage
 
-[Open the 4K60 player](https://yandleyick.com/OWSynthNetv4?via=github-software), choose **Compare cuts** and press **A** for the original *PHEROMONES* edit or **B** for the V4 restoration in *LOCAL ATLANTA RESIDENT*. The track keeps playing as you switch. For a still comparison, drag the divider across the crosshair at 1:32.
+[Inspect a V5 restoration](https://yandleyick.com/FPSSynthNetv5#compare) from *Would You Still Love Me?* Select **Hit marker** at 00:42.500 and drag the divider over the kill feed. V5 outscored V4 on 961 of 1,024 validation samples by RGB PSNR, while V4 scored higher on average in a separate test of nine visible reticles. [Read the report](../fpssynthnet/REPORT.md).
 
-I also compared V4, GameUp8 and bicubic interpolation on [60 crops from one clip](../ow-v4/GAMEUP8.md). V4 matched the source pixels more closely than GameUp8 on 50 crops. Bicubic had the highest average score across all three methods. The player lets you check motion and detail for yourself.
+[Watch the earlier Overwatch comparison](https://www.youtube.com/watch?v=iL5T6Tskrsg) for the V4 restoration of Cursed’s *PHEROMONES*. [Run V4](../ow-v4/README.md) or [try the CPU test](../ow-v4/examples/README.md).
+
+I also compared V4, GameUp8 and bicubic interpolation on [60 crops from one clip](../ow-v4/GAMEUP8.md). V4 matched the source pixels more closely than GameUp8 on 50 crops. Bicubic had the highest average score across all three methods.
 
 ## How V3 works
 
@@ -23,6 +25,8 @@ I limit how far the result can move from local brightness and color values. The 
 3. Does texture stay in place when I play the shot at full speed?
 
 ## Published restoration tools
+
+[FPSSynthNetv5 code and weights](../fpssynthnet/README.md) use the [MIT license](../fpssynthnet/LICENSE). [Download PyTorch or ONNX](https://huggingface.co/yandleyick/FPSSynthNet/tree/main).
 
 I keep the V3 network and its weights private. [Natural v3](../natural/README.md) covers the frame recovery code I published in the Creator Toolkit.
 
