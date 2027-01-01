@@ -2,6 +2,16 @@
 
 [Downloads](https://yandleyick.com/movie-night/#downloads) · [Browser file checker](https://frame-movie-night.jpodjuju.chatgpt.site/) · [Offline verification kit](https://yandleyick.com/movie-night/downloads/2026-12-26/FRAME-verification-2026-12-26.zip) · [Verifier source](../source/Verification/verify.mjs)
 
+This release covers **FRAME 0.5.1 for Windows** and **movie night 1.1.0 for Apple silicon**. The two Mac archives are unchanged from December 20. The names and byte counts below come from the [release manifest](release.json).
+
+| File | Bytes |
+| --- | ---: |
+| `Frame-Setup-0.5.1.exe` | 69,538,304 |
+| `Frame-win-x64-0.5.1.zip` | 151,943,014 |
+| `Frame-source-0.5.1.zip` | 298,454 |
+| `movie night - Apple silicon.zip` | 85,999,502 |
+| `movie night - source.zip` | 329,633,054 |
+
 ## Windows publisher
 
 **Julian McLendon** is the verified individual publisher for FRAME 0.5.1 from ^jUjU software. Microsoft Artifact Signing issued the certificates. Windows reported valid signatures and Microsoft timestamps on the installer, `Frame.exe`, `Frame.dll` and `Frame.Core.dll`. The portable ZIP carries a separate project signature.
@@ -28,13 +38,19 @@ For older downloads, use the [December 20 records](https://github.com/yandleyick
 ## Verify a file
 
 1. Compare your download with [SHA256SUMS.txt](SHA256SUMS.txt). The browser checker can do this locally.
-2. For an offline check, extract the kit beside the file. It contains a `Verification` folder with the public key, signed lists, original signatures, timestamp receipts and an inventory for extracted apps.
-3. Review the verifier and compare the public key fingerprint through a separate trusted channel before relying on the result. With Node.js 20 or later, run the command for your file from the parent directory.
+2. For an offline check, extract the kit beside the file. It contains a `Verification` folder with the public key, signed lists, original signatures, timestamp receipts and an inventory for extracted apps. Keep those files together.
+3. Review the verifier and compare the public key fingerprint through a separate trusted channel before relying on the result. With Node.js 20 or later, run the command for your file from the folder containing `Verification`. If your browser renamed the file, pass the name it saved.
 
 ```sh
 node Verification/verify.mjs "Frame-Setup-0.5.1.exe"
 node Verification/verify.mjs "Frame-win-x64-0.5.1.zip"
 node Verification/verify.mjs "movie night - Apple silicon.zip"
+```
+
+Look for **Signature OK** and a **MATCH** for your file. To check a fresh portable extraction, point `--folder` at the directory containing `Frame.exe`. The `--reports` command checks the signed release records. It runs offline and performs no new malware scan.
+
+```sh
+node Verification/verify.mjs --folder "Frame-win-x64"
 node Verification/verify.mjs --reports
 ```
 

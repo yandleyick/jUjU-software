@@ -2,9 +2,9 @@
 
 [^jUjU software](../../README.md) · [Project directory](../README.md) · **Live site**
 
-When a video sits inside a webpage, this tool finds the main player and saves the source for editing.
+I use ILYMFFMPEG when the link opens a page with an embedded player. Paste the public page URL and check that the selected player contains the video you meant to save. On a page with several players, I compare the preview with the opening shot of the source.
 
-The hosted tool takes a public page link. It skips sign-in pages, protected media and ongoing live streams.
+The hosted tool supports video up to **2160p**. The available resolution depends on the source. The tool skips sign-in pages, protected media and ongoing live streams.
 
 [Open ILYMFFMPEG](https://ilymffmpeg.yandleyick.com/)
 

@@ -19,11 +19,24 @@ On Zirakzigil, gold rings turn around a solitary figure. The clearing repeats th
 
 That change is where the engine earns its place among cinematic uses of WebGL. Each scene has its own camera path, color grade and glow. The figures look simpler up close, but from the guided camera even a point of light can carry the scene.
 
+## Shader Lab
+
+On desktop, [enter Mahasamadhi](https://yandleyick.com/mahasamadhi/) and continue through the prologue. Choose **Shader Lab** in the top bar or press **F**. You can work with the pointer alone. Most of the controls are labeled in Korean.
+
+Try it on the summit. Turn on **잉크 분출** (Ink burst) and move the pointer across the gold rings. **대칭 잠금** (Symmetry lock) mirrors the two halves of the inkblot. Switch from **오버레이** (Overlay) to **굴절** (Refraction) and watch the rings bend as the ink passes over them. **단독** (Solo) shows the ink by itself.
+
+| Effect | What to try |
+| --- | --- |
+| Glitch | Under **datamosh?**, try **버스트** (Burst). The seven presets mix twelve channels, including VHS tracking, RGB separation and CRT effects. |
+| Foil | Under **holo?**, choose one of four finishes and press **스윕** (Sweep) to send a band of iridescent light across the image. |
+
+Press **F** again to hide the panel and watch the effects with the moving camera. To return to the original image, scroll down in the panel and choose **전체 끄기** (All off).
+
 ## How I optimized the artwork
 
 The entrance loads stills first. WebGL starts when you choose **Enter 3D**. The artwork selects a graphics preset for your device and can switch to **Lite** if the frame rate is low at startup. You can also change the preset yourself.
 
-Lite draws fewer particles, uses lower-resolution shadows and loads lighter versions of all eight Fellowship figures. Together, those eight model files take **4.7 MiB in Lite mode** and **42.8 MiB at full detail**. That saves about **89%** of the model data for those figures.
+Lite draws fewer particles, uses lower-resolution shadows and loads lighter versions of all eight Fellowship figures. Together, those eight model files take **4.7 MiB in Lite mode** and **42.8 MiB at full detail**. That saves about **89%** of the model data for those figures. [How I counted the files](../../PROVENANCE.md#mahasamadhi)
 
 Choose the recorded soundtrack, live synth or silence before you enter.
 

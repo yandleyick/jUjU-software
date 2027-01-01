@@ -6,7 +6,9 @@ I kept asking the same question when I went back through a practice session. Whe
 
 **[Rate Freestyle](../rate-freestyle/README.md)** puts that question, the scoring criteria and the comparison format in one Codex plugin. I can use it on one transcript or compare two performances side by side.
 
-## Inside Rate Freestyle
+## Inside Rate Freestyle 1.0.1
+
+I use a short passage with a setup and a later callback to check the plugin. The response should identify both timestamps, explain how the later line changes the first one and give a separate reason for each writing score. I check those timestamps against the recording before I use the passage in an edit.
 
 | Component | What it does |
 | --- | --- |

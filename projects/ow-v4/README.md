@@ -4,6 +4,8 @@
 
 Use the notebook and weights below to run the earlier model I called OWSynthNet v4 in *LOCAL ATLANTA RESIDENT*.
 
+For a new edit, start with V5 and check the HUD. V5 matched the reference more closely on [961 of 1,024 samples](../fpssynthnet/validation.csv) by RGB PSNR. V4 scored higher on average at all four crop sizes in a [separate test of nine visible reticles](../fpssynthnet/reticle.csv).
+
 [Open in Colab](https://colab.research.google.com/github/yandleyick/jUjU-software/blob/main/projects/ow-v4/Restore.ipynb) · [Run locally](#run-locally) · [Train from scratch](TRAINING.md) · [Model files](weights/LICENSE.md) · [Project directory](../README.md)
 
 I’m [Julian McLendon (candlestick)](https://yandleyick.com/). I built this video restoration model at [^jUjU software](../../README.md).

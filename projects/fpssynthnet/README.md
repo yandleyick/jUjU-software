@@ -64,6 +64,8 @@ Concatenate the frames from oldest to newest as R,G,B triples in the range [0,1]
 
 ## Results and limits
 
+V5 scored higher than V4 on **961 of 1,024** paired examples by RGB PSNR. It ranked first among [all five methods](evaluation/methods.md) on **924**. The [frame context experiment](evaluation/README.md) asks a different question. How much does V5 gain when the four surrounding frames contain real motion?
+
 Across 1,024 paired validation samples from five games, the released ONNX scored **36.978 dB** mean RGB PSNR. V4 averaged 35.623 dB, single-pass GameUpV2 averaged 34.204 dB and bicubic averaged 35.126 dB. The full [report](https://github.com/yandleyick/jUjU-software/blob/main/projects/fpssynthnet/REPORT.md) gives per-game results, coverage, sample counts, checkpoint selection and failure cases.
 
 Thin reticles, fine text and rapidly changing effects can soften or shift. Check rapid cuts for frames borrowed from the previous shot. Keep the original file when exact HUD text, aim position or other evidence matters. The model estimates missing detail. It cannot recover an authoritative native 4K image.

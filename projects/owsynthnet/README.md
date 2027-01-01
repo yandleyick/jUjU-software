@@ -8,6 +8,8 @@ A fast turn can smear a thin red outline. Sharpening the whole frame can put a b
 
 ## Compare the footage
 
+Both V4 and V5 take five frames. I tested [how much the surrounding frames help V5](../fpssynthnet/evaluation/README.md) by repeating the center frame five times. Real neighbors raised mean RGB PSNR by 0.046 dB and helped on 729 of the 1,024 examples.
+
 [Inspect a V5 restoration](https://yandleyick.com/FPSSynthNetv5#compare) from *Would You Still Love Me?* Select **Hit marker** at 00:42.500 and drag the divider over the kill feed. V5 outscored V4 on 961 of 1,024 validation samples by RGB PSNR, while V4 scored higher on average in a separate test of nine visible reticles. [Read the report](../fpssynthnet/REPORT.md).
 
 [Watch the earlier Overwatch comparison](https://www.youtube.com/watch?v=iL5T6Tskrsg) for the V4 restoration of Cursed’s *PHEROMONES*. [Run V4](../ow-v4/README.md) or [try the CPU test](../ow-v4/examples/README.md).

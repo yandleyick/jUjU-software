@@ -1,6 +1,8 @@
 # Local room relay
 
-This is the room service used by the desktop players, with example Discord settings for local development. The SQL migration creates an empty database. The tests use SQLite in memory and simulate Discord’s responses.
+The relay handles friend requests, device links, room invitations and playback updates for [FRAME](../Frame/README.md) and [movie night](../MovieNight/README.md). Each player opens a local copy of the movie. The host sends its position and play state, and the guest’s [playback clock](../Shared/Watch/WatchClock.cs) decides when to pause or seek.
+
+## Run the local tests
 
 Run from this directory with Node.js 26.
 
@@ -9,7 +11,19 @@ node tests/relay.mjs
 node tests/local.mjs serve 47813
 ```
 
-The second command binds to `127.0.0.1`. Stop it with Ctrl+C to discard all test state. From another terminal, run `dotnet run --project Tests/Watch/Watch.csproj` in the [source root](../). It selects this local server automatically. To use a development client, set `FRAME_TEST_RELAY` to `http://127.0.0.1:47813/` in the launching process. The client uses separate test storage. Use fresh profiles and fictional names.
+The [first command](tests/relay.mjs) checks **72 API responses** against an in-memory SQLite database. It covers room access, playback order, device pairing, mocked Discord responses and cleanup. The [second command](tests/local.mjs) starts a fresh local server. Keep that terminal open.
+
+Open a second terminal in this same `Relay` directory. With the .NET 10 SDK installed, run the [watch client tests](../Tests/Watch/Program.cs).
+
+```sh
+dotnet run --project ../Tests/Watch/Watch.csproj
+```
+
+The client tests select `http://127.0.0.1:47813/` automatically. They check that a guest with the wrong cut stays paused and that a renamed copy of the host’s file joins at the right point. Stop the relay with Ctrl+C to discard its test state.
+
+## Connect a development player
+
+Set `FRAME_TEST_RELAY` to `http://127.0.0.1:47813/` in the process that launches the player. Use the exact loopback address. [WatchStorage.cs](../Shared/Watch/WatchStorage.cs) selects a separate test profile for this port. An unrecognized override leaves the hosted relay selected. Use fresh profiles and fictional names.
 
 ## Service integration
 

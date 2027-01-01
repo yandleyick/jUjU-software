@@ -13,6 +13,8 @@ The top row shows a stationary cross as a ring moves through it. The bottom row 
 | [Moving counter](hud.json) | Bicubic | 22.25 dB | 6.96 | 109.93 |
 | Moving counter | OW-Synth V4 | 23.08 dB | 5.52 | 102.08 |
 
+On the grid, V4 improved overall PSNR by 0.64 dB while the error on white detail rose from 103.57 to 110.95. To see how that tradeoff plays out on gameplay, compare [V5 and V4 on small reticles](../../fpssynthnet/reticle.csv) alongside the [five-game results](../../fpssynthnet/REPORT.md).
+
 The last column measures the 37 white pixels of the cross or the 71 white pixels in the smaller counter on each reference frame. It counts only those locations. It misses stray marks in the background and cannot tell whether someone can read the digits. We checked the white detail after seeing the overall result.
 
 ## Run on a CPU

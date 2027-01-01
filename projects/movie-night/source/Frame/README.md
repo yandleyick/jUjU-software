@@ -1,6 +1,8 @@
-# Frame 0.5.1 for Windows
+# FRAME 0.5.1 for Windows
 
-Frame plays local movies and imported YouTube videos. Friends on Windows and Mac can watch in an invitation-only room. Each person plays their own copy. The host controls play, pause and seeking. Everyone chooses their own audio, subtitles, volume and fullscreen mode.
+FRAME brings RuTracker search, qBittorrent transfers and movie playback into one Windows app. Press **Ctrl+O** to open a local movie offline, **Ctrl+Y** to import a video you have permission to save or **Ctrl+T** to watch with a friend. Each person plays their own copy. The host controls play, pause and seeking. Everyone chooses their own audio, subtitles, volume and fullscreen mode.
+
+[Windows downloads](https://yandleyick.com/movie-night/#windows) · [Release checks](../../release/README.md) · [Apple silicon preview](../MovieNight/README.md) · [Local tests](#tests)
 
 ## Install or run from a folder
 
@@ -26,7 +28,7 @@ For the publisher's 0.5.1 release, check **Properties → Digital Signatures →
 2. Open **Friends**. Set up a Movie Night profile or link an existing device. Share your friend invitation privately. The recipient can paste the link or code and send a request. Accept it in **Friends**. The badge counts incoming requests and room invitations.
 3. On the player, choose **Watch together**, start a room and invite the friends you want. A friend invitation alone does not grant access to a room. The Discord option opens your browser. Choose the intended recipient there before sharing an invitation.
 4. Guests open **Friends**, accept the room invitation and choose their own copy of the same movie or import the same YouTube video. A renamed file can match automatically. A different file stays paused unless the app offers confirmation and the viewer confirms the same cut. Check the running time and edition first.
-5. The host can play, pause or seek from the normal player. Guests can **Resync** to catch up. Closing the Watch together panel keeps the room open. **Leave room** ends the session for everyone if you are hosting. Closing the main window pauses the movie, leaves the room and keeps downloads running in the tray.
+5. The host can play, pause or seek from the normal player. Guests can choose **Resync** in the player or **Sync now** in the shared panel to catch up. Closing the Watch together panel keeps the room open. **Leave room** disconnects a guest. **End room** ends the session for everyone when the host selects it. Closing the main window pauses the movie, leaves the room and keeps downloads running in the tray.
 
 The relay coordinates friend requests, invitations and playback. It receives a media identifier, the displayed title, duration and timing for a hosted room. A local file title defaults to its filename without the extension. Frame never sends the movie file to the room. Share friend codes and device-linking codes only as intended. Device codes grant access to your own profile.
 
@@ -34,9 +36,11 @@ The relay coordinates friend requests, invitations and playback. It receives a m
 
 **My library** remembers opened files, finished catalog downloads and imported videos. **Player** or **Room** in the top bar returns to the current video. Frame accepts MKV, MP4, M4V, MOV, WebM, AVI, TS and M2TS on a local drive. Ordinary files can play without language tags or an audio track.
 
-**YouTube** accepts a link to one video you have permission to save. The app can install missing import tools on request. Tool setup and first-time imports require internet access. Each completed video appears in the library and plays offline. A public video may be unavailable, require sign-in or disallow access. The app does not use your browser session. The tool guide is in `docs/YouTube.md` in the app and `Shared/YouTubeTools/README.md` in the source ZIP.
+**YouTube** accepts a link to one video you have permission to save. The app can install missing import tools on request. Tool setup and first-time imports require internet access. Each completed video appears in the library and plays offline. A public video may be unavailable, require sign-in or disallow access. The app does not use your browser session. See the [tool guide](../Shared/YouTubeTools/README.md), also available as `docs/YouTube.md` in the app and `Shared/YouTubeTools/README.md` in the source ZIP.
 
 **Discover** also supports a separate RuTracker catalog. Sign in through the catalog's embedded browser to browse and search. Open a poster to view details and choose **Download** only for material you have permission to download. **Downloads** shows progress for up to two active transfers. Finished movies appear in **My library**. An arriving download cannot take over a room. Catalog selections retain their original-audio and English subtitle preferences.
+
+If a transfer reports **This version has no single movie file**, check the release contents. The [download coordinator](src/Frame.Core/DownloadCoordinator.cs) skips sample clips, chooses the largest supported movie and includes subtitle files. It rejects a pack when the second movie is more than half the size of the first. The [transfer tests](tests/Frame.Tests/Program.cs) cover the selection rules and interrupted downloads.
 
 Change the movie folder under **Settings**. The default is **Videos\Frame**. Settings, library records, isolated web profiles, the local friend cache and the download engine profile live under **%LOCALAPPDATA%\Frame**. The private device key is protected for the current Windows account. Use **Quit** in the tray to exit. Uninstalling the app preserves the profile and movie files.
 
@@ -75,6 +79,8 @@ The `--no-catalog` flag bypasses catalog sign-in and downloads for this session.
 
 ## Tests
 
+For a change to search or ranking, start with [Frame.SourceChecks](tests/Frame.SourceChecks/Program.cs). It uses synthetic catalog pages. For a change to file selection or transfer state, start with [Frame.Tests](tests/Frame.Tests/Program.cs). It uses a [simulated download engine](tests/Frame.Tests/Fakes.cs). Run these commands from the Windows source folder.
+
 ```powershell
 dotnet run --project tests/Frame.SourceChecks/Frame.SourceChecks.csproj
 dotnet run --project tests/Frame.CarouselChecks/Frame.CarouselChecks.csproj
@@ -87,7 +93,7 @@ dotnet run --project tests/Frame.Tests/Frame.Tests.csproj
 
 The Windows checks use a fresh profile, FFmpeg-generated fixtures, muted offscreen playback, a separate WebView2 session and a temporary output directory. Pass `-Ffmpeg` if ffmpeg is outside PATH. A local test relay implementing Movie Night's API can be supplied with `-TestRelay http://127.0.0.1:47813/` to exercise native host and guest behavior. Test relay mode accepts only loopback. It never loads a saved user profile.
 
-For a release, run `.\tests\Verify-WindowsRelease.ps1` to compare each source entry to the checkout and the portable ZIP to the published app. Add `-TestInstaller` to run Setup in a fresh extraction directory and compare every payload file. Extraction mode leaves the Start menu and uninstall registry alone. This requires internet for the pinned component downloads.
+For a release, run [Verify-WindowsRelease.ps1](tests/Verify-WindowsRelease.ps1) to compare each source entry to the checkout and the portable ZIP to the published app. Point it at a build made from the same checkout. The comparison includes documentation, so later README edits also count as changes. Add `-TestInstaller` to run Setup in a fresh extraction directory and compare every payload file. Extraction mode leaves the Start menu and uninstall registry alone. This requires internet for the pinned component downloads.
 
 To check a trusted copy of the Mac companion alongside Windows, add both `-TestRelay http://127.0.0.1:47813/` and `-SintelWithMac 'C:\path\to\movie-night-service.dll'` to Run-WindowsChecks.ps1. This optional check independently imports the Blender Foundation's public Sintel trailer into two temporary movie folders. It tests service interoperability using two muted Windows playback engines. Native macOS rendering still needs a Mac.
 

@@ -1,5 +1,7 @@
 # YouTube imports
 
+Use **Ctrl+Y** in [FRAME for Windows](../../Frame/README.md) or **⌘U** in the [movie night Mac preview](../../MovieNight/README.md). When you join a room showing a YouTube video, choose **Open YouTube import** in the room panel to use the host’s video ID.
+
 Open **YouTube** and paste a link to one video you have permission to save. A watch link with a playlist or a timestamp imports the full selected video only. Short links, Shorts, embedded videos, archived streams and 11-character video IDs also work. YouTube must make the video and audio available without signing in. Live events, scheduled premieres, playlists and protected content are unsupported.
 
 Each viewer imports their own copy. The importer turns a link into a video ID, discards tracking parameters and sends a clean watch URL to yt-dlp. It ignores local yt-dlp configuration and plugins, leaves browser data alone and uses no account or cookies from the user. Tool installation and a new video import each require an explicit action.
@@ -32,7 +34,9 @@ If a new YouTube change requires newer tools than the app's pinned versions, clo
 
 The importer selects the highest-ranked available video and audio streams. It uses a combined version if separate streams are unavailable. FFmpeg puts the encoded streams into a Matroska file without transcoding. FFprobe checks for video, audio and a finite positive duration before the file enters the library. Allow extra space for the original streams during the merge.
 
-The movie folder contains `YouTube/<hex-encoded video ID>/video.mkv` and `metadata.json`. Hex encoding preserves distinct IDs on case-insensitive disks. A complete cached copy opens offline. A missing, truncated or modified file can be imported again. Concurrent requests for the same ID share the completed result. Cancelling stops the helper processes and removes the temporary download.
+The movie folder contains `YouTube/<hex-encoded video ID>/video.mkv` and `metadata.json`. Hex encoding preserves distinct IDs on case-insensitive disks. Keep the two files together. Concurrent requests for the same ID share the completed result. Cancelling stops the helper processes and removes the temporary download.
+
+If the app asks to import a video you already saved, check whether the movie or its metadata moved. The [importer](../Watch/YouTubeImporter.cs) checks the video ID, file size and modification time before reusing a saved copy. A complete copy opens offline. A missing file, a changed timestamp or unreadable metadata can trigger a fresh import. You can also open a playable MKV directly as a local file.
 
 ## Tool sources and licenses
 
@@ -47,14 +51,19 @@ The apps use the tools as separate programs. The installer fetches published rel
 
 ## Verify the importer
 
-Run from the checkout root with the .NET 10 SDK. The default suite has no network dependency.
+Run from [`projects/movie-night/source`](../../README.md) in the GitHub checkout with the .NET 10 SDK. The [default suite](../../Tests/YouTube/Program.cs) uses local fixtures. It checks link parsing, cancelled imports, cache repairs and two simultaneous requests for the same video. It runs independently of the watch room relay.
 
-```text
-dotnet run --project Tests/YouTube
-dotnet run --project Tests/YouTube -- --media "<trusted tool folder>"
-dotnet run --project Tests/YouTube -- --public "<trusted tool folder>"
-dotnet run --project Tests/YouTube -- --setup
-dotnet run --project Tests/YouTube -- --assets "<release download folder>"
+```sh
+dotnet run --project Tests/YouTube/YouTube.Tests.csproj
+```
+
+The [optional tests](../../Tests/YouTube/RealTools.cs) use real tools or downloaded assets. Choose one command for the check you need.
+
+```sh
+dotnet run --project Tests/YouTube/YouTube.Tests.csproj -- --media "<trusted tool folder>"
+dotnet run --project Tests/YouTube/YouTube.Tests.csproj -- --public "<trusted tool folder>"
+dotnet run --project Tests/YouTube/YouTube.Tests.csproj -- --setup
+dotnet run --project Tests/YouTube/YouTube.Tests.csproj -- --assets "<release download folder>"
 ```
 
 - `--media` generates two small video renditions and an audio track. A test-only launcher feeds these local fixtures to real yt-dlp. It checks the selected resolution, compares encoded stream hashes before and after merging, and exercises the live-event filter. The app accepts only YouTube IDs and links.

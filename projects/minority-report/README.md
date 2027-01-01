@@ -10,6 +10,10 @@ I built a simulated court that applies nine different sets of rules to the same 
 
 I compared the same fictional case with and without the confession. The evidence list showed which claims had support. The two opinions explained why the votes changed.
 
+## Reading the nine votes
+
+Put the nine scores in order. The fifth is the court’s result. One judge can change their mind about the confession without moving that middle score. To see what changed, read the dissent alongside the evidence and look for the weight each judge gave Vale’s decision to risk a longer sentence.
+
 The court can withhold a score when the record is too thin. Its rules describe how the simulation weighs the available evidence. They can’t predict anyone’s future behavior.
 
 The public case editor has been retired. I keep the TypeScript rules with the private plugin.

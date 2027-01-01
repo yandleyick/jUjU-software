@@ -2,7 +2,15 @@
 
 **Yes, with a small average gain.** Feeding FPSSynthNetv5 real neighbors improved the middle frame’s PSNR in 729 of 1,024 cases. The other 295 favored the repeated frame. The average advantage was 0.046 dB, with a median of 0.019 dB. In 814 cases the two results were within 0.10 dB of each other.
 
-For the separate comparison of V5, V4, GameUpV2, bicubic and Real-ESRGAN x2plus, see [Which restorer came closest to the gameplay reference?](methods.md)
+## How the comparisons differ
+
+Each row uses the same 1,024 references. A win means a higher RGB PSNR against the reference.
+
+| Comparison | What changed | V5 wins |
+| --- | --- | ---: |
+| [Real neighbors or five copies of the center](frame-context.csv) | Only the input to V5 | 729 |
+| [V5 against V4](../validation.csv) | The restoration model | 961 |
+| [All five methods](methods.md) | V5 had to beat V4, GameUpV2, bicubic and Real-ESRGAN x2plus together | 924 |
 
 ## One change to the input
 

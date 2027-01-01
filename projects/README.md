@@ -1,6 +1,6 @@
 # Project directory
 
-[^jUjU software](../README.md) · 49 project pages · [Guide to yandleyick.com](site/README.md) · Updated December 31, 2026
+[^jUjU software](../README.md) · 49 project pages · [Guide to yandleyick.com](site/README.md) · [Archive counts and sources](../PROVENANCE.md) · December 31, 2026
 
 [Featured work](#featured-work) · [Games and aim training](#games-and-aim-training) · [Interactive art](#interactive-art) · [Editing and restoration](#editing-and-restoration) · [Websites and apps](#websites-and-apps) · [Audio and recording](#audio-and-recording)
 
@@ -11,13 +11,13 @@ Open a project to try it on [yandleyick.com](https://yandleyick.com/portfolio/).
 | Live project | What’s available | GitHub guides |
 | --- | --- | --- |
 | **[FPSSynthNetv5](https://yandleyick.com/FPSSynthNetv5)** | Restore compressed gameplay from 1080p60 to 4K60. [Compare three games side by side](https://yandleyick.com/FPSSynthNetv5#three-games) or [inspect individual frames](https://yandleyick.com/FPSSynthNetv5#compare). | [Code and weights](fpssynthnet/README.md) · [Results](fpssynthnet/REPORT.md) |
-| **[Mahasamadhi](https://yandleyick.com/mahasamadhi/)** | Interactive 3D film · Follow Gandalf’s death and return through four scenes optimized for different GPUs. Take control of the camera or [watch the film](https://yandleyick.com/mahasamadhi/watch/). | [Graphics](mahasamadhi/README.md) |
-| **[AIM GOD](https://yandleyick.com/aimgod/)** | Free Windows alpha · Play to 20 eliminations against a bot or an online opponent. Choose from 43 fighters and 26 arenas. | [First duel](aimgod/README.md) |
-| **[Harmony](https://yandleyick.com/harmony/)** | 0.3 Beta · Chat, talk and share a screen at 1080p on Windows. Join Harmony Main or [host a server](https://yandleyick.com/harmony/#server-downloads). | [Setup](harmony/README.md) |
+| **[Mahasamadhi](https://yandleyick.com/mahasamadhi/)** | Follow four scenes in WebGL 2. On desktop, press **F** for [Shader Lab](mahasamadhi/README.md#shader-lab) to try mirrored ink, glitches and foil. [Watch the film](https://yandleyick.com/mahasamadhi/watch/). | [Graphics](mahasamadhi/README.md) |
+| **[AIM GOD](https://yandleyick.com/aimgod/)** | Windows alpha 2026.12.28.2 · Pick from 43 fighters and 26 arenas. Win a duel by reaching 20 eliminations. | [First duel](aimgod/README.md) |
+| **[Harmony](https://yandleyick.com/harmony/)** | 0.4 Beta · Join a voice room, share just audio or share your screen at 1080p. [Host a server](https://yandleyick.com/harmony/#server-downloads). | [Setup](harmony/README.md) |
 | **[FRAME](https://yandleyick.com/movie-night/)** | Windows 0.5.1 · All-in-one torrent player with RuTracker integration. Find, download and play movies in one app. [movie night for Mac](https://yandleyick.com/movie-night/#mac). | [Windows](frame/README.md) · [Mac](movie-night/README.md) |
 | **[Creator Toolkit](https://yandleyick.com/creator-toolkit/)** | Editing tools · Browse 120 tools and resources, install 40 Windows packages or [build an FFmpeg command](https://yandleyick.com/creator-toolkit/#trim). | [Installation](toolkit/README.md) |
-| **[Freestyle Vault](https://yandleyick.com/freestyle-vault/)** | Five-round minigame · Listen to candlestick and Juice WRLD, vote on each pair and unlock the collection after five rounds. | [Scoring](vault/README.md) |
-| **[MERCY MAIN DOXBIN](https://yandleyick.com/og-mercy-meta-analysis/)** | BattleTag directory · Sort Overwatch BattleTags by the date of the latest post. | [History](og-mercy/README.md) |
+| **[Freestyle Vault](https://yandleyick.com/freestyle-vault/)** | Vote on five matchups to open 293 entries, including 49 full takes. The panel scored 292 performances. | [Scoring](vault/README.md) |
+| **[MERCY MAIN DOXBIN](https://yandleyick.com/og-mercy-meta-analysis/)** | Sort 1,081 distinct BattleTags by their most recent post dates. | [History](og-mercy/README.md) |
 | **[DIDsluts · 18+](https://yandleyick.com/DIDsluts)** | Interactive fiction · Read four fictional stories and try the branching dating demo. | [Story guide](didsluts/README.md) |
 | **[Yandleyick Wiki](https://yandleyick.com/wiki/Main_Page)** | Community archive · Trace a story from the [Overwatch iceberg](https://yandleyick.com/wiki/Overwatch_iceberg) to its sources. | [Sources](wiki/README.md) |
 
@@ -79,7 +79,7 @@ Open a project to try it on [yandleyick.com](https://yandleyick.com/portfolio/).
 
 | Project | Availability and description |
 | --- | --- |
-| [Freestyle Vault scorebook](scorebook/README.md) | Private build · Compare writing and vocal scores, inspect reviewer disagreements and find the passage behind a grade. |
+| [Freestyle Vault scorebook](scorebook/README.md) | Private build · Trace the first 213 edits to the original private reviews and compare the current Vault’s three-grader panel. |
 | [Rate Freestyle](rate-freestyle/README.md) | Public plugin · Compare verses and jump to the lines that set up a rhyme, reversal or callback. |
 | [Freestyle editor](freestyle-editor/README.md) | Public source · Find a passage in a timed transcript, adjust the cut by ear and export editable captions. |
 | [50 v 50 comparison player](fifty/README.md) | Private build · Compare two sets of performances and take listening notes side by side. |

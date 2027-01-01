@@ -2,18 +2,24 @@
 
 [^jUjU software](../../README.md) · [Project directory](../README.md) · **Public tools and private edits**
 
-In a montage, the frame where a shot lands can matter more than the frame where the clip starts. In a freestyle, cutting straight to the best line can lose the setup that made it work.
+In a montage, I start with the frame where a shot lands. In a freestyle, I start with the line that gets a reaction. Then I work backward to find the earliest moment the viewer needs.
 
-## Gaming montages
+## Timing a montage
 
-My editing agents match moments in the footage to beats and changes in the song. I compare alternate starting frames, watch the transition into the next shot and decide how much of the lead-in to keep. For Skyfall, I built a [player with 52 effects](../sky-effects/README.md) so I could compare looks without changing the cut.
+1. Mark the event in the original recording and the beat it should land on.
+2. Try different entry frames while keeping those two marks together. A few more frames can show where a player came from or why the camera turned.
+3. Use **Loop cut** in the [scene player](../scene-player/README.md) to watch the previous shot run into the new one. Switch to **Loop scene** to check the entire play.
 
-The [montage scene player](../scene-player/README.md) loops the seconds around a transition. For longer edits, the [stream review player](../stream-review/README.md) lets me trace the voice and picture back to separate recordings. The [cutaway editor](../cutaway/README.md) keeps the chapters and dialogue cues aligned when I add material.
+In two 11-minute edits, one timeline used 67 shots and the other used 74. Both ran for 39,600 frames at 60 fps. I could change the pace by moving time between shots while keeping the music in place.
+
+## Changing the picture
+
+For *Skyfall*, I used a [52-look comparison player](../sky-effects/README.md) to hold the timing steady while I changed the treatment. In longer edits, the [stream review player](../stream-review/README.md) traces the voice and picture to their original recordings. The [cutaway editor](../cutaway/README.md) tracks whether a change replaces existing frames or adds time.
 
 ## Freestyle visuals
 
-The [freestyle editor](../freestyle-editor/README.md) uses a timestamped transcript to suggest passages near phrase boundaries. I can move the start back to include a setup, play the full passage and export the cut with editable captions.
+The [freestyle editor](../freestyle-editor/README.md) suggests passages near phrase boundaries in a timed transcript. I can move the start back to include a setup, review the take and export the cut with editable captions.
 
-The editor and review scripts are in the [Creator Toolkit](https://github.com/yandleyick/candlestick-creator-toolkit/tree/main/scripts). The original recordings and edit timelines stay in my production projects.
+The [Creator Toolkit](https://github.com/yandleyick/candlestick-creator-toolkit/tree/main/scripts) contains the public editing and review scripts. I keep the recordings and edit timelines with the private projects.
 
 [Find clips](../automatic-clipping-agents/README.md) · [Grade clips and verses](../automatic-grading-agents/README.md) · [Review individual shots](../montage-grades/README.md)

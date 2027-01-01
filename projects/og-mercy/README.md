@@ -2,7 +2,9 @@
 
 [^jUjU software](../../README.md) · [Project directory](../README.md) · **BattleTag directory**
 
-[Open the directory](https://yandleyick.com/og-mercy-meta-analysis/) to browse full Overwatch BattleTags by post date. Use **Newest first** or **Oldest first** to change the order. Each tag appears once, using the most recent post date I found for it.
+The [directory](https://yandleyick.com/og-mercy-meta-analysis/) lists **1,081 distinct Overwatch BattleTags**. Choose **Newest** or **Oldest** to sort by post date.
+
+Each tag appears once, under the latest post date I found for it. If a tag appeared in both May and August, the directory shows August. Sorting by **Oldest** still uses that August date.
 
 ## Project history
 

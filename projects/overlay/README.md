@@ -2,12 +2,14 @@
 
 [^jUjU software](../../README.md) · [Project directory](../README.md) · **Public source**
 
-I built a wing-shaped crosshair that follows my game between monitors. **Ctrl + Alt + W** switches between Rainbow and Deep Black.
+I built a wing-shaped crosshair that stays centered on the Overwatch window as I move it between monitors.
 
-The source, reticle generator and Windows download live in the toolkit.
+| Control | Action |
+| --- | --- |
+| **Ctrl + Alt + W** | Switch between Rainbow and Deep Black. |
+| **Ctrl + Alt + H** | Hide or show the wings. |
+| **System tray icon** | Choose a color directly or exit the overlay. |
 
-[C++ source](https://github.com/yandleyick/candlestick-creator-toolkit/tree/main/tools/konr-wings)
+The wings hide when the game loses focus. If the window spans two monitors, the monitor containing its center supplies the scale and HDR settings.
 
-## Next step
-
-Check the overlay across monitors with different scaling settings.
+[Windows x64 download](https://raw.githubusercontent.com/yandleyick/candlestick-creator-toolkit/main/downloads/konr-wings.zip) · [Setup and C++ source](https://github.com/yandleyick/candlestick-creator-toolkit/tree/main/tools/konr-wings)

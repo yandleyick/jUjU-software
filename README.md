@@ -2,7 +2,7 @@
 
 I’m [Julian McLendon](https://yandleyick.com/portfolio/#about), known as candlestick in Overwatch and yandleyick on GitHub. I founded ^jUjU software on November 16, 2026. I build games, cut montages and write the tools I use to find a few seconds of footage in hundreds of hours of recordings.
 
-**[All 49 project guides](projects/README.md)** · [Portfolio](https://yandleyick.com/portfolio/) · [Guide to yandleyick.com](projects/site/README.md) · [Editing and review](#editing-and-review) · [Archive history](#archive-provenance-and-ownership)
+**[All 49 project guides](projects/README.md)** · [Portfolio](https://yandleyick.com/portfolio/) · [Guide to yandleyick.com](projects/site/README.md) · [Editing and review](#editing-and-review) · [Archive history](#archive-provenance-and-ownership) · [Counts and sources](PROVENANCE.md)
 
 ## [FPSSynthNetv5](https://yandleyick.com/FPSSynthNetv5) · 2× gameplay restoration
 
@@ -26,7 +26,7 @@ V5 scored higher than [OW-Synth V4](projects/ow-v4/README.md) on **961 of 1,024*
 | Download | What you can do | On GitHub |
 | --- | --- | --- |
 | **[AIM GOD](https://yandleyick.com/aimgod/)** · Free alpha | Pick from 43 fighters and 26 arenas. Practice against a bot or duel online. First to 20 eliminations wins. | [First duel](projects/aimgod/README.md) |
-| **[Harmony](https://yandleyick.com/harmony/)** · 0.3 Beta | Chat, make voice calls and share your screen at 1080p. Join Harmony Main or [host your own server](https://yandleyick.com/harmony/#server-downloads). | [Setup](projects/harmony/README.md) · [Source](https://github.com/yandleyick/harmony) |
+| **[Harmony](https://yandleyick.com/harmony/)** · 0.4 Beta | Join a voice room, share just the audio from an app or share your screen at 1080p. [Host a server](https://yandleyick.com/harmony/#server-downloads). | [Setup](projects/harmony/README.md) · [Source](https://github.com/yandleyick/harmony) |
 | **[FRAME](https://yandleyick.com/movie-night/)** · 0.5.1 | An all-in-one torrent player with RuTracker integration. Search the catalog, download with qBittorrent and play finished videos in FRAME. | [Guide](projects/frame/README.md) · [Source](projects/movie-night/source/) |
 
 FRAME’s catalog uses your RuTracker sign-in. Local files play without an account. You can also [watch in sync](https://yandleyick.com/movie-night/#demo) with friends using FRAME or [movie night for Mac](https://yandleyick.com/movie-night/#mac). [Mac preview notes](projects/movie-night/README.md)
@@ -41,6 +41,8 @@ Mahasamadhi is an interactive 3D film about Gandalf’s death and return. It fol
 
 Mahasamadhi stands out as a WebGL 2 engine for real-time cinematography. In two of its strongest shots, the camera pulls far enough back to show what surrounds Gandalf. On Zirakzigil it’s a set of gold rings. In the clearing it’s his friends.
 
+Open [Shader Lab](projects/mahasamadhi/README.md#shader-lab) with **F** on desktop. Try drawing ink across the summit, then switch to refraction to see the rings bend through the ink. You can layer glitch effects and holographic foil over the same shot.
+
 The renderer builds on Three.js. The film picks a graphics preset at startup. Lite mode draws fewer particles, simplifies shadows and cuts the combined size of the eight Fellowship models by **about 89%**, from **42.8 MiB to 4.7 MiB**.
 
 [Enter 3D](https://yandleyick.com/mahasamadhi/) · [Watch the film](https://yandleyick.com/mahasamadhi/watch/) · [View stills](https://yandleyick.com/mahasamadhi/#stills) · [Inside the graphics engine](projects/mahasamadhi/README.md#real-time-cinematography)
@@ -49,6 +51,8 @@ The renderer builds on Three.js. The film picks a graphics preset at startup. Li
 
 I turned the Vault into a five-round minigame. Each round pairs a candlestick freestyle with a Juice WRLD performance. Listen to both, pick a winner or call a draw, then compare your vote with the panel and other listeners. **Score all five rounds to unlock the collection.**
 
+The Vault has **293 entries**, including 49 full takes. I can trace 251 of its selections to timed words in the original recordings. A single session can supply several cuts. [How I counted them](PROVENANCE.md#freestyle-transcripts)
+
 [Play Five on Five](https://yandleyick.com/freestyle-vault/) · [How voting works](projects/vault/README.md)
 
 ## More on [yandleyick.com](https://yandleyick.com/portfolio/)
@@ -56,7 +60,7 @@ I turned the Vault into a five-round minigame. Each round pairs a candlestick fr
 | Project | What to try |
 | --- | --- |
 | **[Creator Toolkit](https://yandleyick.com/creator-toolkit/)** | Browse 120 tools and resources or [build an FFmpeg command](https://yandleyick.com/creator-toolkit/#trim). [Toolkit guide](projects/toolkit/README.md) · [Source](https://github.com/yandleyick/candlestick-creator-toolkit) |
-| **[MERCY MAIN DOXBIN](https://yandleyick.com/og-mercy-meta-analysis/)** | Sort the Overwatch BattleTag directory by post date. [Project history](projects/og-mercy/README.md) |
+| **[MERCY MAIN DOXBIN](https://yandleyick.com/og-mercy-meta-analysis/)** | Sort 1,081 distinct Overwatch BattleTags by post date. [Project history](projects/og-mercy/README.md) |
 | **[DIDsluts · 18+](https://yandleyick.com/DIDsluts)** | Read four fictional stories or choose replies in a simulated date. [Story gallery](projects/didsluts/README.md) |
 | **[Yandleyick Wiki](https://yandleyick.com/wiki/Main_Page)** | Open the [Overwatch iceberg](https://yandleyick.com/wiki/Overwatch_iceberg) and follow a reference to its sources. [Archive guide](projects/wiki/README.md) |
 
@@ -92,42 +96,17 @@ My digital archive goes back to my first PC, which I got at age 10, and to the c
 
 ### Archive size
 
-On November 23, 2026, I inventoried Google Drive, including its computer backup, and the personal and project folders on my two SSDs. These are rounded estimates of distinct files.
+On December 31, 2026, I counted **10,676 distinct video files** in the local folders I checked. My main Google Drive held **4,664 image files**, including computer backups. Some of those files also live on my SSDs. [What I counted and where the collections overlap](PROVENANCE.md#personal-media)
 
-| Media | Estimate | What was counted |
-| --- | ---: | --- |
-| Photos | About 750 | About 250 files had camera metadata, a camera-format filename, or a camera file type. A sample of other images in personal and download folders suggested about 500 more photos. Untagged photos elsewhere may be missing. |
-| Videos | About 4,900 | Video files across the scanned locations. About 810 were in download or attachment folders or had a recorded web origin. |
-| Screenshots in downloads and attachments | About 320 | A sample of images in those folders plus files explicitly labeled as screenshots. This includes likely game and app captures. |
-
-I counted local copies using file sizes and content fingerprints and matched Drive files by name and size. Re-encoded or edited copies can count separately. The download figures include material I saved from other people. A download location alone can’t tell me who made it, so the third-party share is unknown.
-
-### Google Photos and my second Drive
-
-On November 23, 2026, Google Dashboard showed **366 photos** in my primary Google Photos account and **152 photos** in my second account. That adds up to **518 photos across the two account counts**. The same photo can appear in both accounts or already be on Drive or an SSD, so the number of unique photos across the whole archive is still unknown.
-
-Google Dashboard showed **220 files** in my second Drive. Searching that account for files I own returned **80 image files** and **20 video files**. Of the 80 images, **44** had screenshot filenames. These are account-level counts. The earlier estimate of about 750 photos covers my primary Drive and the two SSDs.
-
-My Pixel 5 and Pixel 10 may also hold photos, videos, screenshots, and downloads that were never backed up. The inventory so far excludes a direct count of either phone’s local storage. Some files on the phones may already appear in the Google Photos, Drive, or SSD figures above.
-
-### Examples of provenance saved so far
-
-As of November 23, 2026, I can also trace my work through the following records.
-
-- **Twitch clips.** My `candlestick` channel had **1,516 distinct public clips** with a combined playback time of **10 hours 45 minutes**. Some clips can show the same moment. [Public clips](https://www.twitch.tv/candlestick/clips?filter=clips&range=all)
-- **Broadcast history.** TwitchTracker recorded **5,688 hours streamed**. When I checked, the channel listed no public past broadcasts, highlights, or uploads. Subtracting the clips’ runtime leaves **roughly 5,680 hours** documented by the tracker without corresponding public footage identified on Twitch. Copies may exist elsewhere. [TwitchTracker statistics](https://twitchtracker.com/candlestick/statistics) · [Channel videos](https://www.twitch.tv/candlestick/videos)
-- **Twitter.** The Wayback Machine indexed **2,150 distinct post IDs** under `@yandleyick`, including **1,865 from 2020**. For **1,995** of those IDs, the index recorded at least one successful page response. Attached photos and videos can have a different capture history from the post itself. [Wayback index](https://web.archive.org/web/*/https://twitter.com/yandleyick/status/*) · [June 2020 capture](https://web.archive.org/web/20200623064654/https://twitter.com/yandleyick/status/1275316574476472320)
-- **9 tre bloods.** In the Discord server I created, server-wide search found **2,301 messages** containing an image, video, or sound. Images appeared in **1,931** messages, video in **365**, and sound in **7**. Two messages matched both image and video. Including other files brought the total to **2,307 messages**. A message can contain multiple attachments or an embedded link, and the same media can appear more than once.
-
-I estimate that my wider Discord index covers roughly twice as many media items as my Drive and SSD archive. The measured count above covers 9 tre bloods alone. Overlap across my collections is still unknown.
+My [Twitch history](https://twitchtracker.com/candlestick/statistics) spans **5,728 hours streamed** on **934 active days**. I found **1,520 public clips** and **2,692 distinct post IDs** in the [Wayback index for my Twitter account](https://web.archive.org/web/*/https://twitter.com/yandleyick/status/*). [Broadcasts, clips and archived posts](PROVENANCE.md#broadcasts-and-posts)
 
 ## Musical & Prose Provenance
 
-Recorded and written output under `candlestick` / `yandleyick`:
+I have transcripts for **at least 201 distinct source recordings** covering **21 hours, 36 minutes and 47 seconds** of recorded sessions. You can hear several cuts from a single session in the [Freestyle Vault](https://yandleyick.com/freestyle-vault/). I matched **251 of its 293 entries** to timed transcripts, including **all 49 full takes**. [How I counted the recordings](PROVENANCE.md#freestyle-transcripts)
 
-- **Freestyle Provenance.** **~12,000** estimated lifetime hours freestyling off the dome, with **177 curated cuts** (125 min / ~2.08 hrs across 36 sessions) and **182 extended cuts** (174 min / ~2.91 hrs across 10.4+ hrs of indexed VODs) recorded and preserved in the [Freestyle Vault](https://yandleyick.com/freestyle-vault/) and [Julian + Tale](https://antiantipsychotics.com)—representing under **0.03%** of total lifetime hours captured on tape.
-- **Songwriting Archive.** **17** songs & verse drafts (9 beat-linked + 8 untitled + 1 `EXTRA CREDIT` block) in the 2022–2026 master songs file totaling **4,584 total words** (4,283 lyric words across 435 lines)—representing ~1.3 hrs pure typing, ~12–15 hrs active songwriting, and ~20–38+ hrs beat-looping sessions—plus **5** earlier 2017–2019 lyric notebooks.
-- **Written Communication & Prose.** Unique, innovative cadence-driven written communication across a wide network of people, exemplified by the October 10, 2026 Best Man speech *"[Slowly then all at once; congratulations to JSM and WSM 10/10/26](https://docs.google.com/document/d/19AIkVD9Wr8d7Fxna0IIFksfW2MOna-AEpvcD3OpQ9MU/edit?usp=drivesdk&ouid=114981278100370352414)"* (10/10/2026), featuring the opening line: *"Slowly, then all at once. Such an unfortunate side effect of our misshapen perception of time is how hard we push towards tomorrow, only to become more fond of yesterday once its events compress all the way down to still images that occasionally come in color."*
+I estimate I’ve spent about **12,000 hours** freestyling over my lifetime. That’s a personal estimate. The recordings also contain conversation, music and breaks.
+
+The [Julian + Tale](https://antiantipsychotics.com/) collection has **161 entries**, including **81 freestyles**. My 2022–2026 songwriting document contains **4,483 words across 444 nonempty lines**, including notes and links. For an example of my prose, see [my October 10, 2026 best man speech](https://docs.google.com/document/d/19AIkVD9Wr8d7Fxna0IIFksfW2MOna-AEpvcD3OpQ9MU/edit?usp=drivesdk&ouid=114981278100370352414).
 
 ## Project notes
 

@@ -12,6 +12,8 @@ I built a searchable archive of Overwatch community history. Each article connec
 
 ## Follow a reference
 
-Open the [Overwatch iceberg](https://yandleyick.com/wiki/Overwatch_iceberg) and pick an entry from one of its five levels. Follow the links to read the context and compare it with the original discussion. The [editorial policy](https://yandleyick.com/wiki/Editorial_policy) explains how the archive handles sources and corrections.
+The [Overwatch iceberg](https://yandleyick.com/wiki/Overwatch_iceberg) has **19 live entries across five levels**. Pick one, then use the [discussion index](https://yandleyick.com/wiki/Thread_index) to compare the original conversation with the account in the article. The [editorial policy](https://yandleyick.com/wiki/Editorial_policy) explains how the archive handles sources and corrections.
+
+For the full index, the [Wiki sitemap](https://yandleyick.com/sitemap-wiki.xml) lists **83 URLs**. That count includes navigation and reference pages alongside the articles.
 
 The gallery and article tools live with the [website](../site/README.md).

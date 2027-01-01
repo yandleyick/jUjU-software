@@ -1,16 +1,20 @@
-# movie night 1.1.0
+# movie night 1.1.0 · Apple silicon preview
 
-movie night runs on Apple silicon Macs with macOS 14 or later. You can open a movie from your Mac, import a YouTube video or play a saved copy from your library. Friends and invite-only rooms work with FRAME on Windows.
+movie night targets Apple silicon Macs with macOS 14 or later. It brings local playback, RuTracker browsing, qBittorrent transfers and YouTube imports into one app. It shares the [friends list and room controls](../Shared/Web/together.js) with [FRAME for Windows](../Frame/README.md).
+
+**This preview was built on Windows and still needs native testing on a Mac.** The [December release checks](../../release/verification-record.txt) covered 296 app entries and six symbolic links. The app has an ad hoc signature. It lacks Apple Developer ID signing and notarization, so Gatekeeper may block it.
+
+[Mac download](https://yandleyick.com/movie-night/#mac) · [Release checks](../../release/README.md) · [Build on a Mac](#build-on-an-apple-silicon-mac)
 
 ## Install and check the app
 
-Compare the ZIP's SHA-256 digest with the value provided by the person who sent you the release. Run this in Terminal from the folder containing the ZIP.
+Compare the app ZIP’s SHA-256 digest with the `movie night - Apple silicon.zip` entry in [SHA256SUMS.txt](../../release/SHA256SUMS.txt). Run this in Terminal from the folder containing the ZIP, using the filename your browser saved.
 
 ```sh
 shasum -a 256 "movie night - Apple silicon.zip"
 ```
 
-Double-click **movie night - Apple silicon.zip** in Finder, move **movie night.app** to Applications and open it. This build has a local ad-hoc signature and lacks an Apple Developer ID signature and notarization. A matching checksum confirms that you have the same bytes as the sender. It cannot verify the sender’s identity. Gatekeeper can ask for approval or block the app. See [Apple’s guidance for an unidentified developer](https://support.apple.com/guide/mac-help/mh40616/mac).
+Double-click the ZIP in Finder and move **movie night.app** to Applications. A matching checksum confirms that you have the same bytes as the sender. It cannot verify the sender’s identity. Leave Gatekeeper enabled. See [Apple’s guidance for an unidentified developer](https://support.apple.com/guide/mac-help/mh40616/mac).
 
 ## Start a watch party
 
@@ -25,15 +29,15 @@ The room service receives the display name, selected title, a media identifier, 
 
 ## Video sources and storage
 
-**YouTube** opens with ⌘U. Paste a single public video link that you have permission to save. The optional tools are installed separately after confirmation. Setup checks downloaded files against pinned hashes. A saved video opens in the native player and stays in **Library**. Reopening a complete saved copy works offline. See `Shared/YouTubeTools/README.md` in the source ZIP for details.
+**YouTube** opens with ⌘U. Paste a single public video link that you have permission to save. The optional tools are installed separately after confirmation. Setup checks downloaded files against pinned hashes. A saved video opens in the native player and stays in **Library**. Reopening a complete saved copy works offline. See the [import guide](../Shared/YouTubeTools/README.md), also included at `Shared/YouTubeTools/README.md` in the source ZIP.
 
-**Browse** uses a separate RuTracker sign-in for catalog listings and transfers. You can use local playback, Friends and YouTube without signing into RuTracker.
+**Browse** uses a separate RuTracker sign-in for catalog listings and transfers. Track the download in **Transfers**, then choose the finished movie in **Library**. Only download and share material you have permission to use. You can use local playback, Friends and YouTube without signing into RuTracker.
 
 Movies go under `~/Movies/movie night/`. The local library, transfer records, qBittorrent profile, private device key and optional video tools live under `~/Library/Application Support/movie night/`. WebKit keeps the catalog sign-in separate from the Friends panel.
 
 ## Build on an Apple silicon Mac
 
-Install Xcode Command Line Tools, .NET SDK 10.0.404, Python 3.11 or newer and the `rcodesign` executable from [apple-codesign 0.29.0](https://github.com/indygreg/apple-platform-rs/releases/tag/apple-codesign%2F0.29.0). Run the build script from the extracted source directory.
+Install Xcode Command Line Tools, .NET SDK 10.0.404, Python 3.11 or newer and the `rcodesign` executable from [apple-codesign 0.29.0](https://github.com/indygreg/apple-platform-rs/releases/tag/apple-codesign%2F0.29.0). Run the [build script](Packaging/build-on-mac.sh) from `MovieNight` in the combined checkout or `movie night source` in the extracted source ZIP.
 
 ```sh
 sh Packaging/build-on-mac.sh
@@ -53,7 +57,9 @@ cc -std=c11 -Wall -Wextra Tests/transport.c -lm -o build/transport
 build/transport
 ```
 
-The release was cross-built on Windows. Packaging checks the arm64 slices, deployment targets, dynamic library load commands, executable permissions, framework links, code-page hashes and the signed resource manifest. Actual launch, Gatekeeper behavior, sign-in, transfer, audio/video output and hardware decoding require a Mac.
+The [archive verifier](Packaging/verify_release.py) checks the arm64 slices, deployment targets, dynamic library load commands, executable permissions, framework links, code-page hashes and the signed resource manifest. The [transport test](Tests/transport.c) checks how [playback controls](Native/Transport.h) handle a seek while the player is opening or buffering.
+
+Native testing still needs to cover launch, Gatekeeper, sign-in, transfers, audio and video output, and hardware decoding. A useful first playback check is to open a local file, pause it, seek and resume. Then join a Windows host with a matching copy and try **Sync now**.
 
 ## Sources and licenses
 

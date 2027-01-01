@@ -1,17 +1,24 @@
 # Badlands · hit registration lab
 
-[^jUjU software](../../README.md) · [Project directory](../README.md) · **Prototype**
+[^jUjU software](../../README.md) · [Project directory](../README.md) · **AIM GOD · Earlier network tests**
 
-I use a network simulator and repeatable shots to check where the shooter saw a target and where the server recorded the hit.
+When a player crosses the railgun’s line of fire, they can move clear of it before the shot reaches the server. I use a network simulator to repeat that shot. The server checks the position it recorded at the time of the shot and the target’s position when the shot arrived.
 
-The simulator sits alongside [AimGod](../aimgod/README.md). I keep the timing scripts and test builds in the game project.
+I keep the simulator, timing scripts and test builds in the private [AIM GOD](../aimgod/README.md) project.
 
 ## What the two clients saw
 
-In the December 20 Windows playtest, both clients saw cover stop a rail shot. On a clear line of sight, both recorded 80 damage. When the target crossed the canal, the server traced the same shot against two positions. It hit the earlier pose and missed the current one.
+The **December 20, 2026 Windows playtest** used two clients. The shots into cover and along a clear sightline give the moving-target result a baseline.
 
-I also checked a strafe with three reversals. The collision shape and the visible body crossed the same markers on each client.
+| Test | Result |
+| --- | --- |
+| Rail shot into cover | Both clients saw the shot stop at cover. |
+| Clear line of sight | Both clients recorded 80 damage. |
+| Target crossing the canal | The same shot hit the earlier pose and missed the current one. |
+| Strafe with three reversals | The visible body and its collision shape crossed the same markers on each client. |
 
-## Next step
+## What the test tells me
 
-Replay the same shot across several latency settings and compare the results.
+Rewinding the target changed the outcome of the canal shot. That gives me a specific case to repeat at different delays. I still need to measure how often the two positions disagree as latency changes.
+
+For a closer look at the target itself, open **Collision viewer.html** in the [Windows alpha](../aimgod/README.md#inside-a-duel). Switch between standing and crouched views and use the 50 cm guides to compare shoulder and head height.

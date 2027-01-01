@@ -1,21 +1,39 @@
 # Release verification for FRAME and movie night
 
-The release folder holds five signed downloads, an extracted Windows portable folder and a `Verification` directory. The plain-text guide beside the downloads explains how to check them before opening anything.
+For a single installer or ZIP, use the [December 26 release guide](../../release/README.md). This directory contains the verifier source and the tests for a complete release. The [offline kit](https://yandleyick.com/movie-night/downloads/2026-12-26/FRAME-verification-2026-12-26.zip) supplies the signed records and extracted-file inventory that [verify.mjs](verify.mjs) reads beside itself.
+
+## Check one download offline
+
+Extract the kit. From the directory containing its `Verification` folder and your download, run the following with Node.js 20 or later. Replace the filename with the file you saved.
+
+```sh
+node Verification/verify.mjs "Frame-win-x64-0.5.1.zip"
+node Verification/verify.mjs --reports
+```
+
+The first command checks the file against the signed manifest. The second checks the signed inventory, checksum list, scan report and verification record. The [public key](../../release/release-key.pem) fingerprint is listed under [Key continuity](#key-continuity). Compare it through an independent channel first.
 
 ## Recheck this release
 
-From the project root in PowerShell 7 on Windows, set `$output` to the release folder. Use a trusted copy of these tests and check the public key fingerprint via an independent channel first. The tests require Node.js 20 or later, Python 3.11 or later and the .NET 10 SDK.
+For a full audit, place the [five original downloads](../../release/release.json) under their manifest names in one directory. Extract the portable ZIP there so `Frame-win-x64\Frame.exe` sits beside the kit’s `Verification` folder. Use separate copies for the release and the development checkout.
+
+From [`projects/movie-night/source`](../README.md) in PowerShell 7 on Windows, set `$output` to the full path of that release directory. Use a trusted copy of these tests. The tests require Node.js 20 or later, Python 3.11 or later and the .NET 10 SDK.
 
 ```powershell
 .\Verification\Test-Release.ps1 -OutputDirectory $output
 .\Verification\Test-Evidence.ps1 -OutputDirectory $output
 python .\Verification\test_folders.py $output
-python .\MovieNight\Packaging\verify_release.py $output
 ```
 
 The first test verifies the five signed files and rejects damaged copies. The second checks the records, receipt chains and Windows signatures, including a changed executable and a mismatched timestamp. It uses Windows system trust for timestamp issuers and checks the application signer against the signed certificate record. For FRAME 0.5.1, it also requires a valid Windows trust result, the expected common name and the Microsoft Artifact Signing profile identifier. Legacy 0.5.0 remains pinned to its original self-signed certificate. Online revocation checks may make network requests. Neither test installs a certificate or launches the apps.
 
-The folder test uses temporary copies. On Windows it treats six ZIP entries as Mac link targets for testing, and confirms that replacing the links with ordinary files fails. Apple notarization, Gatekeeper and a native playback session require separate verification on a Mac.
+The [folder test](test_folders.py) uses temporary copies. On Windows it treats six ZIP entries as Mac link targets for testing, and confirms that replacing the links with ordinary files fails. Apple notarization, Gatekeeper and a native playback session require separate verification on a Mac.
+
+The [Mac packaging check](../MovieNight/Packaging/verify_release.py) compares every source entry, including the READMEs, with the files used to make the source ZIP. For the published preview, extract `movie night - source.zip` and run the following from its `movie night source` directory with `$output` still pointing to both original Mac ZIPs. Using the current GitHub guides for that comparison would flag subsequent documentation changes.
+
+```powershell
+python .\Packaging\verify_release.py $output
+```
 
 ## Key continuity
 
